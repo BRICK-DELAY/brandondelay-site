@@ -1518,7 +1518,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-11-30",
+          "feedback": {
+            "rating": "right"
+          }
         },
         {
           "id": "2026-11-26-shoulders-and-abs-p8dv",
@@ -1779,6 +1783,16 @@
           "reps": 246,
           "feedback": {
             "note": "Weights were good but i could have gone heavier after the first set of barbell bench. Chest was definitely tired by the end of the workout though."
+          }
+        },
+        {
+          "id": "2026-11-24-legs-h3qn",
+          "date": "2026-11-30",
+          "planned": "2026-11-24",
+          "title": "Legs",
+          "reps": 293,
+          "feedback": {
+            "rating": "right"
           }
         }
       ],
