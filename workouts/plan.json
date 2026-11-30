@@ -6946,6 +6946,102 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-15-hyrox-style-chipper-fr5a",
+          "title": "HYROX-style: chipper",
+          "date": "2026-11-15",
+          "generated_by": "Instinct",
+          "duration_min": 30,
+          "notes": "New HYROX format - chipper: one pass down the list, finish each station before moving on, and note your total time. Nothing overhead, nothing hanging. Legs are lighter since you logged leg work this week.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Leg swings + brisk walk",
+                  "detail": "5 min - easy to brisk",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Bodyweight squat",
+                  "detail": "1 x 10 - full comfortable depth",
+                  "url": "https://www.youtube.com/watch?v=P-yaD24bUE8",
+                  "sets": 1,
+                  "reps": "10"
+                }
+              ]
+            },
+            {
+              "name": "Chipper (one pass for time, no rest rule: move when ready)",
+              "items": [
+                {
+                  "exercise": "Station 1 - Dumbbell swing",
+                  "detail": "1 x 30 - 40 lb, snap the hips like a hinge",
+                  "url": "https://www.youtube.com/watch?v=cfYt7Q21w_0",
+                  "sets": 1,
+                  "reps": "30"
+                },
+                {
+                  "exercise": "Station 2 - Push-up",
+                  "detail": "1 x 25 - full body line (hands on the bench if needed)",
+                  "url": "https://www.youtube.com/watch?v=WDIpL0pjun0",
+                  "sets": 1,
+                  "reps": "25"
+                },
+                {
+                  "exercise": "Station 3 - One-arm dumbbell row",
+                  "detail": "1 x 12 / side - 35 lb, hand on bench",
+                  "url": "https://www.youtube.com/watch?v=ZRSGpBUVcNw",
+                  "sets": 1,
+                  "reps": "12 / side"
+                },
+                {
+                  "exercise": "Station 4 - Goblet squat",
+                  "detail": "1 x 20 - 40 lb at the chest",
+                  "url": "https://www.youtube.com/watch?v=6mf0oa2GGUc",
+                  "sets": 1,
+                  "reps": "20"
+                },
+                {
+                  "exercise": "Station 5 - Step-up to knee drive",
+                  "detail": "1 x 12 / leg - 25 lb dumbbells",
+                  "url": "https://www.youtube.com/watch?v=DxUNi119Qzs",
+                  "sets": 1,
+                  "reps": "12 / leg"
+                },
+                {
+                  "exercise": "Station 6 - Squat jump",
+                  "detail": "1 x 15 - soft quiet landings",
+                  "url": "https://www.youtube.com/watch?v=A-cFYWvaHr0",
+                  "sets": 1,
+                  "reps": "15"
+                },
+                {
+                  "exercise": "Station 7 - Dead bug",
+                  "detail": "1 x 20 total - slow, low back flat",
+                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws",
+                  "sets": 1,
+                  "reps": "20"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "1 x 45 sec / side",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "1 x 45 sec / side",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
