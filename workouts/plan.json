@@ -1638,6 +1638,115 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-12-01-back-and-bis-blfo",
+          "title": "Back and bis",
+          "date": "2026-12-01",
+          "generated_by": "Instinct",
+          "notes": "Back and bis, about 45 min. New lead lift: heavy one-arm dumbbell row (barbell row led last time). Add reps before load: when all 4 sets hit 8 clean on a side, go up 5 lb next time. Straight-bar pulldown for the lats, curls as a superset. Ski block is the full-intensity version with a slow eccentric squat.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Arm circles and shoulder rolls",
+                  "detail": "45 sec total, small pain-free circles both directions",
+                  "url": "https://www.youtube.com/watch?v=3STTSi_jdHk"
+                },
+                {
+                  "exercise": "Scap push-ups",
+                  "detail": "1 x 10 - arms straight, shoulder blades glide together and apart",
+                  "url": "https://www.youtube.com/watch?v=iQP1BBmwAgg",
+                  "sets": 1,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "Light one-arm row groove",
+                  "detail": "1 x 8 / side - 30 lb, slow, feel the shoulder blade move",
+                  "url": "https://www.youtube.com/watch?v=epSR-ma7BsY",
+                  "sets": 1,
+                  "reps": "8 / side"
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "One-arm dumbbell row, hand on bench",
+                  "detail": "4 x 8 / side - 60 lb dumbbell, full stretch at the bottom, elbow to hip, no twisting. Stop 2-3 reps shy. Rest 90 sec after both sides.",
+                  "url": "https://www.youtube.com/watch?v=epSR-ma7BsY",
+                  "sets": 4,
+                  "reps": "8 / side"
+                }
+              ]
+            },
+            {
+              "name": "Superset A (lats, rest after the pair)",
+              "items": [
+                {
+                  "exercise": "A1: straight-bar lat pulldown",
+                  "detail": "3 x 10 - 90 lb stack, pull to the upper chest, slow 3-sec return; go straight to A2",
+                  "url": "https://www.youtube.com/watch?v=H-s-a2r0aB4",
+                  "sets": 3,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "A2: cable reverse fly",
+                  "detail": "3 x 15 - 20 lb stack, light and strict, lead with the elbows; rest 60-75 sec, then back to A1",
+                  "url": "https://www.youtube.com/watch?v=kDhyOrL_1io",
+                  "sets": 3,
+                  "reps": "15"
+                }
+              ]
+            },
+            {
+              "name": "Superset B (biceps, rest after the pair)",
+              "items": [
+                {
+                  "exercise": "B1: seated incline dumbbell curl",
+                  "detail": "3 x 10 - 25 lb dumbbells, bench one notch up, full stretch at the bottom; go straight to B2",
+                  "url": "https://www.youtube.com/watch?v=b4jOP-spQW8",
+                  "sets": 3,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "B2: standing single-arm cable curl",
+                  "detail": "3 x 10 / side - 20 lb stack, elbow glued to your side; rest 60-75 sec, then back to B1",
+                  "url": "https://www.youtube.com/watch?v=njLoCel5lUI",
+                  "sets": 3,
+                  "reps": "10 / side"
+                }
+              ]
+            },
+            {
+              "name": "Ski block",
+              "items": [
+                {
+                  "exercise": "Slow-eccentric goblet squat",
+                  "detail": "3 x 6 - 50 lb dumbbell, 5-sec lower, 1-sec pause at the bottom, drive up. Rest 75 sec.",
+                  "url": "https://www.youtube.com/watch?v=6mf0oa2GGUc",
+                  "sets": 3,
+                  "reps": "6"
+                },
+                {
+                  "exercise": "Weighted wall sit",
+                  "detail": "3 x 50 sec - 40 lb dumbbell on the thighs, knees near 90, shins vertical. Rest 60 sec.",
+                  "url": "https://www.youtube.com/watch?v=6Li55TURhVg",
+                  "sets": 3,
+                  "reps": ""
+                },
+                {
+                  "exercise": "Tibialis raise, back against wall",
+                  "detail": "2 x 20 - toes up slow, control down",
+                  "url": "https://www.youtube.com/watch?v=RXC7tE6IQcc",
+                  "sets": 2,
+                  "reps": "20"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
