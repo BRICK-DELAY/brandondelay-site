@@ -1,6 +1,445 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "weeks": [
+    {
+      "id": "2026-12-06",
+      "title": "Cheesesteaks, tacos, pork chops, quesadillas and fried rice",
+      "notes": "Five dinners for two plus an office snack (Goldfish Cheddar). Ground beef, black olives and frozen chicken breasts are already at home. Extras: half-and-half and Cecelia's Green Goddess salad kit.",
+      "order": {
+        "date": "2026-12-06",
+        "window": "5-8 pm",
+        "status": "ordered",
+        "store": "King Soopers via Instacart",
+        "notes": "Placed Wed Dec 2 at about 3:21 pm (order 21841323684492420), delivery Sun Dec 6 5-8pm, leave at the door. Merchant total at checkout; final receipt settles after delivery.",
+        "subtotal": 65.88,
+        "fees": 4.84,
+        "tax": 1.15,
+        "tip": 6.59,
+        "delivery": 0.0,
+        "total": 78.46,
+        "items": [
+          {
+            "name": "Kroger beef shaved steak",
+            "qty": "14 oz",
+            "price": 8.19,
+            "category": "Meat & seafood",
+            "for": [
+              "philly-cheesesteaks"
+            ]
+          },
+          {
+            "name": "Fresh red hothouse bell pepper",
+            "qty": "1 each",
+            "price": 1.69,
+            "category": "Produce",
+            "for": [
+              "philly-cheesesteaks"
+            ]
+          },
+          {
+            "name": "Pepperidge Farm white hoagie rolls with sesame seeds",
+            "qty": "14.5 oz",
+            "price": 4.99,
+            "category": "Bakery",
+            "for": [
+              "philly-cheesesteaks"
+            ]
+          },
+          {
+            "name": "Kroger smoke flavored provolone slices",
+            "qty": "6 oz",
+            "price": 2.29,
+            "category": "Dairy & eggs",
+            "for": [
+              "philly-cheesesteaks",
+              "chicken-quesadillas"
+            ]
+          },
+          {
+            "name": "McCormick Original taco seasoning mix",
+            "qty": "1 oz",
+            "price": 0.99,
+            "category": "Pantry",
+            "for": [
+              "beef-tacos"
+            ]
+          },
+          {
+            "name": "Mission Super Soft flour tortillas, soft taco size",
+            "qty": "10 ct",
+            "price": 2.89,
+            "category": "Bakery",
+            "for": [
+              "beef-tacos"
+            ]
+          },
+          {
+            "name": "Kroger romaine lettuce hearts",
+            "qty": "1.13 lb",
+            "price": 4.99,
+            "category": "Produce",
+            "for": [
+              "beef-tacos"
+            ]
+          },
+          {
+            "name": "Fresh Roma tomato",
+            "qty": "1 each",
+            "price": 0.52,
+            "category": "Produce",
+            "for": [
+              "beef-tacos"
+            ]
+          },
+          {
+            "name": "Guillermo's medium salsa",
+            "qty": "14 oz",
+            "price": 3.99,
+            "category": "Pantry",
+            "for": [
+              "beef-tacos"
+            ]
+          },
+          {
+            "name": "Kroger boneless center cut pork loin chops",
+            "qty": "32 oz",
+            "price": 10.99,
+            "category": "Meat & seafood",
+            "for": [
+              "garlic-butter-pork-chops"
+            ]
+          },
+          {
+            "name": "Broccoli crown",
+            "qty": "~0.78 lb",
+            "price": 2.02,
+            "category": "Produce",
+            "for": [
+              "garlic-butter-pork-chops"
+            ]
+          },
+          {
+            "name": "Mission flour fajita tortillas",
+            "qty": "10 ct",
+            "price": 2.99,
+            "category": "Bakery",
+            "for": [
+              "chicken-quesadillas"
+            ]
+          },
+          {
+            "name": "Kroger frozen super sweet corn",
+            "qty": "12 oz",
+            "price": 1.49,
+            "category": "Frozen",
+            "for": [
+              "chicken-fried-rice"
+            ]
+          },
+          {
+            "name": "Kroger shredded carrots",
+            "qty": "10 oz",
+            "price": 2.59,
+            "category": "Produce",
+            "for": [
+              "chicken-fried-rice"
+            ]
+          },
+          {
+            "name": "Green onions",
+            "qty": "1 bunch",
+            "price": 1.29,
+            "category": "Produce",
+            "for": [
+              "chicken-fried-rice"
+            ]
+          },
+          {
+            "name": "Kroger half and half",
+            "qty": "half gallon",
+            "price": 5.99,
+            "category": "Dairy & eggs"
+          },
+          {
+            "name": "Taylor Farms Green Goddess chopped salad kit",
+            "qty": "11.57 oz",
+            "price": 4.99,
+            "category": "Produce"
+          },
+          {
+            "name": "Goldfish Cheddar baked snack crackers",
+            "qty": "1 bag",
+            "price": 2.99,
+            "category": "Snacks"
+          }
+        ]
+      },
+      "days": [
+        {
+          "date": "2026-12-06",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "philly-cheesesteaks"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "beef-tacos"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "garlic-butter-pork-chops"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "chicken-quesadillas"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "chicken-fried-rice"
+            }
+          ]
+        }
+      ],
+      "recipes": [
+        {
+          "id": "philly-cheesesteaks",
+          "name": "Philly cheesesteaks with red peppers",
+          "servings": 2,
+          "time_min": 20,
+          "active_min": 20,
+          "ingredients": [
+            {
+              "qty": "14 oz",
+              "item": "shaved steak"
+            },
+            {
+              "qty": "1",
+              "item": "red bell pepper",
+              "note": "sliced thin"
+            },
+            {
+              "qty": "4",
+              "item": "hoagie rolls"
+            },
+            {
+              "qty": "6 slices",
+              "item": "provolone"
+            },
+            {
+              "qty": "",
+              "item": "oil, salt, pepper",
+              "note": "at home"
+            }
+          ],
+          "steps": [
+            "Cook the pepper strips in a little oil, 4 to 5 minutes. Set aside.",
+            "Cook the shaved steak in two batches with salt and pepper, 2 to 3 minutes.",
+            "Return the peppers, lay the provolone on top, cover 1 minute to melt.",
+            "Toast the split rolls and fill."
+          ]
+        },
+        {
+          "id": "beef-tacos",
+          "name": "Beef tacos with black olives",
+          "servings": 2,
+          "time_min": 20,
+          "active_min": 20,
+          "ingredients": [
+            {
+              "qty": "1 lb",
+              "item": "ground beef",
+              "note": "at home"
+            },
+            {
+              "qty": "1 packet",
+              "item": "taco seasoning"
+            },
+            {
+              "qty": "6 to 8",
+              "item": "soft taco flour tortillas"
+            },
+            {
+              "qty": "1 pack",
+              "item": "romaine hearts",
+              "note": "shredded"
+            },
+            {
+              "qty": "1",
+              "item": "Roma tomato",
+              "note": "diced"
+            },
+            {
+              "qty": "",
+              "item": "salsa"
+            },
+            {
+              "qty": "",
+              "item": "sliced black olives",
+              "note": "at home"
+            },
+            {
+              "qty": "",
+              "item": "shredded cheese",
+              "note": "at home"
+            }
+          ],
+          "steps": [
+            "Brown the beef in a large pan over medium-high, 6 to 8 minutes. Drain most of the fat.",
+            "Stir in the taco seasoning and 3 tablespoons water. Simmer 2 to 3 minutes.",
+            "Warm the tortillas in a dry pan or microwave, 20 seconds each.",
+            "Fill with beef, cheese, lettuce, tomato, olives and salsa."
+          ]
+        },
+        {
+          "id": "garlic-butter-pork-chops",
+          "name": "Garlic butter pork chops with broccoli",
+          "servings": 2,
+          "time_min": 30,
+          "active_min": 20,
+          "ingredients": [
+            {
+              "qty": "about 1.5 lb",
+              "item": "boneless center cut pork loin chops"
+            },
+            {
+              "qty": "1",
+              "item": "broccoli crown",
+              "note": "cut into florets"
+            },
+            {
+              "qty": "",
+              "item": "basmati rice",
+              "note": "at home"
+            },
+            {
+              "qty": "",
+              "item": "butter, garlic, oil, salt, pepper",
+              "note": "at home"
+            }
+          ],
+          "steps": [
+            "Heat the oven to 425 F. Roast the oiled, seasoned broccoli 15 to 18 minutes.",
+            "Start the basmati rice, about 15 minutes.",
+            "Sear the seasoned chops 4 to 5 minutes per side until 145 F inside.",
+            "Lower the heat, add 2 tbsp butter and 3 minced garlic cloves, spoon over the chops for 1 minute. Rest 3 minutes and serve."
+          ]
+        },
+        {
+          "id": "chicken-quesadillas",
+          "name": "Chicken quesadillas",
+          "servings": 2,
+          "time_min": 25,
+          "active_min": 20,
+          "ingredients": [
+            {
+              "qty": "about 1 lb",
+              "item": "chicken breast",
+              "note": "frozen at home, thawed and diced"
+            },
+            {
+              "qty": "4",
+              "item": "flour fajita tortillas"
+            },
+            {
+              "qty": "",
+              "item": "provolone left from Sunday, or shredded cheese from home"
+            },
+            {
+              "qty": "",
+              "item": "salt, pepper, oil",
+              "note": "at home"
+            }
+          ],
+          "steps": [
+            "Sear the diced chicken with salt and pepper, about 8 minutes.",
+            "Fill each tortilla with cheese and chicken and fold.",
+            "Cook 2 to 3 minutes per side until crisp."
+          ]
+        },
+        {
+          "id": "chicken-fried-rice",
+          "name": "Chicken fried rice",
+          "servings": 2,
+          "time_min": 25,
+          "active_min": 25,
+          "ingredients": [
+            {
+              "qty": "about 1 lb",
+              "item": "chicken breast",
+              "note": "frozen at home, thawed and diced small"
+            },
+            {
+              "qty": "3 cups",
+              "item": "cooked basmati rice",
+              "note": "cooled; at home"
+            },
+            {
+              "qty": "3",
+              "item": "eggs",
+              "note": "at home"
+            },
+            {
+              "qty": "1 cup",
+              "item": "shredded carrots"
+            },
+            {
+              "qty": "1 cup",
+              "item": "frozen corn"
+            },
+            {
+              "qty": "3",
+              "item": "green onions"
+            },
+            {
+              "qty": "",
+              "item": "soy sauce, oil, garlic",
+              "note": "at home"
+            }
+          ],
+          "steps": [
+            "Sear the diced chicken in oil with salt and pepper, 6 to 8 minutes. Move to a plate.",
+            "Cook the carrots and corn 3 minutes. Push aside, scramble the eggs in the pan, then mix together.",
+            "Add the rice and a little minced garlic, stir 3 to 4 minutes until hot.",
+            "Return the chicken, add 3 tbsp soy sauce and the green onions, toss and serve."
+          ]
+        }
+      ],
+      "pantry": [
+        "basmati rice",
+        "eggs",
+        "butter",
+        "garlic",
+        "soy sauce",
+        "shredded cheese",
+        "ground beef",
+        "black olives",
+        "frozen chicken breasts",
+        "salt",
+        "pepper",
+        "vegetable oil"
+      ]
+    },
     {
       "id": "2026-11-29",
       "title": "Ramen, cheesesteaks and quesadillas",
