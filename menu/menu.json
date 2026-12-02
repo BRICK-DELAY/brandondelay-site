@@ -446,10 +446,10 @@
       "notes": "Three dinners for two plus an office snack (Goldfish Cheddar). Brandon swapped pork chops and honey garlic thighs for Philly cheesesteaks and chicken alfredo; Cecelia then dropped shrimp scampi and the alfredo, and removed the pork tenderloin, ginger, black olives and others from the cart. Ramen uses leftover pork chops from home and skips fresh ginger. Cecelia added coffee and a salad kit.",
       "order": {
         "date": "2026-11-29",
-        "window": "Sunday evening, not yet selected",
-        "status": "in_cart",
+        "window": "skipped",
+        "status": "skipped",
         "store": "King Soopers via Instacart",
-        "notes": "Draft cart only, not ordered. Item subtotal after loyalty savings; Sunday delivery window and final all-in not available yet.",
+        "notes": "Brandon skipped this week (travel); the draft cart was never ordered.",
         "items": [
           {
             "name": "Perdue fresh boneless skinless chicken thighs",
