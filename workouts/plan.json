@@ -5701,30 +5701,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-03-easy-run-2287",
-          "title": "Easy run",
-          "duration_min": 25,
-          "notes": "Easy outdoor run, 20-30 min at a conversational pace - you should be able to talk the whole way. Keep it genuinely easy after the leg circuit.",
-          "sections": [
-            {
-              "name": "Run",
-              "items": [
-                {
-                  "exercise": "Easy outdoor run",
-                  "detail": "20-30 min, easy conversational pace"
-                }
-              ]
-            }
-          ],
-          "date": "2026-11-03",
-          "generated_by": "Instinct",
-          "completed": "2026-11-04",
-          "feedback": {
-            "rating": "right",
-            "note": "Good cause I was short on time. I also did some deep core and copenhagens"
-          }
-        },
-        {
           "id": "2026-11-04-hyrox-style-pairs-5x8p",
           "title": "HYROX-style: pairs",
           "duration_min": 35,
@@ -6967,7 +6943,12 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-03",
+          "feedback": {
+            "rating": "easy",
+            "note": "The workout part took 7min37sec. I did another round since it was too short"
+          }
         },
         {
           "id": "2026-11-30-own-workout-qb1z",
@@ -7390,6 +7371,17 @@
           "reps": 269,
           "feedback": {
             "rating": "right"
+          }
+        },
+        {
+          "id": "2026-11-15-hyrox-style-chipper-fr5a",
+          "date": "2026-12-03",
+          "planned": "2026-11-15",
+          "title": "HYROX-style: chipper",
+          "reps": 168,
+          "feedback": {
+            "rating": "easy",
+            "note": "The workout part took 7min37sec. I did another round since it was too short"
           }
         }
       ],
