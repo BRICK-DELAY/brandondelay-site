@@ -6988,6 +6988,91 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-16-legs-a-strength-g7xd",
+          "title": "Legs A: strength",
+          "date": "2026-11-16",
+          "generated_by": "instinct",
+          "duration_min": 45,
+          "notes": "Legs A, fourth variant - squat holds at 160 after your note that 170 only worked for one set, hip thrust and RDL stay where they were, reverse lunges swap in for the Bulgarians, Copenhagens stay as the finisher. Nothing overhead, nothing hanging.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "90/90 hip stretch",
+                  "detail": "1 x 6 / side - slow rotations, tall chest",
+                  "url": "https://www.youtube.com/watch?v=2uW-9KD5XOM"
+                },
+                {
+                  "exercise": "Unweighted hip hinges",
+                  "detail": "1 x 10 - push hips back, flat back",
+                  "url": "https://www.youtube.com/watch?v=kDso8FRbpmU"
+                },
+                {
+                  "exercise": "Light goblet squat groove",
+                  "detail": "1 x 10 - 15 lb dumbbell, easy depth, wake the pattern up",
+                  "url": "https://www.youtube.com/watch?v=6mf0oa2GGUc"
+                }
+              ]
+            },
+            {
+              "name": "Main",
+              "items": [
+                {
+                  "exercise": "Barbell back squat",
+                  "detail": "4 x 6 - 160 lb. Warm up: empty bar, 95, 135, 150, then working sets. Rest 2-3 min. 170 waits for a stronger day.",
+                  "url": "https://www.youtube.com/watch?v=-bJIpOq-LWk",
+                  "sets": 4,
+                  "reps": "6"
+                },
+                {
+                  "exercise": "Barbell hip thrust",
+                  "detail": "4 x 10 - 205 lb. Pause and squeeze at the top. Rest 2 min.",
+                  "url": "https://www.youtube.com/watch?v=Zp26q4BY5HE",
+                  "sets": 4,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "Dumbbell Romanian deadlift",
+                  "detail": "3 x 10 - 50 lb dumbbells. If the shoulder grumbles, drop to 45s and keep the reps. Rest 90 sec.",
+                  "url": "https://www.youtube.com/watch?v=hQgFixeXdZo",
+                  "sets": 3,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "Alternating dumbbell reverse lunge",
+                  "detail": "3 x 8 / side - 25 lb dumbbells, controlled step back, tall chest. Rest 90 sec.",
+                  "url": "https://www.youtube.com/watch?v=Tc_w71tB7Hw",
+                  "sets": 3,
+                  "reps": "8 / side"
+                },
+                {
+                  "exercise": "Copenhagen side plank, short lever",
+                  "detail": "3 x 20 sec / side - top knee on the bench, bottom leg tucked, hips high. Rest 45 sec.",
+                  "url": "https://www.youtube.com/watch?v=khX9SaB0QEs",
+                  "sets": 3,
+                  "reps": "20 sec / side"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 30 sec / side - lie back, ankle on opposite knee, pull in gently",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "2 x 30 sec / side - squeeze the glute, stand tall",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
