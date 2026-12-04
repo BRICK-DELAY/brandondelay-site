@@ -7054,6 +7054,142 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-17-arms-and-abs-a-m3kq",
+          "title": "Arms and abs A",
+          "date": "2026-11-17",
+          "generated_by": "instinct",
+          "duration_min": 45,
+          "notes": "Arms and abs A, fourth variant - bench adds a fourth set at 95, skull crushers move up to your 30s, kickbacks and hammer curls rotate in, and the abs work cycles through dead bug, Pallof and side plank. Nothing overhead, nothing hanging.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Band pull-apart",
+                  "detail": "1 x 15 - light band, ribs down, squeeze between the shoulder blades",
+                  "url": "https://www.youtube.com/watch?v=qi2y-eI_kuI",
+                  "sets": 1,
+                  "reps": "15"
+                },
+                {
+                  "exercise": "Scap push-ups",
+                  "detail": "1 x 10 - arms straight, shoulder blades glide",
+                  "url": "https://www.youtube.com/watch?v=iQP1BBmwAgg",
+                  "sets": 1,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "Light barbell bench groove",
+                  "detail": "1 x 10 - empty bar, rehearse the press path",
+                  "url": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+                  "sets": 1,
+                  "reps": "10"
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "Barbell bench press",
+                  "detail": "4 x 8 - 95 lb. Adds one set at the weight that felt right - keep 2 clean reps in reserve. Rest 2 min.",
+                  "url": "https://www.youtube.com/watch?v=CjHIKDQ4RQo",
+                  "sets": 4,
+                  "reps": "8"
+                }
+              ]
+            },
+            {
+              "name": "Superset A (rest after the pair)",
+              "items": [
+                {
+                  "exercise": "A1: dumbbell triceps kickback",
+                  "detail": "3 x 12 / side - 15 lb, upper arm parallel to the floor, extend fully; go straight to A2",
+                  "url": "https://www.youtube.com/watch?v=6SS6K3lAwZ8",
+                  "sets": 3,
+                  "reps": "12 / side"
+                },
+                {
+                  "exercise": "A2: dead bug",
+                  "detail": "3 x 8 / side - slow, low back stays pressed down; rest 75-90 sec, then back to A1",
+                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws",
+                  "sets": 3,
+                  "reps": "8 / side"
+                }
+              ]
+            },
+            {
+              "name": "Superset B (rest after the pair)",
+              "items": [
+                {
+                  "exercise": "B1: dumbbell hammer curl",
+                  "detail": "3 x 12 - 20 lb dumbbells, elbows pinned, no swinging; go straight to B2",
+                  "url": "https://www.youtube.com/watch?v=obovFxPjXSM",
+                  "sets": 3,
+                  "reps": "12"
+                },
+                {
+                  "exercise": "B2: pallof press",
+                  "detail": "3 x 10 / side - band anchored at chest height, press straight out and resist the twist; rest 75-90 sec, then back to B1",
+                  "url": "https://www.youtube.com/watch?v=HXrLaqNIkTs",
+                  "sets": 3,
+                  "reps": "10 / side"
+                }
+              ]
+            },
+            {
+              "name": "Superset C (rest after the pair)",
+              "items": [
+                {
+                  "exercise": "C1: dumbbell skull crusher",
+                  "detail": "3 x 10 - 30 lb dumbbells (your step up), lying on the bench, lower beside your ears; go straight to C2",
+                  "url": "https://www.youtube.com/watch?v=ir5PsbniVSc",
+                  "sets": 3,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "C2: side plank",
+                  "detail": "3 x 25 sec / side - hips high, straight line head to heels; rest 60-75 sec, then back to C1",
+                  "url": "https://www.youtube.com/watch?v=rCxF2nG9vQ0",
+                  "sets": 3,
+                  "reps": "25 sec / side"
+                }
+              ]
+            },
+            {
+              "name": "Shoulders (light)",
+              "items": [
+                {
+                  "exercise": "Dumbbell lateral raise",
+                  "detail": "3 x 15 - 10 lb dumbbells, lead with the elbow to shoulder height, no higher, no swinging. Rest 45 sec.",
+                  "url": "https://www.youtube.com/watch?v=Y29xKcze8Ik",
+                  "sets": 3,
+                  "reps": "15"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Cross-body shoulder stretch",
+                  "detail": "2 x 30 sec / side - gentle, no forcing",
+                  "url": "https://www.youtube.com/watch?v=O5bFanxcpWE",
+                  "sets": 2,
+                  "reps": ""
+                },
+                {
+                  "exercise": "Gentle triceps stretch",
+                  "detail": "2 x 30 sec / side - easy, no pulling on the elbow",
+                  "url": "https://www.youtube.com/watch?v=cPTrm13hSSo",
+                  "sets": 2,
+                  "reps": ""
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
