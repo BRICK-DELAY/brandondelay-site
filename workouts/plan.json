@@ -3894,7 +3894,7 @@
               ]
             }
           ],
-          "completed": "2026-12-05",
+          "completed": null,
           "feedback": {
             "rating": "easy"
           }
@@ -4305,16 +4305,6 @@
           "reps": 323,
           "feedback": {
             "rating": "right"
-          }
-        },
-        {
-          "id": "2026-11-19-shoulders-and-abs-873m",
-          "date": "2026-12-05",
-          "planned": "2026-11-19",
-          "title": "Shoulders and abs",
-          "reps": 355,
-          "feedback": {
-            "rating": "easy"
           }
         }
       ],
