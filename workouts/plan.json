@@ -7065,6 +7065,101 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-18-legs-b-rounds-v9nc",
+          "title": "Legs B: rounds",
+          "date": "2026-11-18",
+          "generated_by": "instinct",
+          "duration_min": 40,
+          "notes": "Legs B, rounds format this time - 4 rounds through 5 stations, resting only between rounds. Loads stay where your actuals put them: goblet at 40, lunges and step-ups at 25s, the 40 lb dumbbell on your hips for the glute bridges. Nothing overhead, nothing hanging.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 8 / side - tall, easy swings",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI",
+                  "sets": 1,
+                  "reps": "8 / side"
+                },
+                {
+                  "exercise": "Bodyweight squat",
+                  "detail": "1 x 10 - full comfortable depth",
+                  "url": "https://www.youtube.com/watch?v=m0GcZ24pK6k",
+                  "sets": 1,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "Band glute bridge",
+                  "detail": "1 x 15 - band above the knees, squeeze hard at the top",
+                  "url": "https://www.youtube.com/watch?v=Z3cY3d3BBo4",
+                  "sets": 1,
+                  "reps": "15"
+                }
+              ]
+            },
+            {
+              "name": "Rounds (4 rounds, rest 90 sec between rounds, move station to station)",
+              "items": [
+                {
+                  "exercise": "Round station 1 - Goblet squat",
+                  "detail": "4 x 12 - 40 lb dumbbell, chest tall, full depth",
+                  "url": "https://www.youtube.com/watch?v=6mf0oa2GGUc",
+                  "sets": 4,
+                  "reps": "12"
+                },
+                {
+                  "exercise": "Round station 2 - Alternating dumbbell reverse lunge",
+                  "detail": "4 x 8 / side - 25 lb dumbbells, controlled step back",
+                  "url": "https://www.youtube.com/watch?v=Tc_w71tB7Hw",
+                  "sets": 4,
+                  "reps": "8 / side"
+                },
+                {
+                  "exercise": "Round station 3 - Step-up to knee drive",
+                  "detail": "4 x 10 / side - 25 lb dumbbells, drive the knee up at the top",
+                  "url": "https://www.youtube.com/watch?v=DxUNi119Qzs",
+                  "sets": 4,
+                  "reps": "10 / side"
+                },
+                {
+                  "exercise": "Round station 4 - Dumbbell swing",
+                  "detail": "4 x 15 - 35 lb dumbbell, snap the hips, bell to chest height",
+                  "url": "https://www.youtube.com/watch?v=cfYt7Q21w_0",
+                  "sets": 4,
+                  "reps": "15"
+                },
+                {
+                  "exercise": "Round station 5 - Band glute bridge",
+                  "detail": "4 x 15 - band above the knees, 40 lb dumbbell on your hips, pause at the top",
+                  "url": "https://www.youtube.com/watch?v=Z3cY3d3BBo4",
+                  "sets": 4,
+                  "reps": "15"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 30 sec / side - lie back, ankle on opposite knee, pull in gently",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0",
+                  "sets": 2,
+                  "reps": ""
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "2 x 30 sec / side - squeeze the glute, stand tall",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM",
+                  "sets": 2,
+                  "reps": ""
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
