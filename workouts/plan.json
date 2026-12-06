@@ -3900,6 +3900,85 @@
           }
         },
         {
+          "id": "2026-12-06-legs-g4tj",
+          "title": "Legs",
+          "date": "2026-12-06",
+          "generated_by": "Instinct",
+          "notes": "Legs - Bulgarian split squats lead for the first time, stepping to 20s since the 20-lb lunges felt right, and the hip thrust keeps its 3 x 20 at 135 track. One superset pairs the cable pull-through with lateral lunges. None of these lifts ran earlier this week.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 8 / side - tall, easy swings",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Unweighted hip hinges",
+                  "detail": "1 x 10 - push hips back, flat back",
+                  "url": "https://www.youtube.com/watch?v=kDso8FRbpmU"
+                },
+                {
+                  "exercise": "Floor glute bridge",
+                  "detail": "1 x 12 - squeeze hard at the top, 1-second hold",
+                  "url": "https://www.youtube.com/watch?v=Z3cY3d3BBo4"
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "Dumbbell Bulgarian split squat",
+                  "detail": "3 x 8 / leg - 20 lb dumbbells (up from 15s), rear foot on the bench, slow 3-sec lower, drive through the front heel. Rest 90 sec.",
+                  "url": "https://www.youtube.com/watch?v=4Qnfw1FqWxQ"
+                }
+              ]
+            },
+            {
+              "name": "Strength block",
+              "items": [
+                {
+                  "exercise": "Barbell hip thrust",
+                  "detail": "3 x 20 - 135 lb. Warm up with the empty bar, then a light plate set, then working sets. Pause and squeeze 1 second at the top of every rep. Rest 90 sec.",
+                  "url": "https://www.youtube.com/watch?v=Zp26q4BY5HE"
+                }
+              ]
+            },
+            {
+              "name": "Superset (cable + dumbbell, rest after the pair)",
+              "items": [
+                {
+                  "exercise": "A: cable pull-through",
+                  "detail": "3 x 15 - 30 stack, rope between the legs, hips back then snap through, squeeze at the top; go straight to B",
+                  "url": "https://www.youtube.com/watch?v=OkcryKUZTZs"
+                },
+                {
+                  "exercise": "B: lateral lunge",
+                  "detail": "3 x 8 / side - one 10 lb dumbbell at the chest, sit into the hip, drive back to center; rest 60-75 sec, then back to A",
+                  "url": "https://www.youtube.com/watch?v=4NlJdSzHeUg"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 45 sec / side - lie back, ankle on opposite knee, pull in gently",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "2 x 45 sec / side - squeeze the glute, stand tall",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "2026-11-28-back-and-bis-tyie",
           "title": "Back and bis",
           "date": "2026-11-28",
