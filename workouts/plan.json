@@ -3967,6 +3967,90 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-12-07-chest-and-tris-k2xd",
+          "title": "Chest and tris",
+          "date": "2026-12-07",
+          "generated_by": "Instinct",
+          "notes": "Chest and tris - close-grip bench leads for the first time (your 45 x 12 was smooth, so 55 today; warm up with the empty bar first). Pushdowns use the straight bar at your 90, the overhead extension at your 25. Each superset pairs one cable move with one dumbbell move. None of these lifts ran last week.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Arm circles and shoulder rolls",
+                  "detail": "45 sec total, small pain-free circles both directions",
+                  "url": "https://www.youtube.com/watch?v=3STTSi_jdHk"
+                },
+                {
+                  "exercise": "Scap push-ups",
+                  "detail": "1 x 10 - arms straight, shoulder blades glide together and apart",
+                  "url": "https://www.youtube.com/watch?v=iQP1BBmwAgg"
+                },
+                {
+                  "exercise": "Light dumbbell bench groove",
+                  "detail": "1 x 10 - 10 lb dumbbells, groove the pressing path",
+                  "url": "https://www.youtube.com/watch?v=i1fywF_g-1U"
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "Close-grip barbell bench press",
+                  "detail": "3 x 8 - 55 lb (45 bar + a 5 per side). Warm up with the empty bar, then 45, then working sets. Hands just inside shoulder width, elbows tuck. If the last set grinds, finish at 45 and add reps. Rest 90 sec.",
+                  "url": "https://www.youtube.com/watch?v=nEF0bv2FW94"
+                }
+              ]
+            },
+            {
+              "name": "Superset 1 (rest after the pair)",
+              "items": [
+                {
+                  "exercise": "A1: dumbbell flat bench press",
+                  "detail": "3 x 10 - 30 lb dumbbells, full range, pause the last rep of each set at the bottom; go straight to A2",
+                  "url": "https://www.youtube.com/watch?v=i1fywF_g-1U"
+                },
+                {
+                  "exercise": "A2: straight-bar triceps pushdown",
+                  "detail": "3 x 12 - 90 stack with the straight-bar attachment (your weight), elbows pinned, full lockout; rest 60-75 sec, then back to A1",
+                  "url": "https://www.youtube.com/watch?v=pfUB77aCMFM"
+                }
+              ]
+            },
+            {
+              "name": "Superset 2 (rest after the pair)",
+              "items": [
+                {
+                  "exercise": "B1: low-to-high cable fly",
+                  "detail": "3 x 12 - 15 stack per side, sweep up and together, squeeze at the top; go straight to B2",
+                  "url": "https://www.youtube.com/watch?v=eQ_NBB6OBH4"
+                },
+                {
+                  "exercise": "B2: overhead dumbbell triceps extension",
+                  "detail": "3 x 12 - one 25 lb dumbbell held with both hands (your weight), elbows by the ears, full stretch at the bottom; rest 60-75 sec, then back to B1",
+                  "url": "https://www.youtube.com/watch?v=bRJWHiu_J4k"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Doorway pec stretch",
+                  "detail": "2 x 30 sec / side - forearm on the frame, step through gently",
+                  "url": "https://www.youtube.com/watch?v=jRY9-4VTCcw"
+                },
+                {
+                  "exercise": "Cross-body shoulder stretch",
+                  "detail": "2 x 30 sec / side - soft arm, no pulling on the elbow",
+                  "url": "https://www.youtube.com/watch?v=O5bFanxcpWE"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
