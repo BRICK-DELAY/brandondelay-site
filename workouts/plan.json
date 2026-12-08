@@ -6929,6 +6929,140 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-19-arms-and-abs-b-r8cw",
+          "title": "Arms and abs B",
+          "date": "2026-11-19",
+          "generated_by": "instinct",
+          "duration_min": 45,
+          "notes": "Arms and abs B - dumbbell bench steps to 40s and skull crushers to 35s after Monday felt easy, and the seated shoulder press comes back at a light 20s now that overhead work is cleared - go slow and stop if anything pinches. Rows hold at 35.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Band pull-apart",
+                  "detail": "1 x 15 - light band, ribs down, squeeze between the shoulder blades",
+                  "url": "https://www.youtube.com/watch?v=qi2y-eI_kuI",
+                  "sets": 1,
+                  "reps": "15"
+                },
+                {
+                  "exercise": "Arm circles and shoulder rolls",
+                  "detail": "45 sec total, easy pain-free circles",
+                  "url": "https://www.youtube.com/watch?v=3STTSi_jdHk"
+                },
+                {
+                  "exercise": "Light dumbbell bench groove",
+                  "detail": "1 x 10 - 15 lb dumbbells, groove the press path",
+                  "url": "https://www.youtube.com/watch?v=i1fywF_g-1U",
+                  "sets": 1,
+                  "reps": "10"
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "Dumbbell flat bench press",
+                  "detail": "4 x 8 - 40 lb dumbbells (up from 35s), 2 clean reps in reserve. Rest 90 sec.",
+                  "url": "https://www.youtube.com/watch?v=i1fywF_g-1U",
+                  "sets": 4,
+                  "reps": "8"
+                }
+              ]
+            },
+            {
+              "name": "Shoulders (overhead returns - light)",
+              "items": [
+                {
+                  "exercise": "Seated dumbbell overhead press",
+                  "detail": "3 x 10 - 20 lb dumbbells, bench upright, ribs down, press to just shy of lockout. First weighted overhead work back - slow reps, stop if the shoulder pinches. Rest 75 sec.",
+                  "url": "https://www.youtube.com/watch?v=b5JzUH8gsOg",
+                  "sets": 3,
+                  "reps": "10"
+                }
+              ]
+            },
+            {
+              "name": "Superset A (rest after the pair)",
+              "items": [
+                {
+                  "exercise": "A1: one-arm dumbbell row",
+                  "detail": "3 x 10 / side - 35 lb dumbbell, brace on the bench, pull to the hip; go straight to A2",
+                  "url": "https://www.youtube.com/watch?v=ZRSGpBUVcNw",
+                  "sets": 3,
+                  "reps": "10 / side"
+                },
+                {
+                  "exercise": "A2: pallof press",
+                  "detail": "3 x 10 / side - band anchored at chest height, press straight out and resist the twist; rest 60-75 sec, then back to A1",
+                  "url": "https://www.youtube.com/watch?v=HXrLaqNIkTs",
+                  "sets": 3,
+                  "reps": "10 / side"
+                }
+              ]
+            },
+            {
+              "name": "Superset B (rest after the pair)",
+              "items": [
+                {
+                  "exercise": "B1: dumbbell skull crusher",
+                  "detail": "3 x 10 - 35 lb dumbbells (up from 30s), lying on the bench, lower beside your ears; go straight to B2",
+                  "url": "https://www.youtube.com/watch?v=ir5PsbniVSc",
+                  "sets": 3,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "B2: incline dumbbell curl",
+                  "detail": "3 x 10 - 20 lb dumbbells on the incline bench, long stretch at the bottom; rest 60-75 sec, then back to B1",
+                  "url": "https://www.youtube.com/watch?v=b4jOP-spQW8",
+                  "sets": 3,
+                  "reps": "10"
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "items": [
+                {
+                  "exercise": "Dead bug",
+                  "detail": "3 x 8 / side - slow, low back stays pressed down",
+                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws",
+                  "sets": 3,
+                  "reps": "8 / side"
+                },
+                {
+                  "exercise": "Side plank",
+                  "detail": "3 x 25 sec / side - hips high, straight line head to heels",
+                  "url": "https://www.youtube.com/watch?v=rCxF2nG9vQ0",
+                  "sets": 3,
+                  "reps": "25 sec / side"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Cross-body shoulder stretch",
+                  "detail": "2 x 30 sec / side - gentle, no forcing",
+                  "url": "https://www.youtube.com/watch?v=O5bFanxcpWE",
+                  "sets": 2,
+                  "reps": ""
+                },
+                {
+                  "exercise": "Child's pose lat stretch",
+                  "detail": "2 x 30 sec / side - sink back, reach long",
+                  "url": "https://www.youtube.com/watch?v=4-KNgnK9fH0",
+                  "sets": 2,
+                  "reps": ""
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
