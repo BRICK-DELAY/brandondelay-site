@@ -5670,75 +5670,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-07-legs-b-circuit-q7m2",
-          "title": "Back and rear delts",
-          "date": "2026-11-09",
-          "generated_by": "instinct",
-          "duration_min": 40,
-          "notes": "Gap fill from your log: pickleball + yoga Sunday covered cardio and legs, but nothing has worked your back/pulling side in over a week - flagging that and filling it here. Your legs B circuit is retired (legs are your most-covered area right now); arms+abs B stays as tomorrow's option. Rows start at 30 - tell me how they feel.",
-          "sections": [
-            {
-              "name": "Warm-up",
-              "items": [
-                {
-                  "exercise": "Band pull-apart",
-                  "detail": "1 x 15 - light band, squeeze shoulder blades",
-                  "url": "https://www.youtube.com/watch?v=qi2y-eI_kuI"
-                },
-                {
-                  "exercise": "Cat-cow",
-                  "detail": "1 x 8 - slow, full range",
-                  "url": "https://www.youtube.com/watch?v=kSqqxNCecHE"
-                }
-              ]
-            },
-            {
-              "name": "Main",
-              "items": [
-                {
-                  "exercise": "One-arm dumbbell row",
-                  "detail": "4 x 10 / side - 30 lb",
-                  "url": "https://www.youtube.com/watch?v=ZRSGpBUVcNw"
-                },
-                {
-                  "exercise": "Chest-supported dumbbell row",
-                  "detail": "3 x 12 - 20 lb / hand, incline bench",
-                  "url": "https://www.youtube.com/watch?v=4ytfYSTfyKw"
-                },
-                {
-                  "exercise": "Dumbbell Romanian deadlift",
-                  "detail": "3 x 12 - 45 lb / hand",
-                  "url": "https://www.youtube.com/watch?v=hQgFixeXdZo"
-                },
-                {
-                  "exercise": "Dumbbell rear-delt fly",
-                  "detail": "3 x 15 - 10 lb / hand",
-                  "url": "https://www.youtube.com/watch?v=G-xcPz-0A48"
-                },
-                {
-                  "exercise": "Superman hold",
-                  "detail": "3 x 30 sec",
-                  "url": "https://www.youtube.com/watch?v=g0Kr9Wd3CeQ"
-                }
-              ]
-            },
-            {
-              "name": "Cooldown",
-              "items": [
-                {
-                  "exercise": "Child's pose lat stretch",
-                  "detail": "1 x 45 sec / side",
-                  "url": "https://www.youtube.com/watch?v=4-KNgnK9fH0"
-                }
-              ]
-            }
-          ],
-          "completed": "2026-11-09",
-          "feedback": {
-            "note": "Felt good. Could go up on weight for the rows. I did 5 min or cores after"
-          }
-        },
-        {
           "id": "2026-11-08-arms-and-abs-b-t4x6",
           "title": "Arms and abs",
           "date": "2026-11-08",
@@ -6854,7 +6785,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-07",
+          "feedback": {
+            "rating": "easy"
+          }
         },
         {
           "id": "2026-11-18-legs-b-rounds-v9nc",
@@ -7354,6 +7289,16 @@
           "title": "Own workout",
           "unreported": true,
           "selflog": {}
+        },
+        {
+          "id": "2026-11-17-arms-and-abs-a-m3kq",
+          "date": "2026-12-07",
+          "planned": "2026-11-17",
+          "title": "Arms and abs A",
+          "reps": 358,
+          "feedback": {
+            "rating": "easy"
+          }
         }
       ],
       "rest": [
