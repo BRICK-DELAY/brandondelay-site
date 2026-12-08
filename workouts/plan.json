@@ -1637,7 +1637,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-08",
+          "feedback": {
+            "note": "Single arm dumbell press was heavy on the left side. Last set of DB front raise only got 10. Could have gone heavier on the face pulls"
+          }
         },
         {
           "id": "2026-12-01-back-and-bis-blfo",
@@ -1902,6 +1906,16 @@
           "reps": 293,
           "feedback": {
             "rating": "right"
+          }
+        },
+        {
+          "id": "2026-11-26-shoulders-and-abs-p8dv",
+          "date": "2026-12-08",
+          "planned": "2026-11-26",
+          "title": "Shoulders and abs",
+          "reps": 299,
+          "feedback": {
+            "note": "Single arm dumbell press was heavy on the left side. Last set of DB front raise only got 10. Could have gone heavier on the face pulls"
           }
         }
       ],
