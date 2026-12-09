@@ -1,6 +1,415 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "weeks": [
+    {
+      "id": "2026-12-13",
+      "title": "Shrimp scampi, Boursin salmon, beef and broccoli, chicken Alfredo and cheeseburgers",
+      "notes": "Five dinners for two plus an office snack (Cheez-It Original). Includes the creamy Boursin salmon with spinach Brandon asked for on Dec 3. Black olives, basmati rice, butter, garlic, soy sauce, cheeses and oil are already at home.",
+      "order": {
+        "date": "2026-12-13",
+        "window": "5-8 pm",
+        "status": "in_cart",
+        "store": "King Soopers via Instacart",
+        "notes": "Draft cart only, not ordered. Sunday 5-8pm window selected, not reserved. Merchant checkout total $95.59 as of Dec 9 (items $81.00, delivery $0, 10% tip included).",
+        "items": [
+          {
+            "name": "Kroger Fresh Farm Raised Atlantic Salmon Fillet Portion",
+            "qty": "16 oz",
+            "price": 12.99,
+            "category": "Meat & seafood",
+            "for": [
+              "creamy-boursin-salmon"
+            ]
+          },
+          {
+            "name": "Kroger Wild Caught Medium Raw Gulf Shrimp, Peeled & Deveined",
+            "qty": "1 pkg",
+            "price": 8.99,
+            "category": "Meat & seafood",
+            "for": [
+              "shrimp-scampi-penne"
+            ]
+          },
+          {
+            "name": "Kroger Beef Shaved Steak",
+            "qty": "14 oz",
+            "price": 7.99,
+            "category": "Meat & seafood",
+            "for": [
+              "beef-and-broccoli-stir-fry"
+            ]
+          },
+          {
+            "name": "Simple Truth Natural Boneless & Skinless Chicken Breast Tenders",
+            "qty": "~1.2 lb",
+            "price": 6.99,
+            "category": "Meat & seafood",
+            "for": [
+              "chicken-alfredo-penne"
+            ]
+          },
+          {
+            "name": "Kroger 80/20 Ground Beef Tray",
+            "qty": "1 lb",
+            "price": 7.99,
+            "category": "Meat & seafood",
+            "for": [
+              "skillet-cheeseburgers-fries"
+            ]
+          },
+          {
+            "name": "Kroger Baby Spinach",
+            "qty": "1 bag",
+            "price": 3.99,
+            "category": "Produce",
+            "for": [
+              "creamy-boursin-salmon"
+            ]
+          },
+          {
+            "name": "Broccoli crown",
+            "qty": "1 each",
+            "price": 1.94,
+            "category": "Produce",
+            "for": [
+              "beef-and-broccoli-stir-fry"
+            ]
+          },
+          {
+            "name": "Fresh medium lemon",
+            "qty": "1 each",
+            "price": 0.59,
+            "category": "Produce",
+            "for": [
+              "shrimp-scampi-penne"
+            ]
+          },
+          {
+            "name": "Boursin Garlic & Fine Herbs Gourmet Cheese",
+            "qty": "5.3 oz",
+            "price": 9.99,
+            "category": "Dairy & eggs",
+            "for": [
+              "creamy-boursin-salmon"
+            ]
+          },
+          {
+            "name": "Kroger Heavy Whipping Cream",
+            "qty": "1 pint",
+            "price": 3.99,
+            "category": "Dairy & eggs",
+            "for": [
+              "creamy-boursin-salmon"
+            ]
+          },
+          {
+            "name": "Kroger Penne Rigate Pasta",
+            "qty": "1 box",
+            "price": 1.59,
+            "category": "Pantry",
+            "for": [
+              "shrimp-scampi-penne",
+              "chicken-alfredo-penne"
+            ]
+          },
+          {
+            "name": "Classico Creamy Alfredo Pasta Sauce",
+            "qty": "15 oz",
+            "price": 2.99,
+            "category": "Pantry",
+            "for": [
+              "chicken-alfredo-penne"
+            ]
+          },
+          {
+            "name": "Kroger White Hamburger Buns",
+            "qty": "1 pkg",
+            "price": 1.99,
+            "category": "Bakery",
+            "for": [
+              "skillet-cheeseburgers-fries"
+            ]
+          },
+          {
+            "name": "Ore-Ida Crispy Crinkles Crinkle-Cut Frozen French Fries",
+            "qty": "1 bag",
+            "price": 4.99,
+            "category": "Frozen",
+            "for": [
+              "skillet-cheeseburgers-fries"
+            ]
+          },
+          {
+            "name": "Cheez-It Crackers Original",
+            "qty": "1 box",
+            "price": 3.99,
+            "category": "Snacks",
+            "for": []
+          }
+        ],
+        "subtotal": 81.0
+      },
+      "days": [
+        {
+          "date": "2026-12-13",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "shrimp-scampi-penne"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "creamy-boursin-salmon"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "beef-and-broccoli-stir-fry"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "chicken-alfredo-penne"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "skillet-cheeseburgers-fries"
+            }
+          ]
+        }
+      ],
+      "recipes": [
+        {
+          "id": "shrimp-scampi-penne",
+          "name": "Shrimp scampi penne",
+          "servings": 2,
+          "time_min": 25,
+          "active_min": 25,
+          "ingredients": [
+            {
+              "qty": "12 oz",
+              "item": "medium raw shrimp, peeled and deveined"
+            },
+            {
+              "qty": "8 oz",
+              "item": "penne",
+              "note": "half the box"
+            },
+            {
+              "qty": "1",
+              "item": "lemon"
+            },
+            {
+              "qty": "3 tbsp",
+              "item": "butter",
+              "note": "at home"
+            },
+            {
+              "qty": "3 cloves",
+              "item": "garlic",
+              "note": "at home"
+            },
+            {
+              "qty": "",
+              "item": "parmesan, parsley, salt, pepper",
+              "note": "at home"
+            }
+          ],
+          "steps": [
+            "Boil the penne in salted water about 10 minutes. Save a cup of pasta water, then drain.",
+            "Melt the butter over medium. Cook the garlic 30 seconds, add the shrimp with salt and pepper, 2 to 3 minutes per side until pink.",
+            "Add the lemon juice and a splash of pasta water. Toss in the penne.",
+            "Finish with parmesan and parsley."
+          ]
+        },
+        {
+          "id": "creamy-boursin-salmon",
+          "name": "Creamy Boursin salmon with spinach",
+          "servings": 2,
+          "time_min": 30,
+          "active_min": 30,
+          "ingredients": [
+            {
+              "qty": "16 oz",
+              "item": "salmon fillet portion",
+              "note": "cut in 2"
+            },
+            {
+              "qty": "1 bag",
+              "item": "baby spinach"
+            },
+            {
+              "qty": "1/2 cup",
+              "item": "heavy cream"
+            },
+            {
+              "qty": "5.3 oz",
+              "item": "Boursin Garlic and Fine Herbs cheese"
+            },
+            {
+              "qty": "",
+              "item": "basmati rice",
+              "note": "at home"
+            },
+            {
+              "qty": "",
+              "item": "oil, butter, garlic powder, onion powder, salt, pepper",
+              "note": "at home"
+            },
+            {
+              "qty": "pinch",
+              "item": "paprika",
+              "note": "if you have it"
+            }
+          ],
+          "steps": [
+            "Pat the salmon dry. Season both sides with salt, pepper, garlic powder, onion powder and paprika.",
+            "Sear in oil over medium-high 2 to 3 minutes per side. Set aside.",
+            "Lower the heat, melt 2 tbsp butter in the same pan, wilt in the spinach.",
+            "Add the cream and Boursin. Stir until smooth. Taste for salt and pepper.",
+            "Return the salmon, spoon sauce over it, warm 1 to 2 minutes. Serve over basmati rice."
+          ]
+        },
+        {
+          "id": "beef-and-broccoli-stir-fry",
+          "name": "Beef and broccoli stir fry",
+          "servings": 2,
+          "time_min": 20,
+          "active_min": 20,
+          "ingredients": [
+            {
+              "qty": "14 oz",
+              "item": "shaved steak"
+            },
+            {
+              "qty": "1",
+              "item": "broccoli crown",
+              "note": "cut into florets"
+            },
+            {
+              "qty": "",
+              "item": "basmati rice",
+              "note": "at home"
+            },
+            {
+              "qty": "",
+              "item": "soy sauce, garlic, cornstarch, oil",
+              "note": "at home"
+            }
+          ],
+          "steps": [
+            "Start the basmati rice. Mix 1/4 cup soy sauce, 1 tbsp cornstarch, 3 minced garlic cloves and 1/2 cup water.",
+            "Cook the broccoli in a hot oiled pan with a splash of water, covered, 3 to 4 minutes. Move to a plate.",
+            "Sear the steak in two batches, 1 to 2 minutes each.",
+            "Return everything, add the sauce, stir 1 to 2 minutes until glossy. Serve over rice."
+          ]
+        },
+        {
+          "id": "chicken-alfredo-penne",
+          "name": "Chicken Alfredo penne with black olives",
+          "servings": 2,
+          "time_min": 25,
+          "active_min": 25,
+          "ingredients": [
+            {
+              "qty": "about 1.2 lb",
+              "item": "chicken tenders",
+              "note": "cut in bite-size pieces"
+            },
+            {
+              "qty": "8 oz",
+              "item": "penne",
+              "note": "other half of the box"
+            },
+            {
+              "qty": "15 oz",
+              "item": "Classico Creamy Alfredo sauce"
+            },
+            {
+              "qty": "",
+              "item": "sliced black olives",
+              "note": "at home"
+            },
+            {
+              "qty": "",
+              "item": "oil, salt, pepper",
+              "note": "at home"
+            }
+          ],
+          "steps": [
+            "Boil the penne about 10 minutes. Drain.",
+            "Sear the chicken in oil with salt and pepper, 6 to 8 minutes until cooked through.",
+            "Add the Alfredo sauce, heat until bubbling, stir in the penne.",
+            "Top with black olives."
+          ]
+        },
+        {
+          "id": "skillet-cheeseburgers-fries",
+          "name": "Skillet cheeseburgers with fries",
+          "servings": 2,
+          "time_min": 25,
+          "active_min": 25,
+          "ingredients": [
+            {
+              "qty": "1 lb",
+              "item": "ground beef",
+              "note": "4 patties, use 2"
+            },
+            {
+              "qty": "",
+              "item": "hamburger buns"
+            },
+            {
+              "qty": "",
+              "item": "crinkle fries"
+            },
+            {
+              "qty": "",
+              "item": "cheese, salt, pepper",
+              "note": "at home"
+            }
+          ],
+          "steps": [
+            "Bake the fries at 425 F per the bag, about 20 minutes.",
+            "Season the patties and cook in a hot skillet 3 to 4 minutes per side to 160 F. Add cheese in the last minute.",
+            "Toast the buns cut side down for a minute. Build and serve."
+          ]
+        }
+      ],
+      "pantry": [
+        "basmati rice",
+        "butter",
+        "garlic",
+        "soy sauce",
+        "cornstarch",
+        "shredded cheese",
+        "parmesan",
+        "black olives",
+        "garlic powder",
+        "onion powder",
+        "salt",
+        "pepper",
+        "vegetable oil"
+      ]
+    },
     {
       "id": "2026-12-06",
       "title": "Cheesesteaks, tacos, pork chops, quesadillas and fried rice",
