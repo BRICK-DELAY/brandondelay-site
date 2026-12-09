@@ -1751,6 +1751,108 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-12-09-chest-and-tris-f6mw",
+          "title": "Chest and tris",
+          "date": "2026-12-09",
+          "generated_by": "Instinct",
+          "notes": "Incline dumbbells lead this time (barbell bench led the last three chest days) - 45s, up from 40s, since last session had more in the tank. Pressing volume stays moderate after your left-side note, and the warm-up is the longer pressing version. Ski block is full-intensity jumps and bounds.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Arm circles and shoulder rolls",
+                  "detail": "45 sec total, small pain-free circles both directions",
+                  "url": "https://www.youtube.com/watch?v=3STTSi_jdHk"
+                },
+                {
+                  "exercise": "Scap push-ups",
+                  "detail": "1 x 10 - arms straight, shoulder blades glide together and apart",
+                  "url": "https://www.youtube.com/watch?v=iQP1BBmwAgg"
+                },
+                {
+                  "exercise": "Incline push-ups on bench",
+                  "detail": "1 x 10 - hands on the bench, slow and controlled",
+                  "url": "https://www.youtube.com/watch?v=Z0bRiVhnO8Q"
+                },
+                {
+                  "exercise": "Light rope face pull",
+                  "detail": "1 x 12 - 20 stack, pull to the forehead, elbows high",
+                  "url": "https://www.youtube.com/watch?v=0Po47vvj9g4"
+                },
+                {
+                  "exercise": "Light dumbbell bench groove",
+                  "detail": "1 x 10 - 20 lb dumbbells on the incline bench, groove the pressing path",
+                  "url": "https://www.youtube.com/watch?v=i1fywF_g-1U"
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "Incline dumbbell press",
+                  "detail": "4 x 8 - 45 lb dumbbells (up from 40s), bench at about 30 deg, control down, stop 2-3 reps shy. Rest 2 min.",
+                  "url": "https://www.youtube.com/watch?v=OC7Qs_SAO2E",
+                  "sets": 4,
+                  "reps": "8"
+                }
+              ]
+            },
+            {
+              "name": "Secondary",
+              "items": [
+                {
+                  "exercise": "Close-grip bench press",
+                  "detail": "3 x 8 - 95 lb, hands just inside shoulder width, elbows tuck. Rest 90 sec.",
+                  "url": "https://www.youtube.com/watch?v=UYJsFzqdgK4",
+                  "sets": 3,
+                  "reps": "8"
+                }
+              ]
+            },
+            {
+              "name": "Accessories",
+              "items": [
+                {
+                  "exercise": "Cable fly",
+                  "detail": "3 x 12-15 - 40 stack, tall, sweep together at chest height, squeeze for a beat. Rest 60 sec.",
+                  "url": "https://www.youtube.com/watch?v=wDJozUD0bnQ",
+                  "sets": 3,
+                  "reps": "12-15"
+                },
+                {
+                  "exercise": "Overhead dumbbell tricep extension",
+                  "detail": "3 x 12 - 40 lb dumbbell held with both hands, elbows by the ears, full stretch. Rest 60 sec.",
+                  "url": "https://www.youtube.com/watch?v=YM8iX9BJWjA",
+                  "sets": 3,
+                  "reps": "12"
+                }
+              ]
+            },
+            {
+              "name": "Ski block",
+              "items": [
+                {
+                  "exercise": "Squat jump",
+                  "detail": "3 x 6 - full intent, soft landings, reset between reps. Rest 75 sec.",
+                  "url": "https://www.youtube.com/watch?v=A-cFYWvaHr0"
+                },
+                {
+                  "exercise": "Lateral bound",
+                  "detail": "3 x 8 / side - stick each landing, knee tracks over the toes. Rest 60 sec.",
+                  "url": "https://www.youtube.com/watch?v=pTm9T-5f7go"
+                },
+                {
+                  "exercise": "Tibialis raise, back against wall",
+                  "detail": "2 x 20 - toes up slow, control down.",
+                  "url": "https://www.youtube.com/watch?v=RXC7tE6IQcc"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
@@ -3880,6 +3982,90 @@
           "feedback": {
             "rating": "easy"
           }
+        },
+        {
+          "id": "2026-12-09-legs-h3vw",
+          "title": "Legs",
+          "date": "2026-12-09",
+          "generated_by": "Instinct",
+          "notes": "Legs - back squat leads (last led Nov 15), the pull-through moves to your 80, and swings pair with hip abduction in the second superset. None of these lifts ran earlier this week.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 8 / side - tall, easy swings",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "90/90 hip stretch",
+                  "detail": "1 x 30 sec / side - gentle, breathe into the stretch",
+                  "url": "https://www.youtube.com/watch?v=2uW-9KD5XOM"
+                },
+                {
+                  "exercise": "Light goblet squat groove",
+                  "detail": "1 x 10 - 15 lb dumbbell, sit deep, knees out",
+                  "url": "https://www.youtube.com/watch?v=6mf0oa2GGUc"
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "Barbell back squat",
+                  "detail": "3 x 8 - 95 lb. Warm up with the empty bar, then 65, then working sets. Full comfortable depth, stop 2-3 reps shy. Rest 2 min.",
+                  "url": "https://www.youtube.com/watch?v=-bJIpOq-LWk"
+                }
+              ]
+            },
+            {
+              "name": "Superset A (rest after the pair)",
+              "items": [
+                {
+                  "exercise": "A1: cable pull-through",
+                  "detail": "3 x 15 - 80 stack (your weight from Sunday), rope between the legs, hips back then snap through, squeeze at the top; go straight to A2",
+                  "url": "https://www.youtube.com/watch?v=OkcryKUZTZs"
+                },
+                {
+                  "exercise": "A2: weighted dumbbell glute bridge",
+                  "detail": "3 x 15 - 40 lb dumbbell on your hips, drive up, 1-sec squeeze every rep; rest 60-75 sec, then back to A1",
+                  "url": "https://www.youtube.com/watch?v=Z3cY3d3BBo4"
+                }
+              ]
+            },
+            {
+              "name": "Superset B (rest after the pair)",
+              "items": [
+                {
+                  "exercise": "B1: standing cable hip abduction",
+                  "detail": "3 x 15 / side - 15 stack, cuff low on the ankle, sweep the leg out, controlled return; go straight to B2",
+                  "url": "https://www.youtube.com/watch?v=bGlm-qTnfTI"
+                },
+                {
+                  "exercise": "B2: dumbbell swing",
+                  "detail": "3 x 12 - 25 lb dumbbell, snap the hips like a hinge, arms just guide it; rest 60-75 sec, then back to B1",
+                  "url": "https://www.youtube.com/watch?v=cfYt7Q21w_0"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 45 sec / side - lie back, ankle on opposite knee, pull in gently",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "2 x 45 sec / side - squeeze the glute, stand tall",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "2026-12-07-chest-and-tris-k2xd",
