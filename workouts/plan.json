@@ -5779,110 +5779,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-08-arms-and-abs-b-t4x6",
-          "title": "Arms and abs",
-          "date": "2026-11-08",
-          "generated_by": "Instinct",
-          "completed": "2026-11-10",
-          "duration_min": 45,
-          "notes": "Superset format like you ran yesterday - pair each arm move with an ab move, minimal rest between partners, 60-90 sec between supersets. Shoulders join per your note: light lateral raises only, still nothing overhead. Abs stay optional - swap in your own routine anytime.",
-          "sections": [
-            {
-              "name": "Warm-up",
-              "items": [
-                {
-                  "exercise": "Arm circles and shoulder rolls",
-                  "detail": "45 sec total, easy pain-free circles",
-                  "url": "https://www.youtube.com/watch?v=3STTSi_jdHk"
-                },
-                {
-                  "exercise": "Light dumbbell bench groove",
-                  "detail": "1 x 10 - 15 lb dumbbells, rehearse the press path",
-                  "url": "https://www.youtube.com/watch?v=i1fywF_g-1U"
-                },
-                {
-                  "exercise": "Light band triceps pushdown",
-                  "detail": "1 x 15 - easy band, wake the elbows up",
-                  "url": "https://www.youtube.com/watch?v=qjPN6ElNqpc"
-                }
-              ]
-            },
-            {
-              "name": "Superset A",
-              "items": [
-                {
-                  "exercise": "A1: dumbbell flat bench press",
-                  "detail": "4 x 10 - 35 lb dumbbells, controlled down, no bounce. Straight into A2.",
-                  "url": "https://www.youtube.com/watch?v=i1fywF_g-1U"
-                },
-                {
-                  "exercise": "A2: dead bug",
-                  "detail": "4 x 8 / side - slow, low back stays down. Rest 60-90 sec after the pair.",
-                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws"
-                }
-              ]
-            },
-            {
-              "name": "Superset B",
-              "items": [
-                {
-                  "exercise": "B1: incline dumbbell curl",
-                  "detail": "3 x 10 - 20 lb dumbbells, full stretch at the bottom. Straight into B2.",
-                  "url": "https://www.youtube.com/watch?v=b4jOP-spQW8"
-                },
-                {
-                  "exercise": "B2: forearm plank",
-                  "detail": "3 x 30-45 sec - ribs down, glutes on. Rest 60 sec after the pair.",
-                  "url": "https://www.youtube.com/watch?v=wCBOqf-HrTI"
-                }
-              ]
-            },
-            {
-              "name": "Superset C",
-              "items": [
-                {
-                  "exercise": "C1: dumbbell hammer curl",
-                  "detail": "3 x 12 - 20 lb dumbbells, elbows pinned. Straight into C2.",
-                  "url": "https://www.youtube.com/watch?v=obovFxPjXSM"
-                },
-                {
-                  "exercise": "C2: band triceps pushdown",
-                  "detail": "3 x 12-15 - band, squeeze the lockout. Rest 60 sec after the pair.",
-                  "url": "https://www.youtube.com/watch?v=qjPN6ElNqpc"
-                }
-              ]
-            },
-            {
-              "name": "Shoulders (light)",
-              "items": [
-                {
-                  "exercise": "Dumbbell lateral raise",
-                  "detail": "3 x 12-15 - 10 lb dumbbells, lead with the elbow to shoulder height, no higher. Stop if the shoulder pinches.",
-                  "url": "https://www.youtube.com/watch?v=Y29xKcze8Ik"
-                }
-              ]
-            },
-            {
-              "name": "Cooldown",
-              "items": [
-                {
-                  "exercise": "Cross-body shoulder stretch",
-                  "detail": "1 x 30 sec / side, gentle",
-                  "url": "https://www.youtube.com/watch?v=O5bFanxcpWE"
-                },
-                {
-                  "exercise": "Overhead triceps stretch",
-                  "detail": "1 x 30 sec / side",
-                  "url": "https://www.youtube.com/watch?v=cPTrm13hSSo"
-                }
-              ]
-            }
-          ],
-          "feedback": {
-            "rating": "right"
-          }
-        },
-        {
           "id": "2026-11-08-own-workout-bmhe",
           "title": "Own workout",
           "date": "2026-11-08",
@@ -6993,7 +6889,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-09",
+          "feedback": {
+            "rating": "right"
+          }
         },
         {
           "id": "2026-12-05-own-workout-qp1a",
@@ -7541,6 +7441,16 @@
           "reps": 358,
           "feedback": {
             "rating": "easy"
+          }
+        },
+        {
+          "id": "2026-11-18-legs-b-rounds-v9nc",
+          "date": "2026-12-09",
+          "planned": "2026-11-18",
+          "title": "Legs B: rounds",
+          "reps": 353,
+          "feedback": {
+            "rating": "right"
           }
         }
       ],
