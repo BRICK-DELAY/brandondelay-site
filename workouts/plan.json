@@ -7072,6 +7072,51 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-20-easy-run-t6bx",
+          "title": "Easy run",
+          "date": "2026-11-20",
+          "generated_by": "instinct",
+          "duration_min": 30,
+          "notes": "Recovery run between the legs and arms days - 25 minutes this time, up from 20, all at conversational pace. If anything feels beat up from the rounds, keep it at 20.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Leg swings + brisk walk",
+                  "detail": "5 min - easy to brisk, a few tall swings each leg",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                }
+              ]
+            },
+            {
+              "name": "Main",
+              "items": [
+                {
+                  "exercise": "Easy run",
+                  "detail": "25 min - conversational pace, nose breathing if you can",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "1 x 45 sec / side - lie back, ankle on opposite knee, pull in gently",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "1 x 45 sec / side - squeeze the glute, stand tall",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
