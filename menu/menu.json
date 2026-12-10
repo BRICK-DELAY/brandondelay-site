@@ -4,13 +4,13 @@
     {
       "id": "2026-12-13",
       "title": "Boursin salmon, beef and broccoli and cheeseburgers",
-      "notes": "Three dinners for two plus an office snack (Cheez-It Original), after Cecelia's Dec 9 revision. Includes the creamy Boursin salmon with spinach Brandon asked for on Dec 3. The Tuesday stir fry can move to Sunday Dec 13 if anyone is away. Basmati rice, butter, garlic, soy sauce, cheese and oil are already at home.",
+      "notes": "Three dinners for two plus an office snack (Cheez-It Original), after Cecelia's Dec 9 revision. Includes the creamy Boursin salmon with spinach Brandon asked for on Dec 3. Brandon travels Tue-Thu Dec 15-17, so the stir fry moved to Sunday Dec 13. Basmati rice, butter, garlic, soy sauce, cheese and oil are already at home.",
       "order": {
         "date": "2026-12-13",
         "window": "5-8 pm",
         "status": "in_cart",
         "store": "King Soopers via Instacart",
-        "notes": "Draft cart only, not ordered. Sunday 5-8pm window selected, not reserved. Revised Dec 9 at Cecelia's request (shrimp scampi and chicken Alfredo cut). Merchant checkout total $70.62 as of Dec 9 (items $59.84, delivery $0, 10% tip included). Item prices re-read at checkout; list prices below may differ by a cent.",
+        "notes": "Draft cart only, not ordered. Sunday 5-8pm window selected, not reserved. Revised Dec 9 at Cecelia's request (shrimp scampi and chicken Alfredo cut); stir fry moved to Sun Dec 13 for Brandon's Tue-Thu Dec 15-17 travel. Merchant checkout total $70.62 as of Dec 9 (items $59.84, delivery $0, 10% tip included). Item prices re-read at checkout; list prices below may differ by a cent.",
         "items": [
           {
             "name": "Kroger Fresh Farm Raised Atlantic Salmon Fillet Portion",
@@ -105,20 +105,20 @@
       },
       "days": [
         {
+          "date": "2026-12-13",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "beef-and-broccoli-stir-fry"
+            }
+          ]
+        },
+        {
           "date": "2026-12-14",
           "meals": [
             {
               "meal": "Dinner",
               "recipe": "creamy-boursin-salmon"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-15",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "beef-and-broccoli-stir-fry"
             }
           ]
         },
