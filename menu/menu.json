@@ -3,14 +3,14 @@
   "weeks": [
     {
       "id": "2026-12-13",
-      "title": "Shrimp scampi, Boursin salmon, beef and broccoli, chicken Alfredo and cheeseburgers",
-      "notes": "Five dinners for two plus an office snack (Cheez-It Original). Includes the creamy Boursin salmon with spinach Brandon asked for on Dec 3. Black olives, basmati rice, butter, garlic, soy sauce, cheeses and oil are already at home.",
+      "title": "Boursin salmon, beef and broccoli and cheeseburgers",
+      "notes": "Three dinners for two plus an office snack (Cheez-It Original), after Cecelia's Dec 9 revision. Includes the creamy Boursin salmon with spinach Brandon asked for on Dec 3. The Tuesday stir fry can move to Sunday Dec 13 if anyone is away. Basmati rice, butter, garlic, soy sauce, cheese and oil are already at home.",
       "order": {
         "date": "2026-12-13",
         "window": "5-8 pm",
         "status": "in_cart",
         "store": "King Soopers via Instacart",
-        "notes": "Draft cart only, not ordered. Sunday 5-8pm window selected, not reserved. Merchant checkout total $95.59 as of Dec 9 (items $81.00, delivery $0, 10% tip included).",
+        "notes": "Draft cart only, not ordered. Sunday 5-8pm window selected, not reserved. Revised Dec 9 at Cecelia's request (shrimp scampi and chicken Alfredo cut). Merchant checkout total $70.62 as of Dec 9 (items $59.84, delivery $0, 10% tip included). Item prices re-read at checkout; list prices below may differ by a cent.",
         "items": [
           {
             "name": "Kroger Fresh Farm Raised Atlantic Salmon Fillet Portion",
@@ -22,30 +22,12 @@
             ]
           },
           {
-            "name": "Kroger Wild Caught Medium Raw Gulf Shrimp, Peeled & Deveined",
-            "qty": "1 pkg",
-            "price": 8.99,
-            "category": "Meat & seafood",
-            "for": [
-              "shrimp-scampi-penne"
-            ]
-          },
-          {
             "name": "Kroger Beef Shaved Steak",
             "qty": "14 oz",
             "price": 7.99,
             "category": "Meat & seafood",
             "for": [
               "beef-and-broccoli-stir-fry"
-            ]
-          },
-          {
-            "name": "Simple Truth Natural Boneless & Skinless Chicken Breast Tenders",
-            "qty": "~1.2 lb",
-            "price": 6.99,
-            "category": "Meat & seafood",
-            "for": [
-              "chicken-alfredo-penne"
             ]
           },
           {
@@ -76,15 +58,6 @@
             ]
           },
           {
-            "name": "Fresh medium lemon",
-            "qty": "1 each",
-            "price": 0.59,
-            "category": "Produce",
-            "for": [
-              "shrimp-scampi-penne"
-            ]
-          },
-          {
             "name": "Boursin Garlic & Fine Herbs Gourmet Cheese",
             "qty": "5.3 oz",
             "price": 9.99,
@@ -100,25 +73,6 @@
             "category": "Dairy & eggs",
             "for": [
               "creamy-boursin-salmon"
-            ]
-          },
-          {
-            "name": "Kroger Penne Rigate Pasta",
-            "qty": "1 box",
-            "price": 1.59,
-            "category": "Pantry",
-            "for": [
-              "shrimp-scampi-penne",
-              "chicken-alfredo-penne"
-            ]
-          },
-          {
-            "name": "Classico Creamy Alfredo Pasta Sauce",
-            "qty": "15 oz",
-            "price": 2.99,
-            "category": "Pantry",
-            "for": [
-              "chicken-alfredo-penne"
             ]
           },
           {
@@ -147,18 +101,9 @@
             "for": []
           }
         ],
-        "subtotal": 81.0
+        "subtotal": 59.84
       },
       "days": [
-        {
-          "date": "2026-12-13",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "shrimp-scampi-penne"
-            }
-          ]
-        },
         {
           "date": "2026-12-14",
           "meals": [
@@ -178,15 +123,6 @@
           ]
         },
         {
-          "date": "2026-12-17",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "chicken-alfredo-penne"
-            }
-          ]
-        },
-        {
           "date": "2026-12-18",
           "meals": [
             {
@@ -197,49 +133,6 @@
         }
       ],
       "recipes": [
-        {
-          "id": "shrimp-scampi-penne",
-          "name": "Shrimp scampi penne",
-          "servings": 2,
-          "time_min": 25,
-          "active_min": 25,
-          "ingredients": [
-            {
-              "qty": "12 oz",
-              "item": "medium raw shrimp, peeled and deveined"
-            },
-            {
-              "qty": "8 oz",
-              "item": "penne",
-              "note": "half the box"
-            },
-            {
-              "qty": "1",
-              "item": "lemon"
-            },
-            {
-              "qty": "3 tbsp",
-              "item": "butter",
-              "note": "at home"
-            },
-            {
-              "qty": "3 cloves",
-              "item": "garlic",
-              "note": "at home"
-            },
-            {
-              "qty": "",
-              "item": "parmesan, parsley, salt, pepper",
-              "note": "at home"
-            }
-          ],
-          "steps": [
-            "Boil the penne in salted water about 10 minutes. Save a cup of pasta water, then drain.",
-            "Melt the butter over medium. Cook the garlic 30 seconds, add the shrimp with salt and pepper, 2 to 3 minutes per side until pink.",
-            "Add the lemon juice and a splash of pasta water. Toss in the penne.",
-            "Finish with parmesan and parsley."
-          ]
-        },
         {
           "id": "creamy-boursin-salmon",
           "name": "Creamy Boursin salmon with spinach",
@@ -323,45 +216,6 @@
           ]
         },
         {
-          "id": "chicken-alfredo-penne",
-          "name": "Chicken Alfredo penne with black olives",
-          "servings": 2,
-          "time_min": 25,
-          "active_min": 25,
-          "ingredients": [
-            {
-              "qty": "about 1.2 lb",
-              "item": "chicken tenders",
-              "note": "cut in bite-size pieces"
-            },
-            {
-              "qty": "8 oz",
-              "item": "penne",
-              "note": "other half of the box"
-            },
-            {
-              "qty": "15 oz",
-              "item": "Classico Creamy Alfredo sauce"
-            },
-            {
-              "qty": "",
-              "item": "sliced black olives",
-              "note": "at home"
-            },
-            {
-              "qty": "",
-              "item": "oil, salt, pepper",
-              "note": "at home"
-            }
-          ],
-          "steps": [
-            "Boil the penne about 10 minutes. Drain.",
-            "Sear the chicken in oil with salt and pepper, 6 to 8 minutes until cooked through.",
-            "Add the Alfredo sauce, heat until bubbling, stir in the penne.",
-            "Top with black olives."
-          ]
-        },
-        {
           "id": "skillet-cheeseburgers-fries",
           "name": "Skillet cheeseburgers with fries",
           "servings": 2,
@@ -401,8 +255,6 @@
         "soy sauce",
         "cornstarch",
         "shredded cheese",
-        "parmesan",
-        "black olives",
         "garlic powder",
         "onion powder",
         "salt",
