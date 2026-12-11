@@ -14,14 +14,14 @@
     },
     {
       "id": "2026-12-13",
-      "title": "Boursin salmon, beef and broccoli and cheeseburgers",
-      "notes": "Three dinners for two plus an office snack (Cheez-It Original), after Cecelia's Dec 9 revision. Includes the creamy Boursin salmon with spinach Brandon asked for on Dec 3. Brandon travels Tue-Thu Dec 15-17, so the stir fry moved to Sunday Dec 13. Basmati rice, butter, garlic, soy sauce, cheese and oil are already at home.",
+      "title": "Steak stir fry, Boursin salmon and pork burgers",
+      "notes": "Three dinners for two plus an office snack (Cheez-It Original), revised Dec 10 at Cecelia's request around the large steak and ground pork already at home, ahead of the Dec 19 trip. Brandon travels Tue-Thu Dec 15-17. Basmati rice, butter, garlic, soy sauce, cheese and oil are already at home.",
       "order": {
         "date": "2026-12-13",
         "window": "5-8 pm",
         "status": "ordered",
         "store": "King Soopers via Instacart",
-        "notes": "Ordered Dec 10. Delivery Sun Dec 13, 5-8 pm. Paid with Visa 2699. Merchant all-in total $70.61 at placement (items $59.83, delivery $0, service fee $4.40, tax $0.40, 10% tip $5.98); approved by Brandon at $70.61 after a one-cent price drop. Final charge may vary with substitutions and weights.",
+        "notes": "Ordered Dec 10, then revised the same evening at Cecelia's request (Brandon deferred approval to her, Dec 10). Removed Kroger Beef Shaved Steak and Kroger 80/20 Ground Beef; added Kroger Half and Half quart and Breyers Classics French Vanilla 1.5 qt. Merchant total $62.35 as displayed on the order page after the edits (items $52.83, delivery $0, service fee $3.88, tax $0.36, 10% tip $5.28). Delivery Sun Dec 13, 5-8 pm. Paid with Visa 2699. Final charge may vary with substitutions and weights.",
         "items": [
           {
             "name": "Kroger Fresh Farm Raised Atlantic Salmon Fillet Portion",
@@ -30,24 +30,6 @@
             "category": "Meat & seafood",
             "for": [
               "creamy-boursin-salmon"
-            ]
-          },
-          {
-            "name": "Kroger Beef Shaved Steak",
-            "qty": "14 oz",
-            "price": 7.99,
-            "category": "Meat & seafood",
-            "for": [
-              "beef-and-broccoli-stir-fry"
-            ]
-          },
-          {
-            "name": "Kroger 80/20 Ground Beef Tray",
-            "qty": "1 lb",
-            "price": 7.99,
-            "category": "Meat & seafood",
-            "for": [
-              "skillet-cheeseburgers-fries"
             ]
           },
           {
@@ -65,7 +47,7 @@
             "price": 1.94,
             "category": "Produce",
             "for": [
-              "beef-and-broccoli-stir-fry"
+              "steak-and-broccoli-stir-fry"
             ]
           },
           {
@@ -92,7 +74,7 @@
             "price": 1.99,
             "category": "Bakery",
             "for": [
-              "skillet-cheeseburgers-fries"
+              "ground-pork-burgers-fries"
             ]
           },
           {
@@ -101,7 +83,7 @@
             "price": 4.99,
             "category": "Frozen",
             "for": [
-              "skillet-cheeseburgers-fries"
+              "ground-pork-burgers-fries"
             ]
           },
           {
@@ -110,6 +92,24 @@
             "price": 3.99,
             "category": "Snacks",
             "for": []
+          },
+          {
+            "name": "Kroger Half and Half",
+            "qty": "1 quart",
+            "price": 2.99,
+            "category": "Dairy",
+            "for": [
+              "household"
+            ]
+          },
+          {
+            "name": "Breyers Classics French Vanilla Ice Cream",
+            "qty": "1.5 qt",
+            "price": 5.99,
+            "category": "Frozen",
+            "for": [
+              "household"
+            ]
           }
         ],
         "subtotal": 59.84,
