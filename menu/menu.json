@@ -2,6 +2,17 @@
   "updated": "2026-12-10",
   "weeks": [
     {
+      "id": "2026-12-20",
+      "title": "Skipped: trip week",
+      "notes": "No menu or grocery order for the week of Dec 20. The family leaves Saturday Dec 19 for about a week (relayed by Cecelia via Margo, Dec 10). Skip covers this week only.",
+      "order": {
+        "status": "skipped",
+        "store": "King Soopers via Instacart",
+        "notes": "Skipped per Cecelia's Dec 10 request (Nov 14 grant). Future weeks resume normally."
+      },
+      "items": []
+    },
+    {
       "id": "2026-12-13",
       "title": "Boursin salmon, beef and broccoli and cheeseburgers",
       "notes": "Three dinners for two plus an office snack (Cheez-It Original), after Cecelia's Dec 9 revision. Includes the creamy Boursin salmon with spinach Brandon asked for on Dec 3. Brandon travels Tue-Thu Dec 15-17, so the stir fry moved to Sunday Dec 13. Basmati rice, butter, garlic, soy sauce, cheese and oil are already at home.",
