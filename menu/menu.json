@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "weeks": [
     {
       "id": "2026-12-13",
@@ -8,9 +8,9 @@
       "order": {
         "date": "2026-12-13",
         "window": "5-8 pm",
-        "status": "in_cart",
+        "status": "ordered",
         "store": "King Soopers via Instacart",
-        "notes": "Draft cart only, not ordered. Sunday 5-8pm window selected, not reserved. Revised Dec 9 at Cecelia's request (shrimp scampi and chicken Alfredo cut); stir fry moved to Sun Dec 13 for Brandon's Tue-Thu Dec 15-17 travel. Merchant checkout total $70.62 as of Dec 9 (items $59.84, delivery $0, 10% tip included). Item prices re-read at checkout; list prices below may differ by a cent.",
+        "notes": "Ordered Dec 10. Delivery Sun Dec 13, 5-8 pm. Paid with Visa 2699. Merchant all-in total $70.61 at placement (items $59.83, delivery $0, service fee $4.40, tax $0.40, 10% tip $5.98); approved by Brandon at $70.61 after a one-cent price drop. Final charge may vary with substitutions and weights.",
         "items": [
           {
             "name": "Kroger Fresh Farm Raised Atlantic Salmon Fillet Portion",
@@ -101,7 +101,8 @@
             "for": []
           }
         ],
-        "subtotal": 59.84
+        "subtotal": 59.84,
+        "order_id": "21912373246498532"
       },
       "days": [
         {
@@ -2882,7 +2883,7 @@
             }
           ],
           "steps": [
-            "Heat the oven to 400°F and grease a 10-inch pie plate.",
+            "Heat the oven to 400\u00b0F and grease a 10-inch pie plate.",
             "Brown the sausage with the bell pepper in a skillet; drain.",
             "Spread the sausage mixture in the pie plate and sprinkle the cheese over it.",
             "Beat the milk, Bisquick and eggs until smooth and pour over the sausage.",
@@ -2920,7 +2921,7 @@
           "steps": [
             "Cook the basmati rice.",
             "Sear the chicken in oil over medium-high heat until cooked through, 6-8 minutes.",
-            "Steam or sauté the broccoli until crisp-tender, about 5 minutes.",
+            "Steam or saut\u00e9 the broccoli until crisp-tender, about 5 minutes.",
             "Add the teriyaki sauce to the chicken and simmer 1-2 minutes.",
             "Serve the chicken and broccoli over the rice."
           ]
