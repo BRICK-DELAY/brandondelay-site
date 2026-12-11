@@ -5779,30 +5779,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-08-own-workout-bmhe",
-          "title": "Own workout",
-          "date": "2026-11-08",
-          "generated_by": "Isabelle",
-          "completed": "2026-11-08",
-          "notes": "Singles pickleball and a 15 min yoga class",
-          "selflog": {
-            "body_parts": [
-              "Cardio / run"
-            ]
-          },
-          "sections": [
-            {
-              "name": "Logged",
-              "items": [
-                {
-                  "exercise": "Own workout",
-                  "detail": "Self-logged session"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "2026-11-09-own-workout-9zo8",
           "title": "Own workout",
           "date": "2026-11-09",
@@ -7071,7 +7047,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-11",
+          "feedback": {
+            "note": "For overhead I did 4x10 strict presses with the bar. Add more abs into next workout cause I didn’t get through all of it"
+          }
         },
         {
           "id": "2026-11-20-easy-run-t6bx",
@@ -7496,6 +7476,16 @@
           "reps": 353,
           "feedback": {
             "rating": "right"
+          }
+        },
+        {
+          "id": "2026-11-19-arms-and-abs-b-r8cw",
+          "date": "2026-12-11",
+          "planned": "2026-11-19",
+          "title": "Arms and abs B",
+          "reps": 315,
+          "feedback": {
+            "note": "For overhead I did 4x10 strict presses with the bar. Add more abs into next workout cause I didn’t get through all of it"
           }
         }
       ],
