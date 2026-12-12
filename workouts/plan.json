@@ -5779,30 +5779,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-09-own-workout-9zo8",
-          "title": "Own workout",
-          "date": "2026-11-09",
-          "generated_by": "Isabelle",
-          "completed": "2026-11-09",
-          "notes": "I did the rear delt and back workout you wrote. I don’t know why it didn’t log correctly. The weights were too easy",
-          "selflog": {
-            "body_parts": [
-              "Back"
-            ]
-          },
-          "sections": [
-            {
-              "name": "Logged",
-              "items": [
-                {
-                  "exercise": "Own workout",
-                  "detail": "Self-logged session"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "2026-11-09-easy-run-dq9f",
           "title": "Easy run",
           "date": "2026-11-09",
@@ -7096,7 +7072,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-12",
+          "feedback": {
+            "rating": "right"
+          }
         },
         {
           "id": "2026-11-21-hyrox-style-5-rounds-w2jg",
@@ -7601,6 +7581,16 @@
           "reps": 315,
           "feedback": {
             "note": "For overhead I did 4x10 strict presses with the bar. Add more abs into next workout cause I didn’t get through all of it"
+          }
+        },
+        {
+          "id": "2026-11-20-easy-run-t6bx",
+          "date": "2026-12-12",
+          "planned": "2026-11-20",
+          "title": "Easy run",
+          "reps": 0,
+          "feedback": {
+            "rating": "right"
           }
         }
       ],
