@@ -7097,6 +7097,121 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-21-hyrox-style-5-rounds-w2jg",
+          "title": "HYROX-style: 5 rounds",
+          "date": "2026-11-21",
+          "generated_by": "instinct",
+          "duration_min": 40,
+          "notes": "HYROX, rounds-with-a-lap format this time - 5 rounds for time, longer and denser than the chipper since that one ran short. Overhead returns inside the circuit at a light 20s, and extra abs are baked in per your note: mountain climbers in the circuit plus a plank and dead-bug finisher. Log your total time.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Leg swings + brisk walk",
+                  "detail": "3 min - easy to brisk, a few tall swings each leg",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Arm circles and shoulder rolls",
+                  "detail": "45 sec total, easy circles both directions",
+                  "url": "https://www.youtube.com/watch?v=3STTSi_jdHk"
+                },
+                {
+                  "exercise": "Light goblet squat groove",
+                  "detail": "1 x 10 - 15 lb dumbbell, easy depth, wake the pattern up",
+                  "url": "https://www.youtube.com/watch?v=6mf0oa2GGUc",
+                  "sets": 1,
+                  "reps": "10"
+                }
+              ]
+            },
+            {
+              "name": "5 rounds for time (move station to station, rest as needed, log your total time)",
+              "items": [
+                {
+                  "exercise": "Station 1 - 200 m easy lap",
+                  "detail": "5 x 200 m - outdoor lap at an easy jog; if staying inside, 60 sec brisk march in place",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                },
+                {
+                  "exercise": "Station 2 - Goblet squat",
+                  "detail": "5 x 12 - 40 lb dumbbell, chest tall, full depth",
+                  "url": "https://www.youtube.com/watch?v=6mf0oa2GGUc",
+                  "sets": 5,
+                  "reps": "12"
+                },
+                {
+                  "exercise": "Station 3 - Push-up",
+                  "detail": "5 x 10 - full range, chest to the floor each rep",
+                  "url": "https://www.youtube.com/watch?v=WDIpL0pjun0",
+                  "sets": 5,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "Station 4 - Dumbbell overhead press",
+                  "detail": "5 x 10 - 20 lb dumbbells, ribs down, press to just shy of lockout; first overhead work inside a circuit, keep it crisp",
+                  "url": "https://www.youtube.com/watch?v=b5JzUH8gsOg",
+                  "sets": 5,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "Station 5 - Alternating dumbbell reverse lunge",
+                  "detail": "5 x 8 / side - 25 lb dumbbells, controlled step back",
+                  "url": "https://www.youtube.com/watch?v=Tc_w71tB7Hw",
+                  "sets": 5,
+                  "reps": "8 / side"
+                },
+                {
+                  "exercise": "Station 6 - Mountain climbers",
+                  "detail": "5 x 10 / side - hips level, quick controlled steps",
+                  "url": "https://www.youtube.com/watch?v=cnyTQDSE884",
+                  "sets": 5,
+                  "reps": "10 / side"
+                }
+              ]
+            },
+            {
+              "name": "Abs finisher",
+              "items": [
+                {
+                  "exercise": "Forearm plank",
+                  "detail": "3 x 45 sec - ribs down, glutes on, breathe steady",
+                  "url": "https://www.youtube.com/watch?v=wCBOqf-HrTI",
+                  "sets": 3,
+                  "reps": "45 sec"
+                },
+                {
+                  "exercise": "Dead bug",
+                  "detail": "3 x 10 / side - slow, low back stays pressed down",
+                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws",
+                  "sets": 3,
+                  "reps": "10 / side"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 30 sec / side - lie back, ankle on opposite knee, pull in gently",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0",
+                  "sets": 2,
+                  "reps": ""
+                },
+                {
+                  "exercise": "Child's pose lat stretch",
+                  "detail": "2 x 30 sec / side - sink back, reach long",
+                  "url": "https://www.youtube.com/watch?v=4-KNgnK9fH0",
+                  "sets": 2,
+                  "reps": ""
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
