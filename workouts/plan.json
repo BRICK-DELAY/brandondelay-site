@@ -7243,6 +7243,115 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-23-arms-and-abs-a-p6zt",
+          "title": "Arms and abs A",
+          "date": "2026-11-23",
+          "generated_by": "Instinct",
+          "duration_min": 40,
+          "notes": "Bench goes to 100 lb after the last Arms and abs A felt easy. Abs are paired with the arm work so they don’t get pushed to the end. Keep about 3 clean reps in reserve on the bench, and stop any movement that bothers your shoulder.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Arm circles and shoulder rolls",
+                  "detail": "45 sec total. Easy, pain-free circles.",
+                  "url": "https://www.youtube.com/watch?v=3STTSi_jdHk"
+                },
+                {
+                  "exercise": "Band pull-apart",
+                  "detail": "1 x 12 with a light band. Keep ribs down.",
+                  "url": "https://www.youtube.com/watch?v=qi2y-eI_kuI",
+                  "sets": 1,
+                  "reps": "12"
+                },
+                {
+                  "exercise": "Barbell bench ramp-up",
+                  "detail": "Empty bar x 10, then 75 lb x 5 before the work sets.",
+                  "url": "https://www.youtube.com/watch?v=rT7DgCr-3pg"
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "Barbell bench press",
+                  "detail": "4 x 8 at 100 lb. Set the rack safeties before you start. Rest 2 min.",
+                  "url": "https://www.youtube.com/watch?v=CjHIKDQ4RQo",
+                  "sets": 4,
+                  "reps": "8"
+                }
+              ]
+            },
+            {
+              "name": "Pair A: triceps and abs",
+              "items": [
+                {
+                  "exercise": "A1: band triceps pushdown",
+                  "detail": "3 x 15 with a medium band anchored high. Keep elbows still, then go to A2.",
+                  "url": "https://www.youtube.com/watch?v=qjPN6ElNqpc",
+                  "sets": 3,
+                  "reps": "15"
+                },
+                {
+                  "exercise": "A2: dead bug",
+                  "detail": "3 x 10 / side. Exhale as you reach; keep your lower back down. Rest 60 sec after the pair.",
+                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws",
+                  "sets": 3,
+                  "reps": "10 / side"
+                }
+              ]
+            },
+            {
+              "name": "Pair B: biceps and abs",
+              "items": [
+                {
+                  "exercise": "B1: incline dumbbell curl",
+                  "detail": "3 x 10 with 20 lb dumbbells. Lower slowly, then go to B2.",
+                  "url": "https://www.youtube.com/watch?v=b4jOP-spQW8",
+                  "sets": 3,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "B2: side plank",
+                  "detail": "3 x 30 sec / side. Keep hips stacked. Rest 60 sec after the pair.",
+                  "url": "https://www.youtube.com/watch?v=rCxF2nG9vQ0"
+                }
+              ]
+            },
+            {
+              "name": "Pair C: shoulders and abs",
+              "items": [
+                {
+                  "exercise": "C1: dumbbell lateral raise",
+                  "detail": "2 x 12 with 10 lb dumbbells. Stop at shoulder height, then go to C2.",
+                  "url": "https://www.youtube.com/watch?v=Y29xKcze8Ik",
+                  "sets": 2,
+                  "reps": "12"
+                },
+                {
+                  "exercise": "C2: Pallof press",
+                  "detail": "2 x 12 / side with a medium band at chest height. Pause for one second at full reach. Rest 60 sec after the pair.",
+                  "url": "https://www.youtube.com/watch?v=HXrLaqNIkTs",
+                  "sets": 2,
+                  "reps": "12 / side"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Cross-body shoulder stretch",
+                  "detail": "1 x 30 sec / side. Keep it gentle.",
+                  "url": "https://www.youtube.com/watch?v=O5bFanxcpWE"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
