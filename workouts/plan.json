@@ -2030,119 +2030,6 @@
       "name": "Cecelia",
       "queue": [
         {
-          "id": "2026-11-01-legs-21rx",
-          "title": "Legs",
-          "notes": "",
-          "sections": [
-            {
-              "name": "Warm-up",
-              "items": [
-                {
-                  "exercise": "Leg swings, front and side",
-                  "sets": 1,
-                  "reps": "8 / side",
-                  "detail": "1 x 8 / side - tall, easy swings",
-                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
-                },
-                {
-                  "exercise": "Unweighted hip hinges",
-                  "sets": 1,
-                  "reps": "10",
-                  "detail": "1 x 10 - push hips back, flat back",
-                  "url": "https://www.youtube.com/watch?v=kDso8FRbpmU"
-                },
-                {
-                  "exercise": "Bodyweight squat",
-                  "sets": 1,
-                  "reps": "10",
-                  "detail": "1 x 10 - full comfortable depth",
-                  "url": "https://www.youtube.com/watch?v=m0GcZ24pK6k"
-                },
-                {
-                  "exercise": "Floor glute bridge",
-                  "sets": 1,
-                  "reps": "12",
-                  "detail": "1 x 12 - squeeze hard at the top",
-                  "url": "https://www.youtube.com/watch?v=Z3cY3d3BBo4"
-                }
-              ]
-            },
-            {
-              "name": "Main",
-              "items": [
-                {
-                  "exercise": "Barbell back squat",
-                  "sets": 3,
-                  "reps": "8",
-                  "detail": "3 x 8 - 95 lb. Warm up with the empty bar, then 65, then working sets. Full comfortable depth, drive up. Rest 90 sec.",
-                  "url": "https://www.youtube.com/watch?v=-bJIpOq-LWk"
-                },
-                {
-                  "exercise": "Alternating dumbbell lunge",
-                  "sets": 3,
-                  "reps": "10 / leg",
-                  "detail": "3 x 10 / leg - 15 lb dumbbells, long stride, knee tracks over the toes, push through the front heel. Rest 75 sec.",
-                  "url": "https://www.youtube.com/watch?v=Tc_w71tB7Hw"
-                },
-                {
-                  "exercise": "Dumbbell swing",
-                  "sets": 3,
-                  "reps": "12",
-                  "detail": "3 x 12 - 25 lb dumbbell, snap the hips like a hinge, arms just guide it. Rest 60 sec.",
-                  "url": "https://www.youtube.com/watch?v=cfYt7Q21w_0"
-                },
-                {
-                  "exercise": "Single-leg glute bridge",
-                  "sets": 3,
-                  "reps": "12 / side",
-                  "detail": "3 x 12 / side - bodyweight, one foot planted, drive the hips high, 1-sec squeeze. Rest 45 sec.",
-                  "url": "https://www.youtube.com/watch?v=Z3cY3d3BBo4"
-                },
-                {
-                  "exercise": "Side-lying hip abduction",
-                  "sets": 3,
-                  "reps": "15 / side",
-                  "detail": "3 x 15 / side - hips stacked, lift the top leg straight up, no rolling back. Rest 45 sec.",
-                  "url": "https://www.youtube.com/watch?v=g9FtnmsIYgI"
-                }
-              ]
-            },
-            {
-              "name": "Cooldown",
-              "items": [
-                {
-                  "exercise": "Figure-4 glute stretch",
-                  "sets": 2,
-                  "reps": "",
-                  "detail": "2 x 30 sec / side - lie back, ankle on opposite knee, pull in gently",
-                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
-                },
-                {
-                  "exercise": "Couch stretch",
-                  "sets": 2,
-                  "reps": "",
-                  "detail": "2 x 30 sec / side - squeeze the glute, stand tall",
-                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
-                },
-                {
-                  "exercise": "90/90 hip stretch",
-                  "sets": 2,
-                  "reps": "",
-                  "detail": "2 x 30 sec / side - both knees at 90, fold gently over the front leg",
-                  "url": "https://www.youtube.com/watch?v=2uW-9KD5XOM"
-                }
-              ]
-            }
-          ],
-          "date": "2026-11-01",
-          "generated_by": "Instinct",
-          "completed": "2026-11-01",
-          "feedback": {
-            "rating": "right",
-            "note": "I really liked this workout. I enjoyed the bigger squats and the hip hinges as well as glute bridges and abductors."
-          }
-        },
-        {
           "id": "2026-10-31-shoulders-and-abs-yc6z",
           "title": "Shoulders and abs",
           "notes": "",
@@ -4065,7 +3952,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-14",
+          "feedback": {
+            "rating": "right"
+          }
         },
         {
           "id": "2026-12-07-chest-and-tris-k2xd",
@@ -4490,6 +4381,16 @@
           "reps": 227,
           "feedback": {
             "rating": "easy"
+          }
+        },
+        {
+          "id": "2026-12-09-legs-h3vw",
+          "date": "2026-12-14",
+          "planned": "2026-12-09",
+          "title": "Legs",
+          "reps": 266,
+          "feedback": {
+            "rating": "right"
           }
         }
       ],
