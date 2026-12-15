@@ -5680,79 +5680,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-10-hyrox-style-emom-5v6l",
-          "title": "HYROX-style: EMOM",
-          "date": "2026-11-10",
-          "generated_by": "instinct",
-          "duration_min": 30,
-          "notes": "New HYROX format - EMOM: at the top of each minute start the movement, rest whatever time is left in the minute. 5 rounds through the 4 movements = 20 minutes of work. Nothing overhead, nothing hanging.",
-          "sections": [
-            {
-              "name": "Warm-up",
-              "items": [
-                {
-                  "exercise": "Leg swings + brisk walk",
-                  "detail": "5 min - easy to brisk",
-                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
-                }
-              ]
-            },
-            {
-              "name": "EMOM x 5 rounds",
-              "items": [
-                {
-                  "exercise": "Minute 1 - Goblet squat",
-                  "sets": 5,
-                  "reps": "12",
-                  "detail": "5 x 12 - 40 lb",
-                  "url": "https://www.youtube.com/watch?v=6mf0oa2GGUc"
-                },
-                {
-                  "exercise": "Minute 2 - Push-up",
-                  "sets": 5,
-                  "reps": "10",
-                  "detail": "5 x 10",
-                  "url": "https://www.youtube.com/watch?v=WDIpL0pjun0"
-                },
-                {
-                  "exercise": "Minute 3 - Dumbbell swing",
-                  "sets": 5,
-                  "reps": "15",
-                  "detail": "5 x 15 - 40 lb",
-                  "url": "https://www.youtube.com/watch?v=cfYt7Q21w_0"
-                },
-                {
-                  "exercise": "Minute 4 - Alternating reverse lunge",
-                  "sets": 5,
-                  "reps": "8 / side",
-                  "detail": "5 x 8 / side - 25 lb / hand",
-                  "url": "https://www.youtube.com/watch?v=sjlsISvHyZs"
-                }
-              ]
-            },
-            {
-              "name": "Cooldown",
-              "items": [
-                {
-                  "exercise": "Figure-4 glute stretch",
-                  "detail": "1 x 45 sec / side",
-                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
-                },
-                {
-                  "exercise": "Couch stretch",
-                  "detail": "1 x 45 sec / side",
-                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
-                }
-              ]
-            }
-          ],
-          "completed": "2026-11-13",
-          "feedback": {
-            "rating": "easy",
-            "note": "It was pretty easy but nice that it was so quick since I snoozed once this morning. My shoulder is feeling good. I’d like to slowly add in moves that might test its readiness"
-          }
-        },
-        {
           "id": "2026-11-11-legs-a-strength-xsfq",
           "title": "Legs A: strength",
           "date": "2026-11-11",
@@ -7253,6 +7180,26 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-12-14-own-workout-1v1l",
+          "title": "Own workout",
+          "date": "2026-12-14",
+          "generated_by": "Isabelle",
+          "completed": "2026-12-14",
+          "notes": "30 min Pilates sculpt",
+          "selflog": {},
+          "sections": [
+            {
+              "name": "Logged",
+              "items": [
+                {
+                  "exercise": "Own workout",
+                  "detail": "Self-logged session"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
@@ -7664,6 +7611,14 @@
             "rating": "right",
             "note": "Good challenge. I did the stations in 24 min and 14 seconds."
           }
+        },
+        {
+          "id": "2026-12-14-own-workout-1v1l",
+          "date": "2026-12-14",
+          "planned": "2026-12-14",
+          "title": "Own workout",
+          "unreported": true,
+          "selflog": {}
         }
       ],
       "rest": [
