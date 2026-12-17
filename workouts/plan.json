@@ -7110,6 +7110,94 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-24-legs-b-two-blocks-j7cz",
+          "title": "Legs B: two interval blocks",
+          "date": "2026-11-24",
+          "generated_by": "Instinct",
+          "duration_min": 36,
+          "notes": "Start a new round every 4 minutes. Finish both moves, then walk or rest for the time left. Do three rounds in Block A, take 1 minute to reset, then do three in Block B. Keep the pace steady and leave at least 45 seconds to recover each round. If you need more time, cut a couple reps rather than rushing. Keep the step-up low and stable.",
+          "sections": [
+            {
+              "name": "Warm-up (6 min)",
+              "items": [
+                {
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 8 / side - easy swings",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Bodyweight squat",
+                  "detail": "1 x 10 - comfortable depth",
+                  "url": "https://www.youtube.com/watch?v=m0GcZ24pK6k"
+                },
+                {
+                  "exercise": "Band glute bridge",
+                  "detail": "1 x 12 - light band above knees, slow squeeze",
+                  "url": "https://www.youtube.com/watch?v=Z3cY3d3BBo4"
+                },
+                {
+                  "exercise": "Step-up to knee drive",
+                  "detail": "1 x 5 / side - bodyweight only, practice a controlled step down",
+                  "url": "https://www.youtube.com/watch?v=DxUNi119Qzs"
+                }
+              ]
+            },
+            {
+              "name": "Block A (3 rounds, start every 4 min)",
+              "items": [
+                {
+                  "exercise": "Goblet squat",
+                  "detail": "3 x 10 - one 40 lb dumbbell, chest tall. Do 10 each round.",
+                  "url": "https://www.youtube.com/watch?v=6mf0oa2GGUc",
+                  "sets": 3,
+                  "reps": 10
+                },
+                {
+                  "exercise": "Alternating dumbbell reverse lunge",
+                  "detail": "3 x 6 / side - two 25 lb dumbbells. Do 6 per side each round; step back softly.",
+                  "url": "https://www.youtube.com/watch?v=Tc_w71tB7Hw",
+                  "sets": 3,
+                  "reps": 6
+                }
+              ]
+            },
+            {
+              "name": "Block B (3 rounds, start every 4 min)",
+              "items": [
+                {
+                  "exercise": "Step-up to knee drive",
+                  "detail": "3 x 8 / side - two 25 lb dumbbells. Do 8 per side each round; no push-off from the trailing foot.",
+                  "url": "https://www.youtube.com/watch?v=DxUNi119Qzs",
+                  "sets": 3,
+                  "reps": 8
+                },
+                {
+                  "exercise": "Band glute bridge",
+                  "detail": "3 x 12 - light band above knees plus one 40 lb dumbbell across hips. Do 12 each round with a brief pause.",
+                  "url": "https://www.youtube.com/watch?v=Z3cY3d3BBo4",
+                  "sets": 3,
+                  "reps": 12
+                }
+              ]
+            },
+            {
+              "name": "Cooldown (5 min)",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 30 sec / side - easy stretch",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "2 x 30 sec / side - easy stretch",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
