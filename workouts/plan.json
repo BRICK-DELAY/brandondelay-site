@@ -6982,104 +6982,9 @@
           }
         },
         {
-          "id": "2026-11-22-legs-a-strength-n4px",
-          "title": "Legs A: strength",
-          "date": "2026-11-22",
-          "generated_by": "instinct",
-          "duration_min": 45,
-          "notes": "Legs A, fifth variant - squat holds at 160 with a 165 option on the last set if the first three move clean, the RDL is the barbell version at your 115, hip thrust drops to sets of 10 at 205, and step-ups swap in for the lunges. Copenhagens finish.",
-          "sections": [
-            {
-              "name": "Warm-up",
-              "items": [
-                {
-                  "exercise": "Leg swings, front and side",
-                  "detail": "1 x 8 / side - tall, easy swings",
-                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI",
-                  "sets": 1,
-                  "reps": "8 / side"
-                },
-                {
-                  "exercise": "Unweighted hip hinges",
-                  "detail": "1 x 10 - push hips back, flat back",
-                  "url": "https://www.youtube.com/watch?v=kDso8FRbpmU",
-                  "sets": 1,
-                  "reps": "10"
-                },
-                {
-                  "exercise": "Bodyweight squat",
-                  "detail": "1 x 10 - full comfortable depth",
-                  "url": "https://www.youtube.com/watch?v=m0GcZ24pK6k",
-                  "sets": 1,
-                  "reps": "10"
-                }
-              ]
-            },
-            {
-              "name": "Main",
-              "items": [
-                {
-                  "exercise": "Barbell back squat",
-                  "detail": "4 x 6 - 160 lb. Warm up: empty bar, 95, 135, 150, then working sets. If the first three sets move clean, take 165 for the last one. Rest 2-3 min.",
-                  "url": "https://www.youtube.com/watch?v=-bJIpOq-LWk",
-                  "sets": 4,
-                  "reps": "6"
-                },
-                {
-                  "exercise": "Barbell Romanian deadlift",
-                  "detail": "3 x 8 - 115 lb, soft knees, hinge to mid-shin, squeeze the glutes through. Rest 2 min.",
-                  "url": "https://www.youtube.com/watch?v=u87dwyD3EL0",
-                  "sets": 3,
-                  "reps": "8"
-                },
-                {
-                  "exercise": "Barbell hip thrust",
-                  "detail": "3 x 10 - 205 lb. Pause and squeeze at the top. Rest 2 min.",
-                  "url": "https://www.youtube.com/watch?v=Zp26q4BY5HE",
-                  "sets": 3,
-                  "reps": "10"
-                },
-                {
-                  "exercise": "Step-up to knee drive",
-                  "detail": "3 x 8 / side - 25 lb dumbbells, whole foot on the box, drive the knee up at the top. Rest 90 sec.",
-                  "url": "https://www.youtube.com/watch?v=DxUNi119Qzs",
-                  "sets": 3,
-                  "reps": "8 / side"
-                },
-                {
-                  "exercise": "Copenhagen side plank, short lever",
-                  "detail": "3 x 20 sec / side - top knee on the bench, bottom leg tucked, hips high. Rest 45 sec.",
-                  "url": "https://www.youtube.com/watch?v=khX9SaB0QEs",
-                  "sets": 3,
-                  "reps": "20 sec / side"
-                }
-              ]
-            },
-            {
-              "name": "Cooldown",
-              "items": [
-                {
-                  "exercise": "Figure-4 glute stretch",
-                  "detail": "2 x 30 sec / side - lie back, ankle on opposite knee, pull in gently",
-                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0",
-                  "sets": 2,
-                  "reps": ""
-                },
-                {
-                  "exercise": "Couch stretch",
-                  "detail": "2 x 30 sec / side - squeeze the glute, stand tall",
-                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM",
-                  "sets": 2,
-                  "reps": ""
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "2026-11-23-arms-and-abs-a-p6zt",
           "title": "Arms and abs A",
-          "date": "2026-11-23",
+          "date": "2026-11-22",
           "generated_by": "Instinct",
           "duration_min": 40,
           "notes": "Bench goes to 100 lb after the last Arms and abs A felt easy. Abs are paired with the arm work so they don’t get pushed to the end. Keep about 3 clean reps in reserve on the bench, and stop any movement that bothers your shoulder.",
@@ -7180,6 +7085,101 @@
                   "exercise": "Cross-body shoulder stretch",
                   "detail": "1 x 30 sec / side. Keep it gentle.",
                   "url": "https://www.youtube.com/watch?v=O5bFanxcpWE"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-11-22-legs-a-strength-n4px",
+          "title": "Legs A: strength",
+          "date": "2026-11-23",
+          "generated_by": "instinct",
+          "duration_min": 45,
+          "notes": "Legs A, fifth variant - squat holds at 160 with a 165 option on the last set if the first three move clean, the RDL is the barbell version at your 115, hip thrust drops to sets of 10 at 205, and step-ups swap in for the lunges. Copenhagens finish.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 8 / side - tall, easy swings",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI",
+                  "sets": 1,
+                  "reps": "8 / side"
+                },
+                {
+                  "exercise": "Unweighted hip hinges",
+                  "detail": "1 x 10 - push hips back, flat back",
+                  "url": "https://www.youtube.com/watch?v=kDso8FRbpmU",
+                  "sets": 1,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "Bodyweight squat",
+                  "detail": "1 x 10 - full comfortable depth",
+                  "url": "https://www.youtube.com/watch?v=m0GcZ24pK6k",
+                  "sets": 1,
+                  "reps": "10"
+                }
+              ]
+            },
+            {
+              "name": "Main",
+              "items": [
+                {
+                  "exercise": "Barbell back squat",
+                  "detail": "4 x 6 - 160 lb. Warm up: empty bar, 95, 135, 150, then working sets. If the first three sets move clean, take 165 for the last one. Rest 2-3 min.",
+                  "url": "https://www.youtube.com/watch?v=-bJIpOq-LWk",
+                  "sets": 4,
+                  "reps": "6"
+                },
+                {
+                  "exercise": "Barbell Romanian deadlift",
+                  "detail": "3 x 8 - 115 lb, soft knees, hinge to mid-shin, squeeze the glutes through. Rest 2 min.",
+                  "url": "https://www.youtube.com/watch?v=u87dwyD3EL0",
+                  "sets": 3,
+                  "reps": "8"
+                },
+                {
+                  "exercise": "Barbell hip thrust",
+                  "detail": "3 x 10 - 205 lb. Pause and squeeze at the top. Rest 2 min.",
+                  "url": "https://www.youtube.com/watch?v=Zp26q4BY5HE",
+                  "sets": 3,
+                  "reps": "10"
+                },
+                {
+                  "exercise": "Step-up to knee drive",
+                  "detail": "3 x 8 / side - 25 lb dumbbells, whole foot on the box, drive the knee up at the top. Rest 90 sec.",
+                  "url": "https://www.youtube.com/watch?v=DxUNi119Qzs",
+                  "sets": 3,
+                  "reps": "8 / side"
+                },
+                {
+                  "exercise": "Copenhagen side plank, short lever",
+                  "detail": "3 x 20 sec / side - top knee on the bench, bottom leg tucked, hips high. Rest 45 sec.",
+                  "url": "https://www.youtube.com/watch?v=khX9SaB0QEs",
+                  "sets": 3,
+                  "reps": "20 sec / side"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 30 sec / side - lie back, ankle on opposite knee, pull in gently",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0",
+                  "sets": 2,
+                  "reps": ""
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "2 x 30 sec / side - squeeze the glute, stand tall",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM",
+                  "sets": 2,
+                  "reps": ""
                 }
               ]
             }
