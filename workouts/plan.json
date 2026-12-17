@@ -5774,30 +5774,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-15-own-workout-bn74",
-          "title": "Own workout",
-          "date": "2026-11-15",
-          "generated_by": "Isabelle",
-          "completed": "2026-11-15",
-          "notes": "1 hour walk + 45 min bike ride + 1 hour of singles pickleball",
-          "selflog": {
-            "body_parts": [
-              "Cardio / run"
-            ]
-          },
-          "sections": [
-            {
-              "name": "Logged",
-              "items": [
-                {
-                  "exercise": "Own workout",
-                  "detail": "Self-logged session"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "2026-11-13-legs-b-ladder-ebsz",
           "title": "Easy run",
           "date": "2026-11-13",
@@ -7069,7 +7045,12 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-17",
+          "feedback": {
+            "rating": "right",
+            "note": "I’m bored of palloff presses. Also these workout are starting to all feel very similar can we freshen it up. Also I did 15lb for lateral raise"
+          }
         },
         {
           "id": "2026-12-14-own-workout-1v1l",
@@ -7632,6 +7613,17 @@
           "planned": "2026-11-22",
           "title": "Legs A: strength",
           "reps": 162
+        },
+        {
+          "id": "2026-11-23-arms-and-abs-a-p6zt",
+          "date": "2026-12-17",
+          "planned": "2026-11-23",
+          "title": "Arms and abs A",
+          "reps": 251,
+          "feedback": {
+            "rating": "right",
+            "note": "I’m bored of palloff presses. Also these workout are starting to all feel very similar can we freshen it up. Also I did 15lb for lateral raise"
+          }
         }
       ],
       "rest": [
