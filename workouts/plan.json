@@ -7179,6 +7179,160 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-25-arms-and-abs-b-row-ladder-v8kr",
+          "title": "Arms and abs B: row + rep ladder",
+          "date": "2026-11-25",
+          "generated_by": "Instinct",
+          "duration_min": 38,
+          "notes": "Abs first this time: reverse crunches and heel touches in place of Pallof presses. Then rows lead, and the arm work drops from 12 reps to 10 to 8. Use the 15s you used for lateral raises last time, keeping the motion strict and at shoulder height or below. Leave 2 to 3 clean reps in reserve; rest longer if your form starts to slip.",
+          "sections": [
+            {
+              "name": "Warm-up (5 min)",
+              "items": [
+                {
+                  "exercise": "Arm circles and shoulder rolls",
+                  "detail": "45 sec - easy, pain-free circles",
+                  "url": "https://www.youtube.com/watch?v=3STTSi_jdHk"
+                },
+                {
+                  "exercise": "Band pull-apart",
+                  "detail": "1 x 12 - light band, shoulders relaxed",
+                  "url": "https://www.youtube.com/watch?v=qi2y-eI_kuI"
+                },
+                {
+                  "exercise": "One-arm dumbbell row",
+                  "detail": "1 x 8 / side - 15 lb dumbbell, brace one hand on the bench",
+                  "url": "https://www.youtube.com/watch?v=ZRSGpBUVcNw"
+                }
+              ]
+            },
+            {
+              "name": "Abs first (3 rounds)",
+              "items": [
+                {
+                  "exercise": "Reverse crunch",
+                  "detail": "3 x 10 - curl your pelvis up without swinging your legs. Move straight to heel touches.",
+                  "url": "https://www.youtube.com/watch?v=XY8KzdDcMFg",
+                  "sets": 3,
+                  "reps": 10
+                },
+                {
+                  "exercise": "Lying heel touch",
+                  "detail": "3 x 8 / side - knees bent, feet planted, reach side to side. Rest 45 sec after each round.",
+                  "url": "https://www.youtube.com/watch?v=9bR-elyolBQ",
+                  "sets": 3,
+                  "reps": 8
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "One-arm dumbbell row",
+                  "detail": "4 x 8 / side - one 35 lb dumbbell. Brace on the bench, pause briefly at the top and lower for 2 seconds. Rest 75 sec after both sides.",
+                  "url": "https://www.youtube.com/watch?v=ZRSGpBUVcNw",
+                  "sets": 4,
+                  "reps": 8
+                }
+              ]
+            },
+            {
+              "name": "Arm ladder: 12-rep rung",
+              "items": [
+                {
+                  "exercise": "Dumbbell hammer curl",
+                  "detail": "1 x 12 - two 20 lb dumbbells. Keep elbows still, then move to kickbacks.",
+                  "url": "https://www.youtube.com/watch?v=obovFxPjXSM",
+                  "sets": 1,
+                  "reps": 12
+                },
+                {
+                  "exercise": "Dumbbell triceps kickback",
+                  "detail": "1 x 12 / side - one 15 lb dumbbell. Brace on the bench; keep your upper arm still, then move to raises.",
+                  "url": "https://www.youtube.com/watch?v=6SS6K3lAwZ8",
+                  "sets": 1,
+                  "reps": 12
+                },
+                {
+                  "exercise": "Dumbbell lateral raise",
+                  "detail": "1 x 12 - two 15 lb dumbbells. Lift without swinging; stop at shoulder height or lower. Rest 90 sec before the next rung.",
+                  "url": "https://www.youtube.com/watch?v=Y29xKcze8Ik",
+                  "sets": 1,
+                  "reps": 12
+                }
+              ]
+            },
+            {
+              "name": "Arm ladder: 10-rep rung",
+              "items": [
+                {
+                  "exercise": "Dumbbell hammer curl",
+                  "detail": "1 x 10 - two 20 lb dumbbells. Keep elbows still, then move to kickbacks.",
+                  "url": "https://www.youtube.com/watch?v=obovFxPjXSM",
+                  "sets": 1,
+                  "reps": 10
+                },
+                {
+                  "exercise": "Dumbbell triceps kickback",
+                  "detail": "1 x 10 / side - one 15 lb dumbbell. Brace on the bench; keep your upper arm still, then move to raises.",
+                  "url": "https://www.youtube.com/watch?v=6SS6K3lAwZ8",
+                  "sets": 1,
+                  "reps": 10
+                },
+                {
+                  "exercise": "Dumbbell lateral raise",
+                  "detail": "1 x 10 - two 15 lb dumbbells. Lift without swinging; stop at shoulder height or lower. Rest 90 sec before the next rung.",
+                  "url": "https://www.youtube.com/watch?v=Y29xKcze8Ik",
+                  "sets": 1,
+                  "reps": 10
+                }
+              ]
+            },
+            {
+              "name": "Arm ladder: 8-rep rung",
+              "items": [
+                {
+                  "exercise": "Dumbbell hammer curl",
+                  "detail": "1 x 8 - two 20 lb dumbbells. Keep elbows still, then move to kickbacks.",
+                  "url": "https://www.youtube.com/watch?v=obovFxPjXSM",
+                  "sets": 1,
+                  "reps": 8
+                },
+                {
+                  "exercise": "Dumbbell triceps kickback",
+                  "detail": "1 x 8 / side - one 15 lb dumbbell. Brace on the bench; keep your upper arm still, then move to raises.",
+                  "url": "https://www.youtube.com/watch?v=6SS6K3lAwZ8",
+                  "sets": 1,
+                  "reps": 8
+                },
+                {
+                  "exercise": "Dumbbell lateral raise",
+                  "detail": "1 x 8 - two 15 lb dumbbells. Lift without swinging; stop at shoulder height or lower. Rest 90 sec before the next rung.",
+                  "url": "https://www.youtube.com/watch?v=Y29xKcze8Ik",
+                  "sets": 1,
+                  "reps": 8
+                }
+              ]
+            },
+            {
+              "name": "Cooldown (4 min)",
+              "items": [
+                {
+                  "exercise": "Cross-body shoulder stretch",
+                  "detail": "2 x 30 sec / side - easy, no forcing",
+                  "url": "https://www.youtube.com/watch?v=O5bFanxcpWE"
+                },
+                {
+                  "exercise": "Child's pose lat stretch",
+                  "detail": "2 x 30 sec - breathe and reach without forcing the shoulder.",
+                  "url": "https://www.youtube.com/watch?v=4-KNgnK9fH0"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
