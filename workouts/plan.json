@@ -5774,56 +5774,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-13-legs-b-ladder-ebsz",
-          "title": "Easy run",
-          "date": "2026-11-13",
-          "generated_by": "instinct",
-          "duration_min": 25,
-          "notes": "Swapped to a recovery run - your Peloton glutes and legs class already covered this leg slot. Conversational pace; legs B comes back around later in the cycle.",
-          "sections": [
-            {
-              "name": "Warm-up",
-              "items": [
-                {
-                  "exercise": "Leg swings + brisk walk",
-                  "detail": "5 min - easy to brisk",
-                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
-                }
-              ]
-            },
-            {
-              "name": "Main",
-              "items": [
-                {
-                  "exercise": "Easy run",
-                  "detail": "20 min - conversational pace",
-                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
-                }
-              ]
-            },
-            {
-              "name": "Cooldown",
-              "items": [
-                {
-                  "exercise": "Figure-4 glute stretch",
-                  "detail": "1 x 45 sec / side",
-                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
-                },
-                {
-                  "exercise": "Couch stretch",
-                  "detail": "1 x 45 sec / side",
-                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
-                }
-              ]
-            }
-          ],
-          "completed": "2026-11-29",
-          "feedback": {
-            "rating": "right",
-            "note": "Additionally I went for a hike today did bench press and overhead press"
-          }
-        },
-        {
           "id": "2026-11-21-own-workout-rnos",
           "title": "Own workout",
           "date": "2026-11-21",
@@ -7333,6 +7283,26 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-12-18-own-workout-i0tw",
+          "title": "Own workout",
+          "date": "2026-12-18",
+          "generated_by": "Isabelle",
+          "completed": "2026-12-18",
+          "notes": "6 mile hike",
+          "selflog": {},
+          "sections": [
+            {
+              "name": "Logged",
+              "items": [
+                {
+                  "exercise": "Own workout",
+                  "detail": "Self-logged session"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
@@ -7778,6 +7748,14 @@
             "rating": "right",
             "note": "I’m bored of palloff presses. Also these workout are starting to all feel very similar can we freshen it up. Also I did 15lb for lateral raise"
           }
+        },
+        {
+          "id": "2026-12-18-own-workout-i0tw",
+          "date": "2026-12-18",
+          "planned": "2026-12-18",
+          "title": "Own workout",
+          "unreported": true,
+          "selflog": {}
         }
       ],
       "rest": [
