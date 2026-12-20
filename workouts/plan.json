@@ -5774,31 +5774,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-21-own-workout-rnos",
-          "title": "Own workout",
-          "date": "2026-11-21",
-          "generated_by": "Isabelle",
-          "completed": "2026-11-21",
-          "notes": "I did a 30 min Adrian Williams glutes and legs peloton strength class",
-          "selflog": {
-            "body_parts": [
-              "Legs",
-              "Glutes"
-            ]
-          },
-          "sections": [
-            {
-              "name": "Logged",
-              "items": [
-                {
-                  "exercise": "Own workout",
-                  "detail": "Self-logged session"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "2026-11-14-arms-and-abs-b-5e3v",
           "title": "Arms and abs B",
           "date": "2026-11-14",
@@ -7128,7 +7103,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-20",
+          "feedback": {
+            "note": "Nice cause I don’t have much time for a workout"
+          }
         },
         {
           "id": "2026-11-25-arms-and-abs-b-row-ladder-v8kr",
@@ -7756,6 +7735,16 @@
           "title": "Own workout",
           "unreported": true,
           "selflog": {}
+        },
+        {
+          "id": "2026-11-24-legs-b-two-blocks-j7cz",
+          "date": "2026-12-20",
+          "planned": "2026-11-24",
+          "title": "Legs B: two interval blocks",
+          "reps": 156,
+          "feedback": {
+            "note": "Nice cause I don’t have much time for a workout"
+          }
         }
       ],
       "rest": [
