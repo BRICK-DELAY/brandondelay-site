@@ -7282,6 +7282,46 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-26-easy-run-out-and-back-q4nx",
+          "title": "Easy run: out and back",
+          "date": "2026-11-26",
+          "generated_by": "Instinct",
+          "duration_min": 30,
+          "notes": "Kept it to 30 minutes including walking. Pick a flat route with good footing. Turn around after 10 minutes of jogging and keep the same easy effort on the way back. You should be able to speak in full sentences. If your legs still feel heavy, walk for a minute and resume when ready. Skip the outdoor run if footing is unsafe.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Leg swings + brisk walk",
+                  "detail": "5 min - start with a few gentle swings per leg, then walk briskly.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                }
+              ]
+            },
+            {
+              "name": "Out and back",
+              "items": [
+                {
+                  "exercise": "Easy run",
+                  "detail": "20 min - 10 min out, 10 min back. Conversational effort; no pace target.",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Cooldown walk",
+                  "detail": "5 min - walk only, easing down from a brisk pace.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
