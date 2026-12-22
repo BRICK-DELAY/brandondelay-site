@@ -5774,122 +5774,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-14-arms-and-abs-b-5e3v",
-          "title": "Arms and abs B",
-          "date": "2026-11-14",
-          "generated_by": "instinct",
-          "duration_min": 40,
-          "notes": "Variant B - different layout from the last arms day: dumbbell bench leads on its own, then a row / curl / core tri-set, then a band pushdown / incline curl pair. Rows at 35 like you asked, curls at your 20s. Nothing overhead or hanging.",
-          "sections": [
-            {
-              "name": "Warm-up",
-              "items": [
-                {
-                  "exercise": "Band pull-apart",
-                  "sets": 1,
-                  "reps": "15",
-                  "detail": "1 x 15 - light band, ribs down, squeeze between the shoulder blades",
-                  "url": "https://www.youtube.com/watch?v=qi2y-eI_kuI"
-                },
-                {
-                  "exercise": "Cat-cow",
-                  "sets": 1,
-                  "reps": "8",
-                  "detail": "1 x 8 - slow, move the whole spine",
-                  "url": "https://www.youtube.com/watch?v=kSqqxNCecHE"
-                },
-                {
-                  "exercise": "Light dumbbell bench groove",
-                  "sets": 1,
-                  "reps": "10",
-                  "detail": "1 x 10 - 15 lb dumbbells, groove the press path",
-                  "url": "https://www.youtube.com/watch?v=i1fywF_g-1U"
-                }
-              ]
-            },
-            {
-              "name": "Main lift",
-              "items": [
-                {
-                  "exercise": "Dumbbell flat bench press",
-                  "sets": 4,
-                  "reps": "8-10",
-                  "detail": "4 x 8-10 - 35 lb dumbbells, 2 clean reps in reserve, 90 sec rests",
-                  "url": "https://www.youtube.com/watch?v=i1fywF_g-1U"
-                }
-              ]
-            },
-            {
-              "name": "Tri-set (rest after all three)",
-              "items": [
-                {
-                  "exercise": "A1: one-arm dumbbell row",
-                  "sets": 3,
-                  "reps": "10 / side",
-                  "detail": "3 x 10 / side - 35 lb dumbbell (your step up), brace on the bench, pull to the hip; go straight to A2",
-                  "url": "https://www.youtube.com/watch?v=ZRSGpBUVcNw"
-                },
-                {
-                  "exercise": "A2: dumbbell hammer curl",
-                  "sets": 3,
-                  "reps": "10-12",
-                  "detail": "3 x 10-12 - 20 lb dumbbells, no swinging; go straight to A3",
-                  "url": "https://www.youtube.com/watch?v=obovFxPjXSM"
-                },
-                {
-                  "exercise": "A3: dead bug",
-                  "sets": 3,
-                  "reps": "8 / side",
-                  "detail": "3 x 8 / side - slow, low back stays pressed down; rest 75-90 sec, then back to A1",
-                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws"
-                }
-              ]
-            },
-            {
-              "name": "Superset (rest after the pair)",
-              "items": [
-                {
-                  "exercise": "B1: band triceps pushdown",
-                  "sets": 3,
-                  "reps": "12-15",
-                  "detail": "3 x 12-15 - band anchored high, elbows pinned, full extension; go straight to B2",
-                  "url": "https://www.youtube.com/watch?v=qjPN6ElNqpc"
-                },
-                {
-                  "exercise": "B2: incline dumbbell curl",
-                  "sets": 3,
-                  "reps": "10-12",
-                  "detail": "3 x 10-12 - 20 lb dumbbells on the incline bench, long stretch at the bottom; rest 75-90 sec, then back to B1",
-                  "url": "https://www.youtube.com/watch?v=b4jOP-spQW8"
-                }
-              ]
-            },
-            {
-              "name": "Cooldown",
-              "items": [
-                {
-                  "exercise": "Child's pose lat stretch",
-                  "sets": 2,
-                  "reps": "",
-                  "detail": "2 x 30 sec / side - sink back, reach long",
-                  "url": "https://www.youtube.com/watch?v=4-KNgnK9fH0"
-                },
-                {
-                  "exercise": "Gentle triceps stretch",
-                  "sets": 2,
-                  "reps": "",
-                  "detail": "2 x 30 sec / side - easy, no pulling on the elbow",
-                  "url": "https://www.youtube.com/watch?v=cPTrm13hSSo"
-                }
-              ]
-            }
-          ],
-          "completed": "2026-12-02",
-          "feedback": {
-            "rating": "right"
-          }
-        },
-        {
           "id": "2026-11-23-own-workout-6src",
           "title": "Own workout",
           "date": "2026-11-23",
@@ -7261,7 +7145,12 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-21",
+          "feedback": {
+            "rating": "easy",
+            "note": "Went up to 45 on the rows and kept the reps at 12 each round"
+          }
         },
         {
           "id": "2026-12-18-own-workout-i0tw",
@@ -7784,6 +7673,17 @@
           "reps": 156,
           "feedback": {
             "note": "Nice cause I don’t have much time for a workout"
+          }
+        },
+        {
+          "id": "2026-11-25-arms-and-abs-b-row-ladder-v8kr",
+          "date": "2026-12-21",
+          "planned": "2026-11-25",
+          "title": "Arms and abs B: row + rep ladder",
+          "reps": 204,
+          "feedback": {
+            "rating": "easy",
+            "note": "Went up to 45 on the rows and kept the reps at 12 each round"
           }
         }
       ],
