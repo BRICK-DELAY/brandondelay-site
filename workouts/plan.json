@@ -7211,6 +7211,86 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-27-hyrox-style-run-stations-run-z6hm",
+          "title": "HYROX-style: run, stations, run",
+          "date": "2026-11-27",
+          "generated_by": "Instinct",
+          "duration_min": 34,
+          "notes": "Use a 24-minute main clock: jog for 6 minutes, work through the three stations for up to 12 minutes, then jog for 6 more. For the middle block, do one set of each move in order, then repeat twice. Walk or rest if you finish early. Don’t chase missed reps at the cap. The second jog should feel steady, not like a sprint. Rows are 40 lb in the circuit, below the 45 you used for straight sets. Choose a flat loop near your setup; if footing is unsafe, march briskly indoors for the same time.",
+          "sections": [
+            {
+              "name": "Warm-up (5 min)",
+              "items": [
+                {
+                  "exercise": "Leg swings + brisk walk",
+                  "detail": "4 min - start with a few gentle swings per leg, then build to a brisk walk.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Arm circles and shoulder rolls",
+                  "detail": "1 min - easy circles and rolls, stay in a comfortable range.",
+                  "url": "https://www.youtube.com/watch?v=3STTSi_jdHk"
+                }
+              ]
+            },
+            {
+              "name": "First jog (6 min)",
+              "items": [
+                {
+                  "exercise": "Easy jog",
+                  "detail": "6 min - conversational effort. Finish near your dumbbell and bench.",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                }
+              ]
+            },
+            {
+              "name": "Stations (12 min cap, 3 rounds)",
+              "items": [
+                {
+                  "exercise": "Goblet squat",
+                  "detail": "3 x 10 - one 35 lb dumbbell. Sit to a comfortable depth, then move to push-ups.",
+                  "url": "https://www.youtube.com/watch?v=6mf0oa2GGUc"
+                },
+                {
+                  "exercise": "Bench incline push-up",
+                  "detail": "3 x 8 - bodyweight, hands on a stable bench. Keep ribs and hips moving together.",
+                  "url": "https://www.youtube.com/watch?v=WDIpL0pjun0"
+                },
+                {
+                  "exercise": "One-arm dumbbell row",
+                  "detail": "3 x 8 / side - one 40 lb dumbbell, brace on the bench and lower under control. Rest 45 sec after both sides, then start the next round.",
+                  "url": "https://www.youtube.com/watch?v=ZRSGpBUVcNw"
+                }
+              ]
+            },
+            {
+              "name": "Second jog (6 min)",
+              "items": [
+                {
+                  "exercise": "Easy jog",
+                  "detail": "6 min - keep the same conversational effort as the first jog.",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown (5 min)",
+              "items": [
+                {
+                  "exercise": "Easy walk",
+                  "detail": "3 min - slow down gradually.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 30 sec / side - easy stretch, no forcing.",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
