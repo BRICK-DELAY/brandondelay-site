@@ -7265,6 +7265,81 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-28-legs-a-paused-hip-thrust-k3qb",
+          "title": "Legs A: paused hip thrusts",
+          "date": "2026-11-28",
+          "generated_by": "Instinct",
+          "duration_min": 34,
+          "notes": "Hip thrusts lead instead of squats. Use your usual 205 lb, but keep it to sets of 8 with a two-second pause. Then finish with a short three-move block. Keep 2 to 3 clean reps in reserve and stop a set if you can’t hold the pause without arching your back.",
+          "sections": [
+            {
+              "name": "Warm-up (5 min)",
+              "items": [
+                {
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 8 / side - easy swings, stay tall.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Bodyweight squat",
+                  "detail": "1 x 10 - comfortable depth.",
+                  "url": "https://www.youtube.com/watch?v=m0GcZ24pK6k"
+                },
+                {
+                  "exercise": "Band glute bridge",
+                  "detail": "1 x 12 - light band above knees, squeeze briefly at the top.",
+                  "url": "https://www.youtube.com/watch?v=Z3cY3d3BBo4"
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "Barbell hip thrust",
+                  "detail": "3 x 8 - 205 lb. Warm up with the empty bar, then 95 lb x 8, 135 lb x 5, and 175 lb x 3. On work sets, pause 2 sec at the top and lower under control. Rest 2 min between work sets.",
+                  "url": "https://www.youtube.com/watch?v=Zp26q4BY5HE"
+                }
+              ]
+            },
+            {
+              "name": "Accessory block (3 rounds)",
+              "items": [
+                {
+                  "exercise": "Alternating dumbbell reverse lunge",
+                  "detail": "3 x 8 / side - two 25 lb dumbbells. Step back softly, then move to calf raises.",
+                  "url": "https://www.youtube.com/watch?v=Tc_w71tB7Hw"
+                },
+                {
+                  "exercise": "Standing dumbbell calf raise",
+                  "detail": "3 x 12 - two 20 lb dumbbells. Rise and lower slowly on flat ground, then move to dead bugs.",
+                  "url": "https://www.youtube.com/watch?v=hPA98_r-6e4"
+                },
+                {
+                  "exercise": "Dead bug",
+                  "detail": "3 x 6 / side - bodyweight. Exhale slowly as you reach and keep your lower back down. Rest 75 sec after all three moves.",
+                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown (4 min)",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 30 sec / side - easy stretch.",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "2 x 30 sec / side - gentle, no forcing.",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
