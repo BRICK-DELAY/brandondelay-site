@@ -7173,49 +7173,9 @@
           ]
         },
         {
-          "id": "2026-11-26-easy-run-out-and-back-q4nx",
-          "title": "Easy run: out and back",
-          "date": "2026-11-26",
-          "generated_by": "Instinct",
-          "duration_min": 30,
-          "notes": "Kept it to 30 minutes including walking. Pick a flat route with good footing. Turn around after 10 minutes of jogging and keep the same easy effort on the way back. You should be able to speak in full sentences. If your legs still feel heavy, walk for a minute and resume when ready. Skip the outdoor run if footing is unsafe.",
-          "sections": [
-            {
-              "name": "Warm-up",
-              "items": [
-                {
-                  "exercise": "Leg swings + brisk walk",
-                  "detail": "5 min - start with a few gentle swings per leg, then walk briskly.",
-                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
-                }
-              ]
-            },
-            {
-              "name": "Out and back",
-              "items": [
-                {
-                  "exercise": "Easy run",
-                  "detail": "20 min - 10 min out, 10 min back. Conversational effort; no pace target.",
-                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
-                }
-              ]
-            },
-            {
-              "name": "Cooldown",
-              "items": [
-                {
-                  "exercise": "Cooldown walk",
-                  "detail": "5 min - walk only, easing down from a brisk pace.",
-                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "2026-11-27-hyrox-style-run-stations-run-z6hm",
           "title": "HYROX-style: run, stations, run",
-          "date": "2026-11-27",
+          "date": "2026-11-26",
           "generated_by": "Instinct",
           "duration_min": 34,
           "notes": "Use a 24-minute main clock: jog for 6 minutes, work through the three stations for up to 12 minutes, then jog for 6 more. For the middle block, do one set of each move in order, then repeat twice. Walk or rest if you finish early. Don’t chase missed reps at the cap. The second jog should feel steady, not like a sprint. Rows are 40 lb in the circuit, below the 45 you used for straight sets. Choose a flat loop near your setup; if footing is unsafe, march briskly indoors for the same time.",
@@ -7287,6 +7247,46 @@
                   "exercise": "Figure-4 glute stretch",
                   "detail": "2 x 30 sec / side - easy stretch, no forcing.",
                   "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-11-26-easy-run-out-and-back-q4nx",
+          "title": "Easy run: out and back",
+          "date": "2026-11-27",
+          "generated_by": "Instinct",
+          "duration_min": 30,
+          "notes": "Kept it to 30 minutes including walking. Pick a flat route with good footing. Turn around after 10 minutes of jogging and keep the same easy effort on the way back. You should be able to speak in full sentences. If your legs still feel heavy, walk for a minute and resume when ready. Skip the outdoor run if footing is unsafe.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Leg swings + brisk walk",
+                  "detail": "5 min - start with a few gentle swings per leg, then walk briskly.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                }
+              ]
+            },
+            {
+              "name": "Out and back",
+              "items": [
+                {
+                  "exercise": "Easy run",
+                  "detail": "20 min - 10 min out, 10 min back. Conversational effort; no pace target.",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Cooldown walk",
+                  "detail": "5 min - walk only, easing down from a brisk pace.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
                 }
               ]
             }
