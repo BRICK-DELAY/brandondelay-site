@@ -1,6 +1,419 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-24",
   "weeks": [
+    {
+      "id": "2026-12-27",
+      "title": "Five dinners for Dec 27",
+      "notes": "Five dinners for two, plus an office snack.",
+      "order": {
+        "date": "2026-12-27",
+        "status": "in_cart",
+        "store": "King Soopers via Instacart",
+        "url": "https://www.instacart.com/store/king-soopers/storefront",
+        "notes": "Cart built. No order placed or delivery window reserved.",
+        "items": [
+          {
+            "name": "Breyers Classics Ice Cream Natural Vanilla (Natural Vanilla)",
+            "qty": "1",
+            "price": 4.99,
+            "category": "Frozen",
+            "note": "Requested extra"
+          },
+          {
+            "name": "Mahatma Basmati Rice, Long Grain Rice, Uncooked Rice, 32 oz (907g) (2 lb)",
+            "qty": "1",
+            "price": 6.99,
+            "category": "Pantry",
+            "for": [
+              "ginger-beef-basmati"
+            ]
+          },
+          {
+            "name": "Kroger® Baby Spinach (6 oz)",
+            "qty": "1",
+            "price": 3.99,
+            "category": "Produce",
+            "for": [
+              "garlic-butter-shrimp-orzo"
+            ]
+          },
+          {
+            "name": "Fresh Medium Lemon - Each (1 each)",
+            "qty": "1",
+            "price": 0.59,
+            "category": "Produce",
+            "for": [
+              "garlic-butter-shrimp-orzo",
+              "chicken-red-pepper-couscous"
+            ]
+          },
+          {
+            "name": "Organic Fresh Red Bell Pepper (1 each)",
+            "qty": "1",
+            "price": 2.49,
+            "category": "Produce",
+            "for": [
+              "chicken-red-pepper-couscous"
+            ]
+          },
+          {
+            "name": "Ginger Root (About 0.29 lb each)",
+            "qty": "1",
+            "price": 1.16,
+            "category": "Produce",
+            "for": [
+              "ginger-beef-basmati"
+            ]
+          },
+          {
+            "name": "Kroger® Orzo Pasta (16 oz)",
+            "qty": "1",
+            "price": 1.09,
+            "category": "Pantry",
+            "for": [
+              "garlic-butter-shrimp-orzo"
+            ]
+          },
+          {
+            "name": "Kroger® Original Couscous (7 oz)",
+            "qty": "1",
+            "price": 2.69,
+            "category": "Pantry",
+            "for": [
+              "chicken-red-pepper-couscous"
+            ]
+          },
+          {
+            "name": "Kroger® Wild Caught Medium Raw Gulf Shrimp Peeled & Deveined Tail Off (12 oz)",
+            "qty": "1",
+            "price": 8.99,
+            "category": "Meat & seafood",
+            "for": [
+              "garlic-butter-shrimp-orzo"
+            ]
+          },
+          {
+            "name": "Kroger® 80/20 Ground Beef Tray 1 LB (16 oz)",
+            "qty": "1",
+            "price": 7.99,
+            "category": "Meat & seafood",
+            "for": [
+              "ginger-beef-basmati"
+            ]
+          },
+          {
+            "name": "Just Bare Brand Organic Boneless Skinless Chicken Thighs (1 each)",
+            "qty": "1",
+            "price": 10.99,
+            "category": "Meat & seafood",
+            "for": [
+              "chicken-red-pepper-couscous"
+            ]
+          },
+          {
+            "name": "Johnsonville Mild Italian Ground Sausage (16 oz)",
+            "qty": "1",
+            "price": 6.99,
+            "category": "Meat & seafood",
+            "for": [
+              "family-sausage-pie"
+            ]
+          },
+          {
+            "name": "Betty Crocker™ Bisquick™ Original Pancake and Baking Mix (40 oz)",
+            "qty": "1",
+            "price": 5.99,
+            "category": "Pantry",
+            "for": [
+              "family-sausage-pie"
+            ]
+          },
+          {
+            "name": "Kroger® Half and Half Quart (1 qt)",
+            "qty": "1",
+            "price": 2.99,
+            "category": "Dairy & eggs",
+            "note": "Requested extra"
+          },
+          {
+            "name": "Kroger Caffeine Free Lemon Lime Sparkling Water (12 fl oz cans)",
+            "qty": "1",
+            "price": 5.99,
+            "category": "Drinks",
+            "note": "Requested extra"
+          },
+          {
+            "name": "King Soopers® City Market® Vitamin D Whole Milk Half Gallon (0.5 gal)",
+            "qty": "1",
+            "price": 2.99,
+            "category": "Dairy & eggs",
+            "for": [
+              "family-sausage-pie"
+            ]
+          },
+          {
+            "name": "Hershey's Original Chocolate Syrup (24 oz)",
+            "qty": "1",
+            "price": 5.99,
+            "category": "Pantry",
+            "note": "Requested extra"
+          },
+          {
+            "name": "Fresh Green Beans (About 1.15 lb each)",
+            "qty": "1",
+            "price": 2.29,
+            "category": "Produce",
+            "for": [
+              "dijon-pork-chops"
+            ]
+          },
+          {
+            "name": "Kroger® Cut and Peeled Baby Carrots (16 oz)",
+            "qty": "1",
+            "price": 1.49,
+            "category": "Produce",
+            "for": [
+              "ginger-beef-basmati"
+            ]
+          },
+          {
+            "name": "Kroger® Dijon Mustard (12 oz)",
+            "qty": "1",
+            "price": 1.99,
+            "category": "Pantry",
+            "for": [
+              "dijon-pork-chops"
+            ]
+          },
+          {
+            "name": "Kroger® Sliced Black Olives (3.8 oz)",
+            "qty": "1",
+            "price": 2.99,
+            "category": "Pantry",
+            "for": [
+              "chicken-red-pepper-couscous"
+            ]
+          },
+          {
+            "name": "Large Honeycrisp Apple – Each (About 0.47 lb each)",
+            "qty": "1",
+            "price": 1.17,
+            "category": "Produce",
+            "for": [
+              "dijon-pork-chops"
+            ]
+          },
+          {
+            "name": "Kroger® Sharp Cheddar Shredded Cheese (8 oz)",
+            "qty": "1",
+            "price": 2.29,
+            "category": "Dairy & eggs",
+            "for": [
+              "family-sausage-pie"
+            ]
+          },
+          {
+            "name": "Kroger® Fresh Naturalˆ Pork Loin Chops Boneless (1.25 lb)",
+            "qty": "1",
+            "price": 5.99,
+            "category": "Meat & seafood",
+            "for": [
+              "dijon-pork-chops"
+            ]
+          },
+          {
+            "name": "Kroger Cage Free Large White AA Eggs 6 Ct (6 ct)",
+            "qty": "1",
+            "price": 1.49,
+            "category": "Dairy & eggs",
+            "for": [
+              "family-sausage-pie"
+            ]
+          },
+          {
+            "name": "SKINNYPOP Original Popcorn Bag (4.4 oz)",
+            "qty": "1",
+            "price": 3.99,
+            "category": "Snacks",
+            "note": "Office snack"
+          },
+          {
+            "name": "Fresh Red Hothouse Bell Pepper (1 each)",
+            "qty": "1",
+            "price": 1.69,
+            "category": "Produce",
+            "for": [
+              "family-sausage-pie"
+            ]
+          }
+        ],
+        "subtotal": null,
+        "fees": null,
+        "tax": null,
+        "tip": null,
+        "total": null
+      },
+      "days": [
+        {
+          "date": "2026-12-27",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "garlic-butter-shrimp-orzo"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "chicken-red-pepper-couscous"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "family-sausage-pie"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "ginger-beef-basmati"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "dijon-pork-chops"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "meals": []
+        },
+        {
+          "date": "2027-01-02",
+          "meals": []
+        }
+      ],
+      "recipes": [
+        {
+          "id": "garlic-butter-shrimp-orzo",
+          "name": "Garlic-butter shrimp orzo",
+          "servings": 2,
+          "time_min": 25,
+          "ingredients": [
+            "¾ cup dry orzo, 12 oz peeled medium shrimp",
+            "3 oz baby spinach, 2 cloves garlic, ½ lemon",
+            "2 tbsp butter, olive oil, salt and pepper"
+          ],
+          "steps": [
+            "Cook the orzo in salted water according to the package. Save ½ cup of cooking water, then drain.",
+            "Pat the shrimp dry and season with salt and pepper. Heat a little oil over medium-high heat and cook the shrimp 1 to 2 minutes per side, until pearly and opaque. Transfer to a plate.",
+            "Lower the heat. Melt the butter, stir in minced garlic for 30 seconds, then add spinach and cook until wilted.",
+            "Stir in orzo, lemon juice and a splash of orzo water. Toss with the shrimp and serve."
+          ],
+          "notes": "Medium shrimp, spinach and lemon tossed with orzo."
+        },
+        {
+          "id": "chicken-red-pepper-couscous",
+          "name": "Chicken and red pepper couscous",
+          "servings": 2,
+          "time_min": 25,
+          "ingredients": [
+            "1 lb boneless chicken thighs, 1 red bell pepper",
+            "¾ cup plain couscous, ¼ cup sliced black olives",
+            "½ lemon, 1 tsp cumin, olive oil, salt and pepper"
+          ],
+          "steps": [
+            "Make the couscous according to the package. Cover while it steams, then fluff with a fork.",
+            "Cut chicken into bite-size pieces and toss with cumin, salt and pepper. Slice the red pepper.",
+            "Heat oil in a skillet. Brown the chicken for 3 to 4 minutes, stir in the pepper and cook until the chicken reaches 165°F.",
+            "Stir the olives, lemon juice and a drizzle of olive oil into the couscous. Top with the chicken and peppers."
+          ],
+          "notes": "Cumin-spiced chicken and red bell pepper over fluffy couscous with black olives."
+        },
+        {
+          "id": "family-sausage-pie",
+          "name": "Family sausage pie",
+          "servings": 4,
+          "time_min": 45,
+          "ingredients": [
+            "1 lb mild ground Italian sausage, 1 chopped bell pepper",
+            "1 cup shredded cheddar, 1½ cups milk",
+            "¾ cup Bisquick, 3 eggs"
+          ],
+          "steps": [
+            "Heat the oven to 400°F and grease a 10-inch pie plate.",
+            "Brown the sausage with the bell pepper in a skillet, then drain.",
+            "Spread the sausage mixture in the pie plate and sprinkle the cheese over it.",
+            "Beat the milk, Bisquick and eggs until smooth and pour over the sausage.",
+            "Bake about 30 minutes, until set and golden."
+          ],
+          "notes": "About 15 minutes of prep. Makes four servings, with leftovers.",
+          "active_min": 15
+        },
+        {
+          "id": "ginger-beef-basmati",
+          "name": "Ginger beef bowls with basmati",
+          "servings": 2,
+          "time_min": 25,
+          "ingredients": [
+            "¾ lb ground beef, 2 carrots, ¾ cup dry basmati rice",
+            "2 tbsp soy sauce, 1 tbsp brown sugar, 1 tsp grated ginger",
+            "1 clove garlic, 2 tbsp water"
+          ],
+          "steps": [
+            "Cook the basmati according to the package. Shred the carrots and mix soy sauce, sugar and water.",
+            "Brown the beef in a skillet, breaking it up as it cooks. Drain extra fat and cook the beef to 160°F.",
+            "Add the carrots, minced garlic and grated ginger. Stir for 2 minutes, then add the sauce and simmer for another minute or two.",
+            "Spoon the beef and carrots over the rice."
+          ],
+          "notes": "Ground beef and shredded carrots in a quick ginger-soy sauce."
+        },
+        {
+          "id": "dijon-pork-chops",
+          "name": "Dijon pork chops with apples",
+          "servings": 2,
+          "time_min": 25,
+          "ingredients": [
+            "2 boneless center-cut pork chops, about 1 inch thick",
+            "1 crisp apple, 8 oz green beans",
+            "1 tbsp Dijon mustard, 1 tbsp butter, 2 tbsp water",
+            "Oil, salt and pepper"
+          ],
+          "steps": [
+            "Slice the apple thinly and trim the green beans. Pat the pork dry and season both sides with salt and pepper.",
+            "Heat a little oil in a skillet over medium-high. Sear the chops on both sides, then turn the heat to medium and cook until they reach 145°F. Rest at least 3 minutes.",
+            "Meanwhile, steam the green beans until tender-crisp, about 4 to 6 minutes.",
+            "In the pork skillet, melt the butter and cook the apple slices for about 4 minutes. Stir in the Dijon and water, scraping up the browned bits, and spoon the apples over the chops. Serve with the beans."
+          ],
+          "notes": "Boneless pork chops with skillet apples and quick green beans."
+        }
+      ],
+      "pantry": [
+        "Garlic",
+        "Butter",
+        "Olive oil",
+        "Salt",
+        "Pepper",
+        "Ground cumin",
+        "Soy sauce",
+        "Brown sugar"
+      ]
+    },
     {
       "id": "2026-12-20",
       "title": "Skipped: trip week",
@@ -2558,579 +2971,6 @@
         "oregano",
         "beef broth (partial)",
         "crushed tomatoes (1 can)"
-      ]
-    },
-    {
-      "id": "2026-11-01",
-      "title": "Sausage pie week",
-      "notes": "Five dinners, with the first family favorite (sausage pie) worked in. Office snack this week: Cheez-It Original. Sunday dinner is now dad's green chile (double batch, makes plenty of leftovers); sausage pie slides to an open night later in the week. Honey garlic chicken thighs pushed to next week; Thursday dinner is now the breakfast burritos (which also work any morning).",
-      "order": {
-        "date": "2026-10-31",
-        "window": "delivered Sat evening, Oct 31",
-        "status": "delivered",
-        "store": "King Soopers via Instacart",
-        "url": "https://www.instacart.com/store/orders/999921555040971489124",
-        "notes": "Ordered Friday, Oct 30; green chile and breakfast burrito items added Saturday, Oct 31, and the honey garlic chicken thighs were pushed to next week (thighs and green beans removed). Delivery moved to Saturday evening, Oct 31 (arriving by 7:37 pm) at Brandon's request with a $7.99 delivery fee. Saturday evening edits: breakfast sausage links swapped for a Jimmy Dean regular ground sausage roll, a 12-pack of lemon-lime sparkling water added, and a 4-pack of Totino's pepperoni party pizzas and an 8-pack of Keebler Toast & Peanut Butter crackers added. Delivered Saturday evening, Oct 31. During the shop, the thick-cut bacon was replaced with the same bacon in regular cut (same price), and the brioche buns and the Keebler crackers were sold out and refunded. FINAL RECEIPT: 25 items, $128.27 items, $9.99 service + $7.99 delivery fees, $1.70 total tax ($0.48 sales + $0.91 fee tax + $0.31 CO retail delivery fee), $12.83 tip (10%).",
-        "items": [
-          {
-            "name": "Heritage Farm chicken breasts, boneless skinless",
-            "qty": "~5 lb",
-            "price": 14.95,
-            "category": "Meat & seafood",
-            "for": [
-              "teriyaki-chicken-bowls"
-            ],
-            "note": "extra to freeze"
-          },
-          {
-            "name": "Kroger wild caught medium raw shrimp, peeled & deveined",
-            "qty": "12 oz",
-            "price": 7.99,
-            "category": "Meat & seafood",
-            "for": [
-              "shrimp-scampi-penne"
-            ]
-          },
-          {
-            "name": "Kroger 80/20 ground beef",
-            "qty": "1 lb",
-            "price": 6.99,
-            "category": "Meat & seafood",
-            "for": [
-              "skillet-cheeseburgers-and-fries"
-            ]
-          },
-          {
-            "name": "Kroger mild ground Italian sausage",
-            "qty": "1 lb",
-            "price": 3.99,
-            "category": "Meat & seafood",
-            "for": [
-              "sausage-pie"
-            ]
-          },
-          {
-            "name": "Broccoli crown",
-            "qty": "~1 lb",
-            "price": 2.49,
-            "category": "Produce",
-            "for": [
-              "teriyaki-chicken-bowls"
-            ]
-          },
-          {
-            "name": "Green bell pepper",
-            "qty": "1",
-            "price": 0.99,
-            "category": "Produce",
-            "for": [
-              "sausage-pie"
-            ],
-            "note": "stands in for onion"
-          },
-          {
-            "name": "Kroger basmati rice",
-            "qty": "2 lb",
-            "price": 3.99,
-            "category": "Pantry",
-            "for": [
-              "teriyaki-chicken-bowls"
-            ]
-          },
-          {
-            "name": "Betty Crocker Bisquick Original",
-            "qty": "40 oz",
-            "price": 4.99,
-            "category": "Pantry",
-            "for": [
-              "sausage-pie"
-            ],
-            "note": "plenty left over"
-          },
-          {
-            "name": "Smart Way granulated sugar",
-            "qty": "4 lb",
-            "price": 2.99,
-            "category": "Pantry",
-            "note": "pantry restock"
-          },
-          {
-            "name": "Kroger half and half",
-            "qty": "1 qt",
-            "price": 2.99,
-            "category": "Dairy & eggs",
-            "note": "coffee"
-          },
-          {
-            "name": "Ore-Ida extra crispy fast food fries",
-            "qty": "26 oz",
-            "price": 4.99,
-            "category": "Frozen",
-            "for": [
-              "skillet-cheeseburgers-and-fries"
-            ]
-          },
-          {
-            "name": "Kroger 1883 vanilla ice cream (Vividly Vanilla)",
-            "qty": "48 oz",
-            "price": 3.59,
-            "category": "Frozen",
-            "note": "dessert"
-          },
-          {
-            "name": "Cheez-It Original crackers",
-            "qty": "12.4 oz",
-            "price": 4.99,
-            "category": "Snacks",
-            "note": "office snack"
-          },
-          {
-            "name": "Boneless pork loin chops",
-            "qty": "3 x 1.25 lb",
-            "price": 17.97,
-            "category": "Meat & seafood",
-            "for": [
-              "dads-green-chile"
-            ]
-          },
-          {
-            "name": "Crushed tomatoes",
-            "qty": "2 x 15 oz",
-            "price": 2.38,
-            "category": "Pantry",
-            "for": [
-              "dads-green-chile"
-            ]
-          },
-          {
-            "name": "Beef broth, 50% less sodium",
-            "qty": "2 x 32 oz",
-            "price": 3.38,
-            "category": "Pantry",
-            "for": [
-              "dads-green-chile"
-            ]
-          },
-          {
-            "name": "Oregano leaves",
-            "qty": "1.94 oz jar",
-            "price": 3.79,
-            "category": "Pantry",
-            "for": [
-              "dads-green-chile"
-            ]
-          },
-          {
-            "name": "Kettle Brand potato chips, sea salt & vinegar",
-            "qty": "13 oz",
-            "price": 4.99,
-            "category": "Snacks"
-          },
-          {
-            "name": "Large white eggs",
-            "qty": "12 ct",
-            "price": 1.99,
-            "category": "Dairy & eggs",
-            "for": [
-              "breakfast-burritos"
-            ]
-          },
-          {
-            "name": "Burrito-size flour tortillas",
-            "qty": "8 ct",
-            "price": 2.59,
-            "category": "Bakery",
-            "for": [
-              "breakfast-burritos"
-            ]
-          },
-          {
-            "name": "Kroger Naturally Hardwood Smoked Bacon",
-            "qty": "16 oz",
-            "price": 3.99,
-            "category": "Meat & seafood",
-            "for": [
-              "breakfast-burritos"
-            ],
-            "note": "shopper replacement for the thick-cut, same price"
-          },
-          {
-            "name": "Shredded hash browns",
-            "qty": "30 oz",
-            "price": 3.99,
-            "category": "Frozen",
-            "for": [
-              "breakfast-burritos"
-            ]
-          },
-          {
-            "name": "Jimmy Dean Premium Pork Regular Breakfast Sausage Roll",
-            "qty": "1 lb",
-            "price": 6.19,
-            "category": "Meat & seafood",
-            "for": [
-              "breakfast-burritos"
-            ]
-          },
-          {
-            "name": "Kroger caffeine-free lemon-lime sparkling water",
-            "qty": "12 x 12 fl oz",
-            "price": 5.99,
-            "category": "Beverages",
-            "for": []
-          },
-          {
-            "name": "Totino's Party Pizza pepperoni multipack",
-            "qty": "4 x 10.2 oz",
-            "price": 6.69,
-            "category": "Frozen",
-            "for": []
-          }
-        ],
-        "subtotal": 128.27,
-        "fees": 17.98,
-        "tax": 1.7,
-        "tip": 12.83,
-        "total": 160.78
-      },
-      "days": [
-        {
-          "date": "2026-11-01",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "dads-green-chile"
-            }
-          ],
-          "prep": "Everything for the green chile is at home - the pork, tomatoes, broth and oregano arrived with Saturday evening's order."
-        },
-        {
-          "date": "2026-11-02",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "teriyaki-chicken-bowls"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-03",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "skillet-cheeseburgers-and-fries"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-04",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "shrimp-scampi-penne"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-05",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "breakfast-burritos"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-06",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "text": "Leftovers or eat out"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-07",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "text": "Leftovers or eat out"
-            }
-          ]
-        }
-      ],
-      "recipes": [
-        {
-          "id": "sausage-pie",
-          "name": "Sausage pie",
-          "servings": 4,
-          "time_min": 45,
-          "active_min": 15,
-          "ingredients": [
-            {
-              "qty": "1 lb",
-              "item": "mild ground Italian sausage"
-            },
-            {
-              "qty": "1",
-              "item": "green bell pepper",
-              "note": "chopped; stands in for the original onion"
-            },
-            {
-              "qty": "1 cup",
-              "item": "shredded cheddar"
-            },
-            {
-              "qty": "1 1/2 cups",
-              "item": "milk"
-            },
-            {
-              "qty": "3/4 cup",
-              "item": "Bisquick"
-            },
-            {
-              "qty": "3",
-              "item": "eggs"
-            }
-          ],
-          "steps": [
-            "Heat the oven to 400\u00b0F and grease a 10-inch pie plate.",
-            "Brown the sausage with the bell pepper in a skillet; drain.",
-            "Spread the sausage mixture in the pie plate and sprinkle the cheese over it.",
-            "Beat the milk, Bisquick and eggs until smooth and pour over the sausage.",
-            "Bake about 30 minutes, until set and golden."
-          ],
-          "notes": "Family favorite, recipe as written with bell pepper subbed for the onion."
-        },
-        {
-          "id": "teriyaki-chicken-bowls",
-          "name": "Teriyaki chicken bowls",
-          "servings": 2,
-          "time_min": 30,
-          "active_min": 20,
-          "ingredients": [
-            {
-              "qty": "1 lb",
-              "item": "boneless skinless chicken breasts",
-              "note": "cut into bite-size pieces"
-            },
-            {
-              "qty": "1 cup",
-              "item": "basmati rice, dry"
-            },
-            {
-              "qty": "1 lb",
-              "item": "broccoli",
-              "note": "cut into florets"
-            },
-            {
-              "qty": "1/2 cup",
-              "item": "teriyaki sauce"
-            },
-            "1 tbsp oil, salt and pepper"
-          ],
-          "steps": [
-            "Cook the basmati rice.",
-            "Sear the chicken in oil over medium-high heat until cooked through, 6-8 minutes.",
-            "Steam or saut\u00e9 the broccoli until crisp-tender, about 5 minutes.",
-            "Add the teriyaki sauce to the chicken and simmer 1-2 minutes.",
-            "Serve the chicken and broccoli over the rice."
-          ]
-        },
-        {
-          "id": "skillet-cheeseburgers-and-fries",
-          "name": "Skillet cheeseburgers and fries",
-          "servings": 2,
-          "time_min": 30,
-          "active_min": 20,
-          "ingredients": [
-            {
-              "qty": "1 lb",
-              "item": "80/20 ground beef"
-            },
-            {
-              "qty": "4",
-              "item": "brioche buns"
-            },
-            {
-              "qty": "4 slices",
-              "item": "cheddar or American cheese"
-            },
-            {
-              "qty": "13 oz",
-              "item": "frozen fast food fries",
-              "note": "half the bag"
-            },
-            "Salt and pepper"
-          ],
-          "steps": [
-            "Bake the fries per the package directions.",
-            "Form the beef into 4 loose balls; season with salt and pepper.",
-            "Smash each ball flat in a hot skillet and cook about 2 minutes per side.",
-            "Top with cheese to melt, then serve on the brioche buns with the fries."
-          ]
-        },
-        {
-          "id": "shrimp-scampi-penne",
-          "name": "Shrimp scampi penne",
-          "servings": 2,
-          "time_min": 20,
-          "active_min": 20,
-          "ingredients": [
-            {
-              "qty": "8 oz",
-              "item": "penne, dry"
-            },
-            {
-              "qty": "12 oz",
-              "item": "medium raw shrimp, peeled & deveined"
-            },
-            {
-              "qty": "4 tbsp",
-              "item": "butter"
-            },
-            {
-              "qty": "4 cloves",
-              "item": "garlic",
-              "note": "minced"
-            },
-            "Salt, pepper and parsley"
-          ],
-          "steps": [
-            "Boil the penne in salted water; reserve a cup of pasta water.",
-            "Melt the butter and cook the garlic 1 minute until fragrant.",
-            "Add the shrimp and cook 2-3 minutes per side until pink.",
-            "Toss with the penne, a splash of pasta water, salt, pepper and parsley."
-          ]
-        },
-        {
-          "id": "dads-green-chile",
-          "name": "Dad's green chile (double batch)",
-          "servings": 8,
-          "time_min": 60,
-          "active_min": 30,
-          "ingredients": [
-            {
-              "qty": "3-4 lb",
-              "item": "boneless pork chops",
-              "note": "cut into cubes"
-            },
-            {
-              "qty": "20-30",
-              "item": "roasted green chiles",
-              "note": "seeded, chopped or blended (at home)"
-            },
-            {
-              "qty": "2 x 15 oz cans",
-              "item": "crushed tomatoes"
-            },
-            {
-              "qty": "about 64 oz",
-              "item": "beef broth"
-            },
-            {
-              "qty": "2-4 cups",
-              "item": "water"
-            },
-            {
-              "qty": "1-1 1/2 cups",
-              "item": "flour (at home)"
-            },
-            {
-              "qty": "4-6 tbsp",
-              "item": "corn starch (at home)",
-              "note": "mixed into 1 cup cold water"
-            },
-            {
-              "qty": "4-6 tsp",
-              "item": "oregano"
-            },
-            {
-              "qty": "2-4 tbsp",
-              "item": "vegetable oil (at home)"
-            },
-            {
-              "qty": "4-6 tsp",
-              "item": "salt (at home)"
-            },
-            {
-              "qty": "2-4 tsp",
-              "item": "cumin, optional (at home)"
-            }
-          ],
-          "steps": [
-            "Cube the pork.",
-            "Warm the oil in a large (8 qt) pot over medium-low heat.",
-            "Brown the pork, sprinkling the flour over it as it browns, and stir.",
-            "Seed the chiles, then chop or blend them.",
-            "Once the pork and flour have browned, add the tomatoes, green chiles, beef broth, water, salt, oregano and optional cumin.",
-            "Simmer on low for 20-30 minutes, stirring occasionally.",
-            "Mix the corn starch into 1 cup cold water and stir it in to thicken to the consistency you like.",
-            "For spicier chile, add sauteed jalapenos."
-          ],
-          "notes": "Doubled from the family recipe card. Brandon already has the roasted green chiles, flour, corn starch, oil and cumin, so only the pork, tomatoes, broth and oregano are in the order."
-        },
-        {
-          "id": "breakfast-burritos",
-          "name": "Breakfast burritos",
-          "servings": 4,
-          "time_min": 30,
-          "active_min": 25,
-          "ingredients": [
-            {
-              "qty": "8",
-              "item": "eggs",
-              "note": "scrambled"
-            },
-            {
-              "qty": "12 oz",
-              "item": "breakfast sausage links",
-              "note": "crumbled and browned"
-            },
-            {
-              "qty": "4-6 slices",
-              "item": "bacon",
-              "note": "cooked and crumbled"
-            },
-            {
-              "qty": "about 3 cups",
-              "item": "shredded hash browns",
-              "note": "crisped in the pan"
-            },
-            {
-              "qty": "4-6",
-              "item": "burrito-size flour tortillas"
-            },
-            "Shredded cheddar, salsa and sour cream from the fridge"
-          ],
-          "steps": [
-            "Cook the bacon until crisp; set aside and crumble.",
-            "Brown the sausage in the same pan, breaking it up; set aside.",
-            "Crisp the hash browns in the bacon fat over medium-high heat, about 8-10 minutes.",
-            "Scramble the eggs in a separate pan.",
-            "Warm the tortillas, then fill with eggs, sausage, bacon, hash browns and cheese; add salsa and sour cream to taste.",
-            "Roll up and serve, or wrap extras in foil for later."
-          ],
-          "notes": "Brandon's Saturday add-on for breakfasts this week. Cheese, salsa and sour cream are already at home."
-        }
-      ],
-      "pantry": [
-        "teriyaki sauce",
-        "soy sauce",
-        "honey",
-        "garlic",
-        "penne",
-        "shredded cheddar",
-        "milk",
-        "eggs",
-        "butter",
-        "salt",
-        "pepper",
-        "parsley",
-        "flour",
-        "corn starch",
-        "vegetable oil",
-        "cumin"
       ]
     }
   ]
