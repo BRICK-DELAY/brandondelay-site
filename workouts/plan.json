@@ -5774,31 +5774,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-24-own-workout-xb5b",
-          "title": "Own workout",
-          "date": "2026-11-24",
-          "generated_by": "Isabelle",
-          "completed": "2026-11-24",
-          "notes": "1hr leg lift",
-          "selflog": {
-            "body_parts": [
-              "Legs",
-              "Glutes"
-            ]
-          },
-          "sections": [
-            {
-              "name": "Logged",
-              "items": [
-                {
-                  "exercise": "Own workout",
-                  "detail": "Self-logged session"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "2026-11-27-own-workout-mr36",
           "title": "Own workout",
           "date": "2026-11-27",
@@ -7264,7 +7239,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-23",
+          "feedback": {
+            "note": "I tried to push the pace because I wanted more cardio than an easy run. I think I need more cardio in my scheduled workouts"
+          }
         },
         {
           "id": "2026-11-28-legs-a-paused-hip-thrust-k3qb",
@@ -7821,6 +7800,16 @@
           "planned": "2026-11-26",
           "title": "HYROX-style: run, stations, run",
           "reps": 102
+        },
+        {
+          "id": "2026-11-26-easy-run-out-and-back-q4nx",
+          "date": "2026-12-23",
+          "planned": "2026-11-27",
+          "title": "Easy run: out and back",
+          "reps": 0,
+          "feedback": {
+            "note": "I tried to push the pace because I wanted more cardio than an easy run. I think I need more cardio in my scheduled workouts"
+          }
         }
       ],
       "rest": [
