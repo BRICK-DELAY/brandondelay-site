@@ -7389,6 +7389,96 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-11-30-legs-b-minute-clock-w5hd",
+          "title": "Legs B: every-minute clock",
+          "date": "2026-11-30",
+          "generated_by": "Instinct",
+          "duration_min": 38,
+          "notes": "Legs B with a new format. Romanian deadlifts first, then a 20-minute clock: start one move at the top of each minute and rest for whatever time is left. Keep the pace brisk but controlled. If you have less than 10 seconds of rest, cut 2 reps.",
+          "sections": [
+            {
+              "name": "Warm-up (5 min)",
+              "items": [
+                {
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 8 / side - easy swings.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Bodyweight squat",
+                  "detail": "1 x 10 - comfortable depth.",
+                  "url": "https://www.youtube.com/watch?v=m0GcZ24pK6k"
+                },
+                {
+                  "exercise": "Band glute bridge",
+                  "detail": "1 x 12 - light band above knees, squeeze at the top.",
+                  "url": "https://www.youtube.com/watch?v=Z3cY3d3BBo4"
+                }
+              ]
+            },
+            {
+              "name": "Main lift (9 min)",
+              "items": [
+                {
+                  "exercise": "Barbell Romanian deadlift",
+                  "sets": 3,
+                  "reps": 8,
+                  "detail": "3 x 8 - 115 lb. Warm up with the empty bar x 8, then 95 lb x 5. Soft knees, hinge to mid-shin, flat back. Keep 3 clean reps in reserve. Rest 90 sec.",
+                  "url": "https://www.youtube.com/watch?v=u87dwyD3EL0"
+                }
+              ]
+            },
+            {
+              "name": "Every-minute clock (20 min, 5 rounds)",
+              "items": [
+                {
+                  "exercise": "Goblet squat",
+                  "sets": 5,
+                  "reps": 10,
+                  "detail": "5 x 10 - minute 1. One 45 lb dumbbell, chest tall. Drop to 40 if depth or posture slips.",
+                  "url": "https://www.youtube.com/watch?v=6mf0oa2GGUc"
+                },
+                {
+                  "exercise": "Dumbbell swing",
+                  "sets": 5,
+                  "reps": 15,
+                  "detail": "5 x 15 - minute 2. One 35 lb dumbbell, snap the hips, chest height.",
+                  "url": "https://www.youtube.com/watch?v=cfYt7Q21w_0"
+                },
+                {
+                  "exercise": "Lateral lunge",
+                  "sets": 5,
+                  "reps": "6 / side",
+                  "detail": "5 x 6 / side - minute 3. One 25 lb dumbbell at your chest, sit back into the working hip.",
+                  "url": "https://www.youtube.com/watch?v=4NlJdSzHeUg"
+                },
+                {
+                  "exercise": "Squat jump",
+                  "sets": 5,
+                  "reps": 8,
+                  "detail": "5 x 8 - minute 4. Bodyweight, soft quiet landings. Then start the next round.",
+                  "url": "https://www.youtube.com/watch?v=A-cFYWvaHr0"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown (4 min)",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 30 sec / side - easy stretch.",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "2 x 30 sec / side - gentle, no forcing.",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
