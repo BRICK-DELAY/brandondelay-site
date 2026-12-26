@@ -254,20 +254,34 @@
             "note": "Requested extra"
           },
           {
-            "name": "Pop-Tarts Frosted Strawberry (13.5 oz, 8 ct)",
+            "name": "Pop-Tarts Frosted Apple Pie (8 ct)",
+            "qty": "1",
+            "price": 2.99,
+            "category": "Snacks",
+            "note": "Requested extra"
+          },
+          {
+            "name": "Pop-Tarts Frosted Cinnamon Roll (8 ct)",
+            "qty": "1",
+            "price": 2.99,
+            "category": "Snacks",
+            "note": "Requested extra"
+          },
+          {
+            "name": "Pop-Tarts Frosted Raspberry (8 ct)",
             "qty": "1",
             "price": 2.99,
             "category": "Snacks",
             "note": "Requested extra"
           }
         ],
-        "subtotal": 115.24,
-        "fees": 7.99,
+        "subtotal": 121.22,
+        "fees": 8.47,
         "tax": 0.48,
-        "tip": 11.52,
-        "total": 138.44,
+        "tip": 12.12,
+        "total": 145.55,
         "window": "7-9 pm",
-        "fee_tax": 0.91,
+        "fee_tax": 0.96,
         "delivery": 1.99,
         "co_fee": 0.31
       },
