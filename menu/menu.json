@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "weeks": [
     {
       "id": "2026-12-27",
       "title": "Five dinners for Dec 27",
       "notes": "Five dinners for two, plus an office snack.",
       "order": {
-        "date": "2026-12-27",
-        "status": "in_cart",
+        "date": "2026-12-26",
+        "status": "ordered",
         "store": "King Soopers via Instacart",
-        "url": "https://www.instacart.com/store/king-soopers/storefront",
-        "notes": "Cart built. No order placed or delivery window reserved.",
+        "url": "https://www.instacart.com/store/orders/999922041727886482044?legacy_order_id=22041727886482044",
+        "notes": "Placed Fri Dec 25; delivery moved from Sun Dec 27 to Sat Dec 26, 7-9 pm. Cheez-It and Pop-Tarts added after placing. Order total at Instacart; final receipt settles after delivery.",
         "items": [
           {
             "name": "Breyers Classics Ice Cream Natural Vanilla (Natural Vanilla)",
@@ -159,9 +159,9 @@
             "note": "Requested extra"
           },
           {
-            "name": "Fresh Green Beans (About 1.15 lb each)",
+            "name": "Fresh Green Beans (About 1.14 lb each)",
             "qty": "1",
-            "price": 2.29,
+            "price": 2.27,
             "category": "Produce",
             "for": [
               "dijon-pork-chops"
@@ -245,13 +245,31 @@
             "for": [
               "family-sausage-pie"
             ]
+          },
+          {
+            "name": "Cheez-It Crackers Original (12.4 oz)",
+            "qty": "1",
+            "price": 3.99,
+            "category": "Snacks",
+            "note": "Requested extra"
+          },
+          {
+            "name": "Pop-Tarts Frosted Strawberry (13.5 oz, 8 ct)",
+            "qty": "1",
+            "price": 2.99,
+            "category": "Snacks",
+            "note": "Requested extra"
           }
         ],
-        "subtotal": null,
-        "fees": null,
-        "tax": null,
-        "tip": null,
-        "total": null
+        "subtotal": 115.24,
+        "fees": 7.99,
+        "tax": 0.48,
+        "tip": 11.52,
+        "total": 138.44,
+        "window": "7-9 pm",
+        "fee_tax": 0.91,
+        "delivery": 1.99,
+        "co_fee": 0.31
       },
       "days": [
         {
