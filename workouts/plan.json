@@ -5774,31 +5774,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-27-own-workout-mr36",
-          "title": "Own workout",
-          "date": "2026-11-27",
-          "generated_by": "Isabelle",
-          "completed": "2026-11-27",
-          "notes": "Okay yesterday (Thursday the 26th) I did a turkey trot 5k run please update yesterday. Today I did legs on different machines",
-          "selflog": {
-            "body_parts": [
-              "Legs",
-              "Glutes"
-            ]
-          },
-          "sections": [
-            {
-              "name": "Logged",
-              "items": [
-                {
-                  "exercise": "Own workout",
-                  "detail": "Self-logged session"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "2026-11-15-hyrox-style-chipper-fr5a",
           "title": "HYROX-style: chipper",
           "date": "2026-11-15",
@@ -7318,7 +7293,12 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-25",
+          "feedback": {
+            "rating": "easy",
+            "note": "I did back squat 3x7 with 155lb. Hip thrust 3x165 for 12 reps."
+          }
         },
         {
           "id": "2026-11-29-arms-and-abs-a-cardio-finish-t8fj",
@@ -7899,6 +7879,17 @@
           "reps": 0,
           "feedback": {
             "note": "I tried to push the pace because I wanted more cardio than an easy run. I think I need more cardio in my scheduled workouts"
+          }
+        },
+        {
+          "id": "2026-11-28-legs-a-paused-hip-thrust-k3qb",
+          "date": "2026-12-25",
+          "planned": "2026-11-28",
+          "title": "Legs A: paused hip thrusts",
+          "reps": 182,
+          "feedback": {
+            "rating": "easy",
+            "note": "I did back squat 3x7 with 155lb. Hip thrust 3x165 for 12 reps."
           }
         }
       ],
