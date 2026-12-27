@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "weeks": [
     {
       "id": "2026-12-27",
@@ -7,10 +7,10 @@
       "notes": "Five dinners for two, plus an office snack.",
       "order": {
         "date": "2026-12-26",
-        "status": "ordered",
+        "status": "delivered",
         "store": "King Soopers via Instacart",
         "url": "https://www.instacart.com/store/orders/999922041727886482044?legacy_order_id=22041727886482044",
-        "notes": "Placed Fri Dec 25; delivery moved from Sun Dec 27 to Sat Dec 26, 7-9 pm. Cheez-It and Pop-Tarts added after placing. Order total at Instacart; final receipt settles after delivery.",
+        "notes": "Delivered Sat Dec 26 at 8:18 pm. Eggs were replaced; green beans and ginger were adjusted by weight. Fees include service, delivery, bag and Colorado delivery fees.",
         "items": [
           {
             "name": "Breyers Classics Ice Cream Natural Vanilla (Natural Vanilla)",
@@ -59,7 +59,7 @@
           {
             "name": "Ginger Root (About 0.29 lb each)",
             "qty": "1",
-            "price": 1.16,
+            "price": 0.8,
             "category": "Produce",
             "for": [
               "ginger-beef-basmati"
@@ -161,7 +161,7 @@
           {
             "name": "Fresh Green Beans (About 1.14 lb each)",
             "qty": "1",
-            "price": 2.27,
+            "price": 3.04,
             "category": "Produce",
             "for": [
               "dijon-pork-chops"
@@ -197,7 +197,7 @@
           {
             "name": "Large Honeycrisp Apple – Each (About 0.47 lb each)",
             "qty": "1",
-            "price": 1.17,
+            "price": 0.97,
             "category": "Produce",
             "for": [
               "dijon-pork-chops"
@@ -224,11 +224,12 @@
           {
             "name": "Kroger Cage Free Large White AA Eggs 6 Ct (6 ct)",
             "qty": "1",
-            "price": 1.49,
+            "price": 1.99,
             "category": "Dairy & eggs",
             "for": [
               "family-sausage-pie"
-            ]
+            ],
+            "substitute": "Kroger Cage Free Medium White Eggs (12 ct)"
           },
           {
             "name": "SKINNYPOP Original Popcorn Bag (4.4 oz)",
@@ -275,15 +276,12 @@
             "note": "Requested extra"
           }
         ],
-        "subtotal": 121.22,
-        "fees": 8.47,
-        "tax": 0.48,
-        "tip": 12.12,
-        "total": 145.55,
-        "window": "7-9 pm",
-        "fee_tax": 0.96,
-        "delivery": 1.99,
-        "co_fee": 0.31
+        "subtotal": 121.93,
+        "fees": 11.12,
+        "tax": 1.44,
+        "tip": 12.19,
+        "total": 146.68,
+        "window": "7-9 pm"
       },
       "days": [
         {
