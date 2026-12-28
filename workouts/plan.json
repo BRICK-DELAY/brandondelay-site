@@ -5774,26 +5774,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-11-30-own-workout-qb1z",
-          "title": "Own workout",
-          "date": "2026-11-30",
-          "generated_by": "Isabelle",
-          "completed": "2026-11-30",
-          "notes": "45 min Adrian Williams full body strength class",
-          "selflog": {},
-          "sections": [
-            {
-              "name": "Logged",
-              "items": [
-                {
-                  "exercise": "Own workout",
-                  "detail": "Self-logged session"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "2026-11-16-legs-a-strength-g7xd",
           "title": "Legs A: strength",
           "date": "2026-11-16",
@@ -7287,7 +7267,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-28",
+          "feedback": {
+            "rating": "right"
+          }
         },
         {
           "id": "2026-11-29-arms-and-abs-a-cardio-finish-t8fj",
@@ -7931,6 +7915,16 @@
           "feedback": {
             "rating": "right",
             "note": "Start pushing the effort for my workouts. Keep around 30-45 min. I’d like to feel out of breath more"
+          }
+        },
+        {
+          "id": "2026-11-30-legs-b-minute-clock-w5hd",
+          "date": "2026-12-28",
+          "planned": "2026-11-29",
+          "title": "Legs B: every-minute clock",
+          "reps": 287,
+          "feedback": {
+            "rating": "right"
           }
         }
       ],
