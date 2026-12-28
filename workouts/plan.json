@@ -7201,89 +7201,89 @@
         },
         {
           "id": "2026-11-29-arms-and-abs-a-cardio-finish-t8fj",
-          "title": "Arms and abs A: press + cardio intervals",
+          "title": "Abs + run intervals: push the pace",
           "date": "2026-11-29",
           "generated_by": "Instinct",
-          "duration_min": 38,
-          "notes": "Added 12 minutes of cardio after the lifts. The faster portions should feel brisk but controlled, about 6 out of 10, not a sprint. Use a flat route with good footing; if it is slick or dark, do the same intervals as brisk and easy marching indoors. Keep all presses comfortable, with 3 clean reps in reserve.",
+          "duration_min": 37,
+          "notes": "Reworked since you just logged upper body: this one is running intervals and abs, no upper lifting. You asked to feel more out of breath, so the hard minutes should be about 8 out of 10, where you can only get a few words out. Not an all-out sprint. If it's slick or dark, do high-effort marching or high knees indoors.",
           "sections": [
             {
               "name": "Warm-up (5 min)",
               "items": [
                 {
-                  "exercise": "Arm circles and shoulder rolls",
-                  "detail": "45 sec - easy circles and shoulder rolls.",
-                  "url": "https://www.youtube.com/watch?v=3STTSi_jdHk"
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 8 / side - easy swings.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
                 },
-                {
-                  "exercise": "Band pull-apart",
-                  "detail": "1 x 12 - light band; pause briefly with hands apart.",
-                  "url": "https://www.youtube.com/watch?v=qi2y-eI_kuI"
-                },
-                {
-                  "exercise": "Seated dumbbell overhead press",
-                  "detail": "1 x 8 - two 10 lb dumbbells; rehearse the press with your back supported.",
-                  "url": "https://www.youtube.com/watch?v=b5JzUH8gsOg"
-                }
-              ]
-            },
-            {
-              "name": "Main lift (8 min)",
-              "items": [
-                {
-                  "exercise": "Seated dumbbell overhead press",
-                  "detail": "3 x 8 - two 20 lb dumbbells, bench upright. Press smoothly without arching. Rest 90 sec. Stop if the shoulder pinches.",
-                  "url": "https://www.youtube.com/watch?v=b5JzUH8gsOg"
-                }
-              ]
-            },
-            {
-              "name": "Arms and abs circuit (2 rounds, about 10 min)",
-              "items": [
-                {
-                  "exercise": "Dumbbell skull crusher",
-                  "detail": "2 x 10 - two 30 lb dumbbells. Elbows stay pointed up; lower under control.",
-                  "url": "https://www.youtube.com/watch?v=ir5PsbniVSc"
-                },
-                {
-                  "exercise": "Dumbbell hammer curl",
-                  "detail": "2 x 10 - two 20 lb dumbbells. Keep your elbows by your sides.",
-                  "url": "https://www.youtube.com/watch?v=obovFxPjXSM"
-                },
-                {
-                  "exercise": "Reverse crunch",
-                  "detail": "2 x 10 - bodyweight, curl your pelvis up without swinging.",
-                  "url": "https://www.youtube.com/watch?v=XY8KzdDcMFg"
-                },
-                {
-                  "exercise": "Dead bug",
-                  "detail": "2 x 6 / side - bodyweight, exhale as you reach and keep your lower back down. Rest 60 sec after the round.",
-                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws"
-                }
-              ]
-            },
-            {
-              "name": "Cardio finisher (12 min)",
-              "items": [
                 {
                   "exercise": "Brisk and easy intervals",
-                  "detail": "2 min easy walk or jog; then 4 rounds of 75 sec brisk jog and 75 sec easy jog or walk. Keep the brisk portions even.",
+                  "detail": "4 min - easy jog, building gradually.",
                   "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
                 }
               ]
             },
             {
-              "name": "Cooldown (3 min)",
+              "name": "Run intervals (16 min)",
+              "items": [
+                {
+                  "exercise": "Hard and easy run intervals",
+                  "detail": "8 rounds of 1 min hard (8 out of 10) and 1 min easy jog or walk. Keep the last hard minute as strong as the first.",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                }
+              ]
+            },
+            {
+              "name": "Abs circuit (3 rounds, about 12 min, rest 45 sec between rounds)",
+              "items": [
+                {
+                  "exercise": "Reverse crunch",
+                  "sets": 3,
+                  "reps": 12,
+                  "detail": "3 x 12 - curl your pelvis up without swinging.",
+                  "url": "https://www.youtube.com/watch?v=XY8KzdDcMFg"
+                },
+                {
+                  "exercise": "Lying heel touch",
+                  "sets": 3,
+                  "reps": "10 / side",
+                  "detail": "3 x 10 / side - knees bent, feet planted.",
+                  "url": "https://www.youtube.com/watch?v=9bR-elyolBQ"
+                },
+                {
+                  "exercise": "Forearm plank",
+                  "sets": 3,
+                  "reps": "40 sec",
+                  "detail": "3 x 40 sec - ribs down, glutes on, keep breathing.",
+                  "url": "https://www.youtube.com/watch?v=wCBOqf-HrTI"
+                },
+                {
+                  "exercise": "Side plank",
+                  "sets": 3,
+                  "reps": "25 sec / side",
+                  "detail": "3 x 25 sec / side - hips high.",
+                  "url": "https://www.youtube.com/watch?v=rCxF2nG9vQ0"
+                },
+                {
+                  "exercise": "Dead bug",
+                  "sets": 3,
+                  "reps": "8 / side",
+                  "detail": "3 x 8 / side - slow, lower back stays down.",
+                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown (4 min)",
               "items": [
                 {
                   "exercise": "Easy walk",
-                  "detail": "2 min - slow your pace gradually.",
+                  "detail": "2 min - let your breathing settle.",
                   "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
                 },
                 {
-                  "exercise": "Cross-body shoulder stretch",
-                  "detail": "1 x 30 sec / side - gentle, no forcing.",
-                  "url": "https://www.youtube.com/watch?v=O5bFanxcpWE"
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 30 sec / side - easy stretch.",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
                 }
               ]
             }
