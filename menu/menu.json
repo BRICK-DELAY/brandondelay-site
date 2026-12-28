@@ -1,6 +1,85 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "weeks": [
+    {
+      "id": "2027-01-03",
+      "title": "Draft: week of Jan 3",
+      "notes": "Draft. One dinner is picked so far; the rest are still to come.",
+      "order": {
+        "date": "2027-01-03",
+        "status": "planned",
+        "store": "King Soopers via Instacart",
+        "items": []
+      },
+      "days": [
+        {
+          "date": "2027-01-03",
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "creamy-tomato-beef-orzo"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-04",
+          "meals": []
+        },
+        {
+          "date": "2027-01-05",
+          "meals": []
+        },
+        {
+          "date": "2027-01-06",
+          "meals": []
+        },
+        {
+          "date": "2027-01-07",
+          "meals": []
+        },
+        {
+          "date": "2027-01-08",
+          "meals": []
+        },
+        {
+          "date": "2027-01-09",
+          "meals": []
+        }
+      ],
+      "recipes": [
+        {
+          "id": "creamy-tomato-beef-orzo",
+          "name": "Creamy tomato beef orzo",
+          "servings": 4,
+          "time_min": 35,
+          "ingredients": [
+            "1 tbsp olive oil",
+            "1 lb ground beef",
+            "4 cloves garlic, minced",
+            "2 tbsp tomato paste",
+            "1 can (15 oz) tomato sauce, no onion on the label",
+            "1 cup dry orzo",
+            "2 cups beef broth with no onion on the label, plus a splash for blending",
+            "½ cup cottage cheese",
+            "½ cup freshly grated Parmesan, plus more for topping",
+            "1 big handful spinach, chopped",
+            "Salt, pepper, garlic powder, Italian seasoning and red chili flakes, to taste"
+          ],
+          "steps": [
+            "Heat the olive oil in a large pot over medium heat.",
+            "Add the beef, garlic and seasonings. Break up the meat and cook until browned and cooked through (160°F). Taste and season again.",
+            "Stir in the tomato paste and cook 1 to 2 minutes.",
+            "Add the tomato sauce, orzo and broth. Bring to a boil, then simmer 15 to 20 minutes, stirring often, until the orzo is tender.",
+            "While it simmers, blend the cottage cheese with a splash of broth until smooth.",
+            "Turn the heat to low and stir in the Parmesan. Slowly stir in the cottage cheese so it doesn't separate.",
+            "Stir in the spinach until wilted. Top with more Parmesan."
+          ],
+          "notes": "One pot. No onion in this dish: no diced onion and no onion powder.",
+          "url": "https://www.instagram.com/reel/DhNlaGNSCuf/"
+        }
+      ],
+      "pantry": []
+    },
     {
       "id": "2026-12-27",
       "title": "Five dinners for Dec 27",
