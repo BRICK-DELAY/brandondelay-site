@@ -7394,6 +7394,142 @@
             "rating": "right",
             "note": "Start pushing the effort for my workouts. Keep around 30-45 min. I’d like to feel out of breath more"
           }
+        },
+        {
+          "id": "2026-12-01-arms-and-abs-b-push-press-bursts-q7hv",
+          "title": "Arms and abs B: push press + cardio bursts",
+          "date": "2026-12-01",
+          "generated_by": "Instinct",
+          "duration_min": 41,
+          "notes": "Built to get you out of breath. Lift with control, then go hard on the 45-second bursts: about 8 out of 10, where you can only get a few words out. Keep the rests as written.",
+          "sections": [
+            {
+              "name": "Warm-up (5 min)",
+              "items": [
+                {
+                  "exercise": "Arm circles and shoulder rolls",
+                  "detail": "45 sec - easy, pain-free circles.",
+                  "url": "https://www.youtube.com/watch?v=3STTSi_jdHk"
+                },
+                {
+                  "exercise": "Jumping jacks",
+                  "detail": "2 x 30 sec - easy pace, rest 15 sec.",
+                  "url": "https://www.youtube.com/watch?v=uLVt6u15L98"
+                },
+                {
+                  "exercise": "Scap push-ups",
+                  "detail": "1 x 8 - arms straight, move only the shoulder blades.",
+                  "url": "https://www.youtube.com/watch?v=iQP1BBmwAgg"
+                },
+                {
+                  "exercise": "Barbell push press groove",
+                  "detail": "1 x 8 - empty bar, small dip and drive.",
+                  "url": "https://www.youtube.com/watch?v=XKeF_XMC9GM"
+                }
+              ]
+            },
+            {
+              "name": "Main lift (9 min)",
+              "items": [
+                {
+                  "exercise": "Barbell push press",
+                  "sets": 4,
+                  "reps": 6,
+                  "detail": "4 x 6 - 65 lb. Dip a few inches, drive with your legs, finish with ribs down. Rest 90 sec. Stop if the shoulder pinches.",
+                  "url": "https://www.youtube.com/watch?v=XKeF_XMC9GM"
+                }
+              ]
+            },
+            {
+              "name": "Circuit A (3 rounds, rest 45 sec, about 10 min)",
+              "items": [
+                {
+                  "exercise": "One-arm dumbbell row",
+                  "sets": 3,
+                  "reps": "10 / side",
+                  "detail": "3 x 10 / side - one 45 lb dumbbell.",
+                  "url": "https://www.youtube.com/watch?v=ZRSGpBUVcNw"
+                },
+                {
+                  "exercise": "Bench incline push-up",
+                  "sets": 3,
+                  "reps": 10,
+                  "detail": "3 x 10 - hands on the bench, full range.",
+                  "url": "https://www.youtube.com/watch?v=WDIpL0pjun0"
+                },
+                {
+                  "exercise": "High knees",
+                  "detail": "3 x 45 sec - hard.",
+                  "url": "https://www.youtube.com/watch?v=QIwxSeKpHtI"
+                }
+              ]
+            },
+            {
+              "name": "Circuit B (3 rounds, rest 45 sec, about 10 min)",
+              "items": [
+                {
+                  "exercise": "Dumbbell hammer curl",
+                  "sets": 3,
+                  "reps": 10,
+                  "detail": "3 x 10 - two 20 lb dumbbells.",
+                  "url": "https://www.youtube.com/watch?v=obovFxPjXSM"
+                },
+                {
+                  "exercise": "Dumbbell skull crusher",
+                  "sets": 3,
+                  "reps": 10,
+                  "detail": "3 x 10 - two 30 lb dumbbells, elbows pointed up.",
+                  "url": "https://www.youtube.com/watch?v=ir5PsbniVSc"
+                },
+                {
+                  "exercise": "Dumbbell lateral raise",
+                  "sets": 3,
+                  "reps": 10,
+                  "detail": "3 x 10 - two 15 lb dumbbells, no swinging.",
+                  "url": "https://www.youtube.com/watch?v=Y29xKcze8Ik"
+                },
+                {
+                  "exercise": "Jumping jacks",
+                  "detail": "3 x 45 sec - fast.",
+                  "url": "https://www.youtube.com/watch?v=uLVt6u15L98"
+                }
+              ]
+            },
+            {
+              "name": "Abs finisher (3 rounds, about 4 min)",
+              "items": [
+                {
+                  "exercise": "Russian twist",
+                  "sets": 3,
+                  "reps": "10 / side",
+                  "detail": "3 x 10 / side - one 15 lb dumbbell, turn from the ribs.",
+                  "url": "https://www.youtube.com/watch?v=DJQGX2J4IVw"
+                },
+                {
+                  "exercise": "Hollow hold",
+                  "sets": 3,
+                  "reps": "20 sec",
+                  "detail": "3 x 20 sec - lower back pressed down; bend your knees if it lifts.",
+                  "url": "https://www.youtube.com/watch?v=Lhkp1bPmesg"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown (3 min)",
+              "items": [
+                {
+                  "exercise": "Cross-body shoulder stretch",
+                  "detail": "2 x 30 sec / side - gentle, no forcing.",
+                  "url": "https://www.youtube.com/watch?v=O5bFanxcpWE"
+                },
+                {
+                  "exercise": "Child's pose lat stretch",
+                  "detail": "2 x 30 sec - breathe and reach.",
+                  "url": "https://www.youtube.com/watch?v=4-KNgnK9fH0"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
