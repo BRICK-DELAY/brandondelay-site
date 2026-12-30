@@ -1750,7 +1750,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2026-12-30",
+          "feedback": {
+            "rating": "right"
+          }
         },
         {
           "id": "2026-12-09-chest-and-tris-f6mw",
@@ -2018,6 +2022,16 @@
           "reps": 299,
           "feedback": {
             "note": "Single arm dumbell press was heavy on the left side. Last set of DB front raise only got 10. Could have gone heavier on the face pulls"
+          }
+        },
+        {
+          "id": "2026-12-01-back-and-bis-blfo",
+          "date": "2026-12-30",
+          "planned": "2026-12-01",
+          "title": "Back and bis",
+          "reps": 313,
+          "feedback": {
+            "rating": "right"
           }
         }
       ],
