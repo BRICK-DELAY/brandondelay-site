@@ -1,15 +1,212 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "weeks": [
     {
       "id": "2027-01-03",
-      "title": "Draft: week of Jan 3",
-      "notes": "Draft. One dinner is picked so far; the rest are still to come.",
+      "title": "Five dinners for Jan 3",
+      "notes": "Five dinners for two, plus an office snack. In the cart for review, not ordered yet.",
       "order": {
         "date": "2027-01-03",
-        "status": "planned",
+        "window": "5–8 pm",
+        "status": "in_cart",
         "store": "King Soopers via Instacart",
-        "items": []
+        "items": [
+          {
+            "name": "Kroger Atlantic Salmon Fillet Portion (16 oz)",
+            "qty": "1",
+            "price": 12.99,
+            "category": "Meat & seafood",
+            "for": [
+              "salmon-teriyaki-bowls"
+            ]
+          },
+          {
+            "name": "Kroger 80/20 Ground Beef (1 lb)",
+            "qty": "1",
+            "price": 6.99,
+            "category": "Meat & seafood",
+            "for": [
+              "creamy-tomato-beef-orzo"
+            ]
+          },
+          {
+            "name": "Smart Way Thin Sliced Chicken Breasts (1.25 lb)",
+            "qty": "1",
+            "price": 5.99,
+            "category": "Meat & seafood",
+            "for": [
+              "chicken-fajitas"
+            ]
+          },
+          {
+            "name": "Johnsonville Mild Italian Ground Sausage (16 oz)",
+            "qty": "1",
+            "price": 6.99,
+            "category": "Meat & seafood",
+            "for": [
+              "sausage-gnocchi"
+            ]
+          },
+          {
+            "name": "Kroger Baby Spinach (6 oz)",
+            "qty": "1",
+            "price": 2.99,
+            "category": "Produce",
+            "for": [
+              "creamy-tomato-beef-orzo",
+              "sausage-gnocchi"
+            ]
+          },
+          {
+            "name": "Fresh Red Bell Pepper",
+            "qty": "3",
+            "price": 5.37,
+            "category": "Produce",
+            "for": [
+              "chicken-fajitas",
+              "sausage-gnocchi"
+            ]
+          },
+          {
+            "name": "Broccoli Crown",
+            "qty": "1",
+            "price": 1.33,
+            "category": "Produce",
+            "for": [
+              "salmon-teriyaki-bowls"
+            ]
+          },
+          {
+            "name": "Fresh Large Lime",
+            "qty": "1",
+            "price": 0.59,
+            "category": "Produce",
+            "for": [
+              "chicken-fajitas"
+            ]
+          },
+          {
+            "name": "Kroger 2% Cottage Cheese (16 oz)",
+            "qty": "1",
+            "price": 2.99,
+            "category": "Dairy & eggs",
+            "for": [
+              "creamy-tomato-beef-orzo"
+            ]
+          },
+          {
+            "name": "BelGioioso Freshly Shredded Parmesan (5 oz)",
+            "qty": "1",
+            "price": 4.99,
+            "category": "Dairy & eggs",
+            "for": [
+              "creamy-tomato-beef-orzo",
+              "sausage-gnocchi"
+            ]
+          },
+          {
+            "name": "Kroger Sour Cream (16 oz)",
+            "qty": "1",
+            "price": 2.49,
+            "category": "Dairy & eggs",
+            "for": [
+              "chicken-fajitas"
+            ]
+          },
+          {
+            "name": "Kroger Swiss Sliced Cheese (6 oz)",
+            "qty": "1",
+            "price": 2.29,
+            "category": "Dairy & eggs",
+            "for": [
+              "ham-swiss-sliders"
+            ]
+          },
+          {
+            "name": "Kroger Deli Style Smoked Ham (16 oz)",
+            "qty": "1",
+            "price": 4.99,
+            "category": "Meat & seafood",
+            "for": [
+              "ham-swiss-sliders"
+            ]
+          },
+          {
+            "name": "Kroger Tomato Sauce (15 oz)",
+            "qty": "1",
+            "price": 1.19,
+            "category": "Pantry",
+            "for": [
+              "creamy-tomato-beef-orzo"
+            ]
+          },
+          {
+            "name": "Kroger Tomato Paste (6 oz)",
+            "qty": "1",
+            "price": 0.99,
+            "category": "Pantry",
+            "for": [
+              "creamy-tomato-beef-orzo"
+            ]
+          },
+          {
+            "name": "Kroger Beef Broth (32 oz)",
+            "qty": "1",
+            "price": 1.69,
+            "category": "Pantry",
+            "for": [
+              "creamy-tomato-beef-orzo"
+            ]
+          },
+          {
+            "name": "Kroger Fajita Seasoning Mix",
+            "qty": "1",
+            "price": 0.99,
+            "category": "Pantry",
+            "for": [
+              "chicken-fajitas"
+            ]
+          },
+          {
+            "name": "Mission Soft Taco Flour Tortillas (10 ct)",
+            "qty": "1",
+            "price": 2.99,
+            "category": "Bakery",
+            "for": [
+              "chicken-fajitas"
+            ]
+          },
+          {
+            "name": "King's Hawaiian Sweet Rolls (12 ct)",
+            "qty": "1",
+            "price": 4.99,
+            "category": "Bakery",
+            "for": [
+              "ham-swiss-sliders"
+            ]
+          },
+          {
+            "name": "Private Selection Potato Gnocchi (16 oz)",
+            "qty": "1",
+            "price": 2.99,
+            "category": "Pantry",
+            "for": [
+              "sausage-gnocchi"
+            ]
+          },
+          {
+            "name": "SkinnyPop Original Popcorn (4.4 oz)",
+            "qty": "1",
+            "price": 3.79,
+            "category": "Snacks",
+            "note": "Office snack"
+          }
+        ],
+        "subtotal": 80.61,
+        "fees": 5.63,
+        "tax": 0.52,
+        "tip": 8.06,
+        "total": 94.82
       },
       "days": [
         {
@@ -23,19 +220,39 @@
         },
         {
           "date": "2027-01-04",
-          "meals": []
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "salmon-teriyaki-bowls"
+            }
+          ]
         },
         {
           "date": "2027-01-05",
-          "meals": []
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "chicken-fajitas"
+            }
+          ]
         },
         {
           "date": "2027-01-06",
-          "meals": []
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "sausage-gnocchi"
+            }
+          ]
         },
         {
           "date": "2027-01-07",
-          "meals": []
+          "meals": [
+            {
+              "meal": "Dinner",
+              "recipe": "ham-swiss-sliders"
+            }
+          ]
         },
         {
           "date": "2027-01-08",
@@ -53,32 +270,114 @@
           "servings": 4,
           "time_min": 35,
           "ingredients": [
-            "1 tbsp olive oil",
-            "1 lb ground beef",
-            "4 cloves garlic, minced",
-            "2 tbsp tomato paste",
-            "1 can (15 oz) tomato sauce",
-            "1 cup dry orzo",
-            "2 cups beef broth, plus a splash for blending",
-            "½ cup cottage cheese",
-            "½ cup freshly grated Parmesan, plus more for topping",
-            "1 big handful spinach, chopped",
-            "Salt, pepper, garlic powder, onion powder, Italian seasoning and red chili flakes, to taste"
+            "1 tbsp olive oil, 1 lb ground beef, 4 cloves garlic",
+            "2 tbsp tomato paste, 1 can (15 oz) tomato sauce",
+            "1 cup dry orzo, 2 cups beef broth plus a splash for blending",
+            "½ cup cottage cheese, ½ cup Parmesan, half the bag of spinach (chopped)",
+            "Salt, pepper, garlic powder, onion powder, Italian seasoning, red chili flakes"
           ],
           "steps": [
-            "Heat the olive oil in a large pot over medium heat.",
-            "Add the beef, garlic and seasonings. Break up the meat and cook until browned and cooked through (160°F). Taste and season again.",
+            "Heat the oil in a large pot over medium heat. Add the beef, garlic and seasonings. Break up the meat and cook until browned and 160°F.",
             "Stir in the tomato paste and cook 1 to 2 minutes.",
             "Add the tomato sauce, orzo and broth. Bring to a boil, then simmer 15 to 20 minutes, stirring often, until the orzo is tender.",
             "While it simmers, blend the cottage cheese with a splash of broth until smooth.",
-            "Turn the heat to low and stir in the Parmesan. Slowly stir in the cottage cheese so it doesn't separate.",
+            "Turn the heat to low and stir in the Parmesan, then slowly stir in the cottage cheese.",
             "Stir in the spinach until wilted. Top with more Parmesan."
           ],
-          "notes": "One pot. Leave out the diced onion; onion powder is fine.",
+          "notes": "Cecelia's pick. Leave out the diced onion; onion powder is fine. Leftovers for lunch.",
           "url": "https://www.instagram.com/reel/DhNlaGNSCuf/"
+        },
+        {
+          "id": "salmon-teriyaki-bowls",
+          "name": "Teriyaki salmon bowls with broccoli",
+          "servings": 2,
+          "time_min": 30,
+          "ingredients": [
+            "1 lb salmon, 1 broccoli crown, ¾ cup dry basmati",
+            "3 tbsp soy sauce, 2 tbsp honey, 1 clove garlic",
+            "1 tsp corn starch in 1 tbsp water, oil, salt and pepper"
+          ],
+          "steps": [
+            "Start the basmati according to the package. Heat the oven to 425°F.",
+            "Toss broccoli florets with oil, salt and pepper on a lined sheet pan. Add the salmon, cut in two portions.",
+            "Roast 12 to 15 minutes, until the salmon reaches 145°F.",
+            "Meanwhile simmer the soy sauce, honey and garlic. Stir in the corn starch mix and cook 1 minute until glossy.",
+            "Serve salmon and broccoli over rice and spoon the sauce on top."
+          ],
+          "notes": "Sheet pan, with a two-minute homemade sauce."
+        },
+        {
+          "id": "chicken-fajitas",
+          "name": "Sheet-pan chicken fajitas",
+          "servings": 2,
+          "time_min": 30,
+          "ingredients": [
+            "1¼ lb thin-sliced chicken breast, 2 red bell peppers",
+            "1 packet fajita seasoning, 2 tbsp oil",
+            "Flour tortillas, sour cream, 1 lime"
+          ],
+          "steps": [
+            "Heat the oven to 425°F. Slice the chicken and peppers into strips.",
+            "Toss with the oil and seasoning on a sheet pan and spread out.",
+            "Roast 18 to 20 minutes, until the chicken reaches 165°F.",
+            "Warm the tortillas. Squeeze lime over the pan and serve with sour cream."
+          ],
+          "notes": "No onion."
+        },
+        {
+          "id": "sausage-gnocchi",
+          "name": "Italian sausage and gnocchi skillet",
+          "servings": 2,
+          "time_min": 25,
+          "ingredients": [
+            "1 lb mild ground Italian sausage, 1 pack (16 oz) gnocchi",
+            "1 red bell pepper, the rest of the spinach, 1 clove garlic",
+            "Parmesan, 1 tbsp butter"
+          ],
+          "steps": [
+            "Brown the sausage in a large skillet with the chopped pepper until it reaches 160°F. Drain extra fat.",
+            "Add the gnocchi, garlic and ⅓ cup water. Cover and cook 5 minutes.",
+            "Uncover, add the butter and cook until the gnocchi are tender and lightly browned.",
+            "Stir in the spinach until wilted. Top with Parmesan."
+          ],
+          "notes": "One skillet. Freeze the sausage when it arrives and thaw it in the fridge on Tuesday."
+        },
+        {
+          "id": "ham-swiss-sliders",
+          "name": "Baked ham and Swiss sliders",
+          "servings": 2,
+          "time_min": 25,
+          "ingredients": [
+            "8 Hawaiian rolls, ½ lb smoked ham, 4 slices Swiss",
+            "2 tbsp melted butter, 1 tbsp Dijon mustard, pinch of garlic powder",
+            "Side: the leftover baby carrots"
+          ],
+          "steps": [
+            "Heat the oven to 350°F. Split 8 rolls in one slab and set the bottoms in a baking dish.",
+            "Spread the Dijon, layer the ham and Swiss, and add the tops.",
+            "Mix the butter and garlic powder and brush over the rolls.",
+            "Cover with foil and bake 15 minutes, then uncover for 5 minutes."
+          ],
+          "notes": "The easy night. Uses 8 of the 12 rolls."
         }
       ],
-      "pantry": []
+      "pantry": [
+        "Orzo (leftover from last week)",
+        "Basmati rice",
+        "Garlic",
+        "Butter",
+        "Dijon mustard",
+        "Soy sauce",
+        "Honey",
+        "Corn starch",
+        "Cooking oil",
+        "Salt and pepper",
+        "Garlic powder",
+        "Onion powder",
+        "Italian seasoning",
+        "Red chili flakes",
+        "Leftover baby carrots"
+      ]
     },
     {
       "id": "2026-12-27",
@@ -2556,530 +2855,6 @@
         "cumin",
         "corn starch",
         "eggs"
-      ]
-    },
-    {
-      "id": "2026-11-08",
-      "title": "Honey garlic carry-over week",
-      "notes": "Sunday and Monday are green chile only if frozen portions are left from the Nov 1 double batch - swap for fresh dinners if not. Then five fresh dinners. Honey garlic chicken thighs finally lands - it was pushed out of last week for the green chile. Office snack: Wheat Thins Original (he grabbed the PB crackers himself); eggs and half-and-half restocked.",
-      "order": {
-        "date": "2026-11-08",
-        "window": "5-8 pm",
-        "status": "delivered",
-        "store": "King Soopers via Instacart",
-        "notes": "Ordered Fri Nov 6 (order 21615532307498144), delivery Sun Nov 8 5-8pm. Mezzetta Hot Chili Peppers added Sat Nov 7 at his ask; totals re-verified on the order page after the add. Weighted items re-estimated by Instacart.",
-        "items": [
-          {
-            "name": "Heritage Farm boneless skinless chicken thighs",
-            "qty": "~2.87 lb",
-            "price": 11.43,
-            "category": "Meat & seafood",
-            "for": [
-              "honey-garlic-chicken-thighs"
-            ],
-            "note": "$3.99/lb; extra freezes",
-            "unavailable": true
-          },
-          {
-            "name": "Fresh bagged green beans",
-            "qty": "~1.08 lb",
-            "price": 2.15,
-            "category": "Produce",
-            "for": [
-              "honey-garlic-chicken-thighs"
-            ],
-            "unavailable": true
-          },
-          {
-            "name": "Kroger beef shaved steak",
-            "qty": "14 oz",
-            "price": 7.99,
-            "category": "Meat & seafood",
-            "for": [
-              "beef-and-broccoli-stir-fry"
-            ],
-            "note": "cheaper than stir-fry strips, cooks even faster"
-          },
-          {
-            "name": "Broccoli crown",
-            "qty": "~0.94 lb",
-            "price": 2.43,
-            "category": "Produce",
-            "for": [
-              "beef-and-broccoli-stir-fry"
-            ],
-            "unavailable": true
-          },
-          {
-            "name": "Kroger cut and peeled baby carrots",
-            "qty": "16 oz",
-            "price": 1.69,
-            "category": "Produce",
-            "for": [
-              "chicken-and-bisquick-biscuits"
-            ]
-          },
-          {
-            "name": "Kroger frozen super sweet corn",
-            "qty": "12 oz",
-            "price": 1.39,
-            "category": "Frozen",
-            "for": [
-              "chicken-and-bisquick-biscuits"
-            ]
-          },
-          {
-            "name": "Kroger 80/20 ground beef roll",
-            "qty": "3 lb",
-            "price": 18.99,
-            "category": "Meat & seafood",
-            "for": [
-              "mini-bbq-meatloaves"
-            ],
-            "note": "1 lb for the meatloaves, 2 lb to freeze"
-          },
-          {
-            "name": "Kroger boneless pork loin chops",
-            "qty": "1.25 lb",
-            "price": 5.99,
-            "category": "Meat & seafood",
-            "for": [
-              "parmesan-crusted-pork-chops"
-            ],
-            "unavailable": true
-          },
-          {
-            "name": "Russet potatoes bag",
-            "qty": "5 lb",
-            "price": 2.99,
-            "category": "Produce",
-            "for": [
-              "mini-bbq-meatloaves",
-              "parmesan-crusted-pork-chops"
-            ]
-          },
-          {
-            "name": "Kroger parmesan shredded cheese",
-            "qty": "6 oz",
-            "price": 2.29,
-            "category": "Dairy & eggs",
-            "for": [
-              "parmesan-crusted-pork-chops"
-            ]
-          },
-          {
-            "name": "Kikkoman panko bread crumbs",
-            "qty": "8 oz",
-            "price": 2.99,
-            "category": "Pantry",
-            "for": [
-              "mini-bbq-meatloaves",
-              "parmesan-crusted-pork-chops"
-            ],
-            "note": "label: wheat flour, cane sugar, yeast, salt - no oats"
-          },
-          {
-            "name": "Kroger cage free large white eggs",
-            "qty": "12 ct",
-            "price": 1.99,
-            "category": "Dairy & eggs"
-          },
-          {
-            "name": "Kroger half and half",
-            "qty": "1 qt",
-            "price": 2.99,
-            "category": "Dairy & eggs",
-            "note": "coffee"
-          },
-          {
-            "name": "Wheat Thins Original crackers",
-            "qty": "8.5 oz",
-            "price": 4.99,
-            "category": "Snacks",
-            "note": "office snack"
-          },
-          {
-            "name": "Kroger creamy peanut butter",
-            "qty": "16 oz",
-            "price": 2.49,
-            "category": "Pantry",
-            "note": "cheapest 16oz jar, at his ask Nov 5"
-          },
-          {
-            "name": "King Soopers Vitamin D whole milk",
-            "qty": "0.5 gal",
-            "price": 2.99,
-            "category": "Dairy & eggs",
-            "note": "added at his ask Nov 6"
-          },
-          {
-            "name": "Kroger 1883 vanilla ice cream (Vividly Vanilla)",
-            "qty": "48 oz",
-            "price": 3.99,
-            "category": "Frozen",
-            "note": "same tub as Nov 1 order; added at his ask Nov 6"
-          },
-          {
-            "name": "Mezzetta Hot Chili Peppers",
-            "qty": "16 oz",
-            "price": 3.99,
-            "category": "Condiments & sauces",
-            "note": "whole yellow chilis; added at his ask Nov 7; label checked, no oats"
-          }
-        ],
-        "subtotal": 83.76,
-        "fees": 6.57,
-        "tax": 0.6,
-        "tip": 8.38,
-        "total": 99.31
-      },
-      "days": [
-        {
-          "date": "2026-11-08",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "text": "Green chile (if frozen portions left)",
-              "note": "Cooked Nov 1 - only safe if portions were frozen; swap for a fresh dinner if not."
-            }
-          ],
-          "prep": "Order arrives 5-8 pm."
-        },
-        {
-          "date": "2026-11-09",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "text": "Green chile (if frozen portions left)",
-              "note": "Cooked Nov 1 - only safe if portions were frozen; swap for a fresh dinner if not."
-            }
-          ]
-        },
-        {
-          "date": "2026-11-10",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "honey-garlic-chicken-thighs"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-11",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "beef-and-broccoli-stir-fry"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-12",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "chicken-and-bisquick-biscuits"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-13",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "mini-bbq-meatloaves"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-14",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "recipe": "parmesan-crusted-pork-chops"
-            }
-          ]
-        }
-      ],
-      "recipes": [
-        {
-          "id": "honey-garlic-chicken-thighs",
-          "name": "Honey garlic chicken thighs",
-          "servings": 3,
-          "time_min": 30,
-          "active_min": 20,
-          "ingredients": [
-            {
-              "qty": "~2 lb",
-              "item": "boneless skinless chicken thighs"
-            },
-            {
-              "qty": "1 lb",
-              "item": "green beans",
-              "note": "ends trimmed"
-            },
-            {
-              "qty": "1/3 cup",
-              "item": "honey (at home)"
-            },
-            {
-              "qty": "1/3 cup",
-              "item": "soy sauce (at home)"
-            },
-            {
-              "qty": "4 cloves",
-              "item": "garlic, minced (at home)"
-            },
-            {
-              "qty": "1 tbsp",
-              "item": "vegetable oil (at home)"
-            },
-            {
-              "qty": "",
-              "item": "basmati rice (at home)"
-            }
-          ],
-          "steps": [
-            "Start the basmati rice.",
-            "Sear the thighs in hot oil, 5-6 minutes per side, until browned and cooked through; set aside.",
-            "In the same pan, soften the garlic for 30 seconds, then add the honey, soy sauce and a splash of water.",
-            "Simmer 2-3 minutes until syrupy, return the thighs and turn to coat in the glaze.",
-            "Microwave or saute the green beans with a little oil and salt until crisp-tender, about 5 minutes.",
-            "Serve the thighs and beans over rice, spooning extra glaze on top."
-          ],
-          "notes": "The carry-over from last week, swapped out to make room for the green chile. Chicken thighs and green beans did not arrive in the Nov 8 delivery; swap or restock needed."
-        },
-        {
-          "id": "beef-and-broccoli-stir-fry",
-          "name": "Beef and broccoli stir-fry",
-          "servings": 2,
-          "time_min": 25,
-          "active_min": 20,
-          "ingredients": [
-            {
-              "qty": "~1 lb",
-              "item": "beef stir-fry strips",
-              "note": "or flank steak sliced thin"
-            },
-            {
-              "qty": "~1 lb",
-              "item": "broccoli",
-              "note": "cut into florets"
-            },
-            {
-              "qty": "1/3 cup",
-              "item": "soy sauce (at home)"
-            },
-            {
-              "qty": "2 cloves",
-              "item": "garlic, minced (at home)"
-            },
-            {
-              "qty": "1 tbsp",
-              "item": "honey (at home)"
-            },
-            {
-              "qty": "1 tbsp",
-              "item": "corn starch (at home)"
-            },
-            {
-              "qty": "2 tbsp",
-              "item": "vegetable oil (at home)"
-            },
-            {
-              "qty": "",
-              "item": "basmati rice (at home)"
-            }
-          ],
-          "steps": [
-            "Start the basmati rice.",
-            "Toss the beef with the corn starch and a pinch of salt.",
-            "Sear the beef in hot oil in two batches, about 2 minutes; set aside.",
-            "Add the broccoli and a splash of water, cover and steam 3 minutes.",
-            "Stir in the garlic, soy sauce, honey and 1/3 cup water; simmer 1-2 minutes until glossy.",
-            "Return the beef, toss to coat, and serve over rice."
-          ],
-          "notes": "Broccoli did not arrive in the Nov 8 delivery; swap or restock needed."
-        },
-        {
-          "id": "chicken-and-bisquick-biscuits",
-          "name": "Chicken and Bisquick biscuits",
-          "servings": 4,
-          "time_min": 40,
-          "active_min": 20,
-          "ingredients": [
-            {
-              "qty": "~1.25 lb",
-              "item": "chicken breasts",
-              "note": "cut into bite-size pieces"
-            },
-            {
-              "qty": "3-4",
-              "item": "carrots",
-              "note": "sliced"
-            },
-            {
-              "qty": "1 cup",
-              "item": "frozen corn"
-            },
-            {
-              "qty": "2 tbsp",
-              "item": "butter (at home)"
-            },
-            {
-              "qty": "3 tbsp",
-              "item": "flour (at home)"
-            },
-            {
-              "qty": "1 1/2 cups",
-              "item": "milk (at home)"
-            },
-            {
-              "qty": "1 cup",
-              "item": "beef broth (at home - the surplus works)"
-            },
-            {
-              "qty": "2 1/4 cups",
-              "item": "Bisquick (at home)"
-            },
-            {
-              "qty": "2/3 cup",
-              "item": "milk, for the biscuits (at home)"
-            }
-          ],
-          "steps": [
-            "Heat the oven to 400F.",
-            "Melt the butter in a large oven-safe skillet and cook the chicken until no longer pink, about 5 minutes.",
-            "Stir in the carrots and flour and cook 1 minute.",
-            "Add 1 1/2 cups milk and the broth; simmer 5 minutes until thick, then stir in the corn and season with salt and pepper.",
-            "Mix the Bisquick with 2/3 cup milk into a soft dough and drop 8 spoonfuls over the filling.",
-            "Bake 18-22 minutes until the biscuits are golden and cooked through."
-          ],
-          "notes": "Pot-pie comfort without the pie crust. Uses the Bisquick from two weeks ago."
-        },
-        {
-          "id": "mini-bbq-meatloaves",
-          "name": "Mini BBQ meatloaves with potato wedges",
-          "servings": 3,
-          "time_min": 35,
-          "active_min": 15,
-          "ingredients": [
-            {
-              "qty": "1 lb",
-              "item": "80/20 ground beef"
-            },
-            {
-              "qty": "1/2 cup",
-              "item": "plain panko"
-            },
-            {
-              "qty": "1",
-              "item": "egg (at home)"
-            },
-            {
-              "qty": "1/3 cup",
-              "item": "BBQ sauce, plus more for glazing (at home)"
-            },
-            {
-              "qty": "1 tsp",
-              "item": "onion powder (at home)"
-            },
-            {
-              "qty": "3-4",
-              "item": "russet potatoes",
-              "note": "cut into wedges"
-            },
-            {
-              "qty": "2 tbsp",
-              "item": "vegetable oil (at home)"
-            }
-          ],
-          "steps": [
-            "Heat the oven to 425F. Toss the wedges with oil, salt and pepper on a sheet pan and start them first - they need about 30 minutes, flipping halfway.",
-            "Mix the beef, panko, egg, 1/3 cup BBQ sauce, onion powder, 1 tsp salt and pepper.",
-            "Shape into 4 mini loaves on a second sheet pan (or the same pan after 10 minutes).",
-            "Bake 18-20 minutes, brushing with more BBQ sauce for the last 5, until 160F inside.",
-            "Serve with the wedges and extra BBQ sauce or ranch for dipping."
-          ],
-          "notes": "Same comfort as a big meatloaf in half the time."
-        },
-        {
-          "id": "parmesan-crusted-pork-chops",
-          "name": "Parmesan-crusted pork chops with ranch potatoes",
-          "servings": 2,
-          "time_min": 35,
-          "active_min": 15,
-          "ingredients": [
-            {
-              "qty": "~1.25 lb",
-              "item": "boneless pork chops"
-            },
-            {
-              "qty": "1/2 cup",
-              "item": "plain panko"
-            },
-            {
-              "qty": "1/2 cup",
-              "item": "shredded parmesan"
-            },
-            {
-              "qty": "1",
-              "item": "egg, beaten (at home)"
-            },
-            {
-              "qty": "3-4",
-              "item": "russet potatoes",
-              "note": "cut into chunks"
-            },
-            {
-              "qty": "2 tbsp",
-              "item": "ranch (at home)"
-            },
-            {
-              "qty": "2 tbsp",
-              "item": "vegetable oil (at home)"
-            }
-          ],
-          "steps": [
-            "Heat the oven to 425F. Toss the potato chunks with oil and a few spoonfuls of ranch; roast about 30 minutes, flipping halfway.",
-            "Mix the panko and parmesan on a plate; season the pork chops with salt and pepper.",
-            "Dip each chop in the beaten egg, then press into the panko-parmesan mix on both sides.",
-            "Bake on a sheet pan 15-18 minutes (or pan-fry 4-5 minutes per side) until 145F inside and the crust is golden.",
-            "Rest 3 minutes and serve with the ranch potatoes."
-          ],
-          "notes": "Pork chops did not arrive in the Nov 8 delivery; swap or restock needed."
-        }
-      ],
-      "pantry": [
-        "basmati rice",
-        "Bisquick",
-        "soy sauce",
-        "teriyaki sauce",
-        "honey",
-        "garlic",
-        "corn starch",
-        "flour",
-        "salt",
-        "pepper",
-        "onion powder",
-        "butter",
-        "milk",
-        "eggs",
-        "cheese",
-        "BBQ sauce",
-        "ranch",
-        "vegetable oil",
-        "salsa",
-        "sour cream",
-        "half and half",
-        "sugar",
-        "pesto",
-        "mixed nuts",
-        "penne",
-        "cumin",
-        "oregano",
-        "beef broth (partial)",
-        "crushed tomatoes (1 can)"
       ]
     }
   ]
