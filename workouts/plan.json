@@ -3936,6 +3936,100 @@
           }
         },
         {
+          "id": "2026-12-30-legs-m8rt",
+          "title": "Legs",
+          "date": "2026-12-30",
+          "generated_by": "Instinct",
+          "notes": "Legs - hip thrust leads this time (back squat led last leg day). Two supersets, each with one cable move and one dumbbell move. None of these lifts ran earlier this week.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 8 / side - tall, easy swings",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Unweighted hip hinges",
+                  "detail": "1 x 10 - push hips back, flat back",
+                  "url": "https://www.youtube.com/watch?v=kDso8FRbpmU"
+                },
+                {
+                  "exercise": "Bodyweight squat",
+                  "detail": "1 x 10 - full comfortable depth",
+                  "url": "https://www.youtube.com/watch?v=m0GcZ24pK6k"
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "Barbell hip thrust",
+                  "sets": 3,
+                  "reps": 20,
+                  "detail": "3 x 20 - 135 lb. Warm up with the empty bar, then a light plate set. Squeeze 1 second at the top. Rest 90 sec. If you'd rather use a dumbbell like Dec 6, hold the 40.",
+                  "url": "https://www.youtube.com/watch?v=Zp26q4BY5HE"
+                }
+              ]
+            },
+            {
+              "name": "Superset A (cable + dumbbells, rest after the pair)",
+              "items": [
+                {
+                  "exercise": "A1: cable pull-through",
+                  "sets": 3,
+                  "reps": 15,
+                  "detail": "3 x 15 - 80 stack, rope between the legs, hips back then snap through; go straight to A2",
+                  "url": "https://www.youtube.com/watch?v=OkcryKUZTZs"
+                },
+                {
+                  "exercise": "A2: dumbbell Romanian deadlift",
+                  "sets": 3,
+                  "reps": 10,
+                  "detail": "3 x 10 - 30 lb dumbbells, soft knees, slow 3-sec lower, flat back; rest 60-75 sec, then back to A1",
+                  "url": "https://www.youtube.com/watch?v=hQgFixeXdZo"
+                }
+              ]
+            },
+            {
+              "name": "Superset B (cable + dumbbells, rest after the pair)",
+              "items": [
+                {
+                  "exercise": "B1: standing cable hip abduction",
+                  "sets": 3,
+                  "reps": "15 / side",
+                  "detail": "3 x 15 / side - 15 stack, cuff low on the ankle, controlled return; go straight to B2",
+                  "url": "https://www.youtube.com/watch?v=bGlm-qTnfTI"
+                },
+                {
+                  "exercise": "B2: dumbbell step-up onto box",
+                  "sets": 3,
+                  "reps": "10 / leg",
+                  "detail": "3 x 10 / leg - 20 lb dumbbells, whole foot on the box, step down slowly; rest 60-75 sec, then back to B1",
+                  "url": "https://www.youtube.com/watch?v=DxUNi119Qzs"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 45 sec / side - lie back, ankle on opposite knee, pull in gently",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "2 x 45 sec / side - squeeze the glute, stand tall",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "2026-12-15-shoulders-and-abs-d7qm",
           "title": "Shoulders and abs",
           "date": "2026-12-15",
