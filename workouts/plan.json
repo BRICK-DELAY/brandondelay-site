@@ -1857,6 +1857,112 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-12-31-legs-r6kd",
+          "title": "Legs",
+          "date": "2026-12-31",
+          "generated_by": "Instinct",
+          "notes": "Legs, with hip thrusts as the big lift this time and paired sets after. About 45 min. Stop every strength set with 2-3 clean reps left, then go hard on the ski circuit.",
+          "sections": [
+            {
+              "name": "Warm-up",
+              "items": [
+                {
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 10 / leg each way",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Unweighted hip hinges",
+                  "detail": "1 x 10",
+                  "url": "https://www.youtube.com/watch?v=kDso8FRbpmU"
+                },
+                {
+                  "exercise": "Bodyweight squat",
+                  "detail": "1 x 10 - full depth",
+                  "url": "https://www.youtube.com/watch?v=m0GcZ24pK6k"
+                },
+                {
+                  "exercise": "Floor glute bridge",
+                  "detail": "1 x 12",
+                  "url": "https://www.youtube.com/watch?v=Z3cY3d3BBo4"
+                }
+              ]
+            },
+            {
+              "name": "Main lift",
+              "items": [
+                {
+                  "exercise": "Barbell hip thrust",
+                  "sets": 4,
+                  "reps": 8,
+                  "detail": "4 x 8 - 185 lb, 2-sec pause at the top. Ramp first: empty bar x 10, 135 x 5. Rest 2 min.",
+                  "url": "https://www.youtube.com/watch?v=Zp26q4BY5HE"
+                }
+              ]
+            },
+            {
+              "name": "Superset A (rest 60 sec after the pair)",
+              "items": [
+                {
+                  "exercise": "A1: Bulgarian split squat",
+                  "sets": 3,
+                  "reps": "8 / leg",
+                  "detail": "3 x 8 / leg - 40 lb per hand, rear foot on the bench, 3-sec lower.",
+                  "url": "https://www.youtube.com/watch?v=vLuhN_glFZ8"
+                },
+                {
+                  "exercise": "A2: standing dumbbell calf raise",
+                  "sets": 5,
+                  "reps": 15,
+                  "detail": "5 x 15 - 50 lb per hand, 1-sec pause at the top. Do the first 3 sets in the superset, then 2 straight sets with 60 sec rest.",
+                  "url": "https://www.youtube.com/watch?v=hPA98_r-6e4"
+                }
+              ]
+            },
+            {
+              "name": "Superset B (rest 60 sec after the pair)",
+              "items": [
+                {
+                  "exercise": "B1: single-leg dumbbell Romanian deadlift",
+                  "sets": 2,
+                  "reps": "8 / leg",
+                  "detail": "2 x 8 / leg - 35 lb dumbbell in the opposite hand, hips square.",
+                  "url": "https://www.youtube.com/watch?v=pJewPISyHjw"
+                },
+                {
+                  "exercise": "B2: cable pull-through",
+                  "sets": 2,
+                  "reps": 12,
+                  "detail": "2 x 12 - 110 stack (your 2:1 number).",
+                  "url": "https://www.youtube.com/watch?v=OkcryKUZTZs"
+                }
+              ]
+            },
+            {
+              "name": "Ski block (3 rounds, rest 45 sec after each round)",
+              "items": [
+                {
+                  "exercise": "Lateral skater jump with stick",
+                  "sets": 3,
+                  "reps": "8 / side",
+                  "detail": "3 x 8 / side - jump wide, land on one leg and hold the landing 2 sec.",
+                  "url": "https://www.youtube.com/watch?v=1IukLCtNqvM"
+                },
+                {
+                  "exercise": "Isometric split squat hold",
+                  "detail": "3 x 40 sec / leg - 30 lb per hand, back knee an inch off the floor.",
+                  "url": "https://www.youtube.com/watch?v=N6HTP1XJfhw"
+                },
+                {
+                  "exercise": "Ski-position wall sit",
+                  "detail": "3 x 60 sec - 40 lb dumbbell on your thighs, shins vertical.",
+                  "url": "https://www.youtube.com/watch?v=6Li55TURhVg"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
