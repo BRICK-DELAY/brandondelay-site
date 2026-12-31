@@ -70,7 +70,7 @@
           {
             "name": "Broccoli Crown",
             "qty": "1",
-            "price": 1.33,
+            "price": 1.31,
             "category": "Produce",
             "for": [
               "salmon-teriyaki-bowls"
@@ -202,11 +202,11 @@
             "note": "Office snack"
           }
         ],
-        "subtotal": 80.61,
+        "subtotal": 80.59,
         "fees": 5.63,
         "tax": 0.52,
         "tip": 8.06,
-        "total": 94.82
+        "total": 94.8
       },
       "days": [
         {
@@ -376,7 +376,7 @@
         "Onion powder",
         "Italian seasoning",
         "Red chili flakes",
-        "Leftover baby carrots"
+        "Baby carrots"
       ]
     },
     {
