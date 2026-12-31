@@ -7161,9 +7161,131 @@
           }
         },
         {
+          "id": "2026-11-29-arms-and-abs-a-cardio-finish-t8fj",
+          "title": "Abs + run intervals: push the pace",
+          "date": "2026-11-30",
+          "generated_by": "Instinct",
+          "duration_min": 37,
+          "notes": "Reworked since you just logged upper body: this one is running intervals and abs, no upper lifting. You asked to feel more out of breath, so the hard minutes should be about 8 out of 10, where you can only get a few words out. Not an all-out sprint. If it's slick or dark, do high-effort marching or high knees indoors.",
+          "sections": [
+            {
+              "name": "Warm-up (5 min)",
+              "items": [
+                {
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 8 / side - easy swings.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Brisk and easy intervals",
+                  "detail": "4 min - easy jog, building gradually.",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                }
+              ]
+            },
+            {
+              "name": "Run intervals (16 min)",
+              "items": [
+                {
+                  "exercise": "Hard and easy run intervals",
+                  "detail": "8 rounds of 1 min hard (8 out of 10) and 1 min easy jog or walk. Keep the last hard minute as strong as the first.",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                }
+              ]
+            },
+            {
+              "name": "Abs circuit (3 rounds, about 12 min, rest 45 sec between rounds)",
+              "items": [
+                {
+                  "exercise": "Reverse crunch",
+                  "sets": 3,
+                  "reps": 12,
+                  "detail": "3 x 12 - curl your pelvis up without swinging.",
+                  "url": "https://www.youtube.com/watch?v=XY8KzdDcMFg"
+                },
+                {
+                  "exercise": "Lying heel touch",
+                  "sets": 3,
+                  "reps": "10 / side",
+                  "detail": "3 x 10 / side - knees bent, feet planted.",
+                  "url": "https://www.youtube.com/watch?v=9bR-elyolBQ"
+                },
+                {
+                  "exercise": "Forearm plank",
+                  "sets": 3,
+                  "reps": "40 sec",
+                  "detail": "3 x 40 sec - ribs down, glutes on, keep breathing.",
+                  "url": "https://www.youtube.com/watch?v=wCBOqf-HrTI"
+                },
+                {
+                  "exercise": "Side plank",
+                  "sets": 3,
+                  "reps": "25 sec / side",
+                  "detail": "3 x 25 sec / side - hips high.",
+                  "url": "https://www.youtube.com/watch?v=rCxF2nG9vQ0"
+                },
+                {
+                  "exercise": "Dead bug",
+                  "sets": 3,
+                  "reps": "8 / side",
+                  "detail": "3 x 8 / side - slow, lower back stays down.",
+                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown (4 min)",
+              "items": [
+                {
+                  "exercise": "Easy walk",
+                  "detail": "2 min - let your breathing settle.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 30 sec / side - easy stretch.",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-own-workout-gtkc",
+          "title": "Own workout",
+          "date": "2026-12-27",
+          "generated_by": "Isabelle",
+          "completed": "2026-12-27",
+          "notes": "3 mile hike and arms. I want my workouts to start pushing the energy expenditure a little bit more.",
+          "selflog": {
+            "body_parts": [
+              "Back",
+              "Chest",
+              "Shoulders",
+              "Arms"
+            ],
+            "loads": "3x5 band assisted pull-ups. Bench 4 sets most was 105 for 6 reps. Then bent over row 3x12 with 75lbs. 3x10 bicep curl with 20s. Overhead press with bar. 3x8 with 65lbs"
+          },
+          "sections": [
+            {
+              "name": "Logged",
+              "items": [
+                {
+                  "exercise": "Own workout",
+                  "detail": "Self-logged session"
+                }
+              ]
+            }
+          ],
+          "feedback": {
+            "rating": "right",
+            "note": "Start pushing the effort for my workouts. Keep around 30-45 min. I’d like to feel out of breath more"
+          }
+        },
+        {
           "id": "2026-12-01-arms-and-abs-b-push-press-bursts-q7hv",
           "title": "Arms and abs B: push press + cardio bursts",
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "generated_by": "Instinct",
           "duration_min": 41,
           "notes": "Built to get you out of breath. Lift with control, then go hard on the 45-second bursts: about 8 out of 10, where you can only get a few words out. Keep the rests as written.",
@@ -7291,128 +7413,6 @@
                   "exercise": "Child's pose lat stretch",
                   "detail": "2 x 30 sec - breathe and reach.",
                   "url": "https://www.youtube.com/watch?v=4-KNgnK9fH0"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "2026-12-27-own-workout-gtkc",
-          "title": "Own workout",
-          "date": "2026-12-27",
-          "generated_by": "Isabelle",
-          "completed": "2026-12-27",
-          "notes": "3 mile hike and arms. I want my workouts to start pushing the energy expenditure a little bit more.",
-          "selflog": {
-            "body_parts": [
-              "Back",
-              "Chest",
-              "Shoulders",
-              "Arms"
-            ],
-            "loads": "3x5 band assisted pull-ups. Bench 4 sets most was 105 for 6 reps. Then bent over row 3x12 with 75lbs. 3x10 bicep curl with 20s. Overhead press with bar. 3x8 with 65lbs"
-          },
-          "sections": [
-            {
-              "name": "Logged",
-              "items": [
-                {
-                  "exercise": "Own workout",
-                  "detail": "Self-logged session"
-                }
-              ]
-            }
-          ],
-          "feedback": {
-            "rating": "right",
-            "note": "Start pushing the effort for my workouts. Keep around 30-45 min. I’d like to feel out of breath more"
-          }
-        },
-        {
-          "id": "2026-11-29-arms-and-abs-a-cardio-finish-t8fj",
-          "title": "Abs + run intervals: push the pace",
-          "date": "2026-12-01",
-          "generated_by": "Instinct",
-          "duration_min": 37,
-          "notes": "Reworked since you just logged upper body: this one is running intervals and abs, no upper lifting. You asked to feel more out of breath, so the hard minutes should be about 8 out of 10, where you can only get a few words out. Not an all-out sprint. If it's slick or dark, do high-effort marching or high knees indoors.",
-          "sections": [
-            {
-              "name": "Warm-up (5 min)",
-              "items": [
-                {
-                  "exercise": "Leg swings, front and side",
-                  "detail": "1 x 8 / side - easy swings.",
-                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
-                },
-                {
-                  "exercise": "Brisk and easy intervals",
-                  "detail": "4 min - easy jog, building gradually.",
-                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
-                }
-              ]
-            },
-            {
-              "name": "Run intervals (16 min)",
-              "items": [
-                {
-                  "exercise": "Hard and easy run intervals",
-                  "detail": "8 rounds of 1 min hard (8 out of 10) and 1 min easy jog or walk. Keep the last hard minute as strong as the first.",
-                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
-                }
-              ]
-            },
-            {
-              "name": "Abs circuit (3 rounds, about 12 min, rest 45 sec between rounds)",
-              "items": [
-                {
-                  "exercise": "Reverse crunch",
-                  "sets": 3,
-                  "reps": 12,
-                  "detail": "3 x 12 - curl your pelvis up without swinging.",
-                  "url": "https://www.youtube.com/watch?v=XY8KzdDcMFg"
-                },
-                {
-                  "exercise": "Lying heel touch",
-                  "sets": 3,
-                  "reps": "10 / side",
-                  "detail": "3 x 10 / side - knees bent, feet planted.",
-                  "url": "https://www.youtube.com/watch?v=9bR-elyolBQ"
-                },
-                {
-                  "exercise": "Forearm plank",
-                  "sets": 3,
-                  "reps": "40 sec",
-                  "detail": "3 x 40 sec - ribs down, glutes on, keep breathing.",
-                  "url": "https://www.youtube.com/watch?v=wCBOqf-HrTI"
-                },
-                {
-                  "exercise": "Side plank",
-                  "sets": 3,
-                  "reps": "25 sec / side",
-                  "detail": "3 x 25 sec / side - hips high.",
-                  "url": "https://www.youtube.com/watch?v=rCxF2nG9vQ0"
-                },
-                {
-                  "exercise": "Dead bug",
-                  "sets": 3,
-                  "reps": "8 / side",
-                  "detail": "3 x 8 / side - slow, lower back stays down.",
-                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws"
-                }
-              ]
-            },
-            {
-              "name": "Cooldown (4 min)",
-              "items": [
-                {
-                  "exercise": "Easy walk",
-                  "detail": "2 min - let your breathing settle.",
-                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
-                },
-                {
-                  "exercise": "Figure-4 glute stretch",
-                  "detail": "2 x 30 sec / side - easy stretch.",
-                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
                 }
               ]
             }
