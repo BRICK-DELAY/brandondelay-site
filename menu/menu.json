@@ -48,29 +48,20 @@
             ]
           },
           {
-            "name": "Kroger Baby Spinach (6 oz)",
-            "qty": "1",
-            "price": 2.99,
-            "category": "Produce",
-            "for": [
-              "creamy-tomato-beef-orzo",
-              "sausage-gnocchi"
-            ]
-          },
-          {
             "name": "Fresh Red Bell Pepper",
-            "qty": "3",
-            "price": 5.37,
+            "qty": "2",
+            "price": 3.58,
             "category": "Produce",
             "for": [
               "chicken-fajitas",
               "sausage-gnocchi"
-            ]
+            ],
+            "note": "One more at home"
           },
           {
             "name": "Broccoli Crown",
             "qty": "1",
-            "price": 1.31,
+            "price": 1.3,
             "category": "Produce",
             "for": [
               "salmon-teriyaki-bowls"
@@ -102,15 +93,6 @@
             "for": [
               "creamy-tomato-beef-orzo",
               "sausage-gnocchi"
-            ]
-          },
-          {
-            "name": "Kroger Sour Cream (16 oz)",
-            "qty": "1",
-            "price": 2.49,
-            "category": "Dairy & eggs",
-            "for": [
-              "chicken-fajitas"
             ]
           },
           {
@@ -159,24 +141,6 @@
             ]
           },
           {
-            "name": "Kroger Fajita Seasoning Mix",
-            "qty": "1",
-            "price": 0.99,
-            "category": "Pantry",
-            "for": [
-              "chicken-fajitas"
-            ]
-          },
-          {
-            "name": "Mission Soft Taco Flour Tortillas (10 ct)",
-            "qty": "1",
-            "price": 2.99,
-            "category": "Bakery",
-            "for": [
-              "chicken-fajitas"
-            ]
-          },
-          {
             "name": "King's Hawaiian Sweet Rolls (12 ct)",
             "qty": "1",
             "price": 4.99,
@@ -195,18 +159,20 @@
             ]
           },
           {
-            "name": "SkinnyPop Original Popcorn (4.4 oz)",
+            "name": "Kroger E-Z Squeeze Sour Cream (12 oz)",
             "qty": "1",
-            "price": 3.79,
-            "category": "Snacks",
-            "note": "Office snack"
+            "price": 2.99,
+            "category": "Dairy & eggs",
+            "for": [
+              "chicken-fajitas"
+            ]
           }
         ],
-        "subtotal": 80.59,
-        "fees": 5.63,
-        "tax": 0.52,
-        "tip": 8.06,
-        "total": 94.8
+        "subtotal": 68.53,
+        "fees": 4.79,
+        "tax": 0.44,
+        "tip": 6.85,
+        "total": 80.61
       },
       "days": [
         {
@@ -273,7 +239,7 @@
             "1 tbsp olive oil, 1 lb ground beef, 4 cloves garlic",
             "2 tbsp tomato paste, 1 can (15 oz) tomato sauce",
             "1 cup dry orzo, 2 cups beef broth plus a splash for blending",
-            "½ cup cottage cheese, ½ cup Parmesan, half the bag of spinach (chopped)",
+            "½ cup cottage cheese, ½ cup Parmesan, a big handful of spinach from home (chopped)",
             "Salt, pepper, garlic powder, onion powder, Italian seasoning, red chili flakes"
           ],
           "steps": [
@@ -312,9 +278,9 @@
           "servings": 2,
           "time_min": 30,
           "ingredients": [
-            "1¼ lb thin-sliced chicken breast, 2 red bell peppers",
-            "1 packet fajita seasoning, 2 tbsp oil",
-            "Flour tortillas, sour cream, 1 lime"
+            "1¼ lb thin-sliced chicken breast, 2 red bell peppers (1 bought, 1 from home)",
+            "1 packet fajita seasoning (from home), 2 tbsp oil",
+            "Flour tortillas (from home), sour cream, 1 lime"
           ],
           "steps": [
             "Heat the oven to 425°F. Slice the chicken and peppers into strips.",
@@ -331,7 +297,7 @@
           "time_min": 25,
           "ingredients": [
             "1 lb mild ground Italian sausage, 1 pack (16 oz) gnocchi",
-            "1 red bell pepper, the rest of the spinach, 1 clove garlic",
+            "1 red bell pepper, spinach from home, 1 clove garlic",
             "Parmesan, 1 tbsp butter"
           ],
           "steps": [
@@ -376,7 +342,12 @@
         "Onion powder",
         "Italian seasoning",
         "Red chili flakes",
-        "Baby carrots"
+        "Baby carrots",
+        "Flour tortillas",
+        "Fajita seasoning",
+        "Spinach (two bags)",
+        "Bell pepper (one)",
+        "SkinnyPop (office snack)"
       ]
     },
     {
