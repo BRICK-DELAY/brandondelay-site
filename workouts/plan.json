@@ -5891,30 +5891,6 @@
       "name": "Isabelle",
       "queue": [
         {
-          "id": "2026-12-05-own-workout-qp1a",
-          "title": "Own workout",
-          "date": "2026-12-05",
-          "generated_by": "Isabelle",
-          "completed": "2026-12-05",
-          "notes": "I went for a 3 mile run. Felt good I tried to push the pace",
-          "selflog": {
-            "body_parts": [
-              "Cardio / run"
-            ]
-          },
-          "sections": [
-            {
-              "name": "Logged",
-              "items": [
-                {
-                  "exercise": "Own workout",
-                  "detail": "Self-logged session"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "2026-12-06-own-workout-f0ms",
           "title": "Own workout",
           "date": "2026-12-06",
@@ -7321,7 +7297,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "completed": "2027-01-02",
+          "feedback": {
+            "note": "That’s way too heavy for skull crushers I used. Also was struggling with 45lb rows but I did them."
+          }
         },
         {
           "id": "2026-12-29-own-workout-9u07",
@@ -8005,6 +7985,16 @@
           "reps": 160,
           "feedback": {
             "note": "Instead of this I went skiing for a half day then ran 3 miles in the run. I did not do abs"
+          }
+        },
+        {
+          "id": "2026-12-01-arms-and-abs-b-push-press-bursts-q7hv",
+          "date": "2027-01-02",
+          "planned": "2026-12-01",
+          "title": "Arms and abs B: push press + cardio bursts",
+          "reps": 280,
+          "feedback": {
+            "note": "That’s way too heavy for skull crushers I used. Also was struggling with 45lb rows but I did them."
           }
         }
       ],
