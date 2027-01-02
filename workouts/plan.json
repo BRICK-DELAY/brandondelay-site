@@ -7362,6 +7362,92 @@
               ]
             }
           ]
+        },
+        {
+          "id": "2026-12-02-run-pyramid-abs-v3nf",
+          "title": "Run: 1-2-3-2-1 pyramid + abs",
+          "date": "2026-12-02",
+          "generated_by": "Instinct",
+          "duration_min": 34,
+          "notes": "The run slot, with a pyramid of hard minutes to get you breathing, then a short abs finisher since those got skipped last time. Hard means about 8 out of 10, easy means you can talk. If it's slick or dark, do it as high knees and marching indoors.",
+          "sections": [
+            {
+              "name": "Warm-up (5 min)",
+              "items": [
+                {
+                  "exercise": "Leg swings, front and side",
+                  "detail": "1 x 8 / side - easy swings.",
+                  "url": "https://www.youtube.com/watch?v=naW8u72lOzI"
+                },
+                {
+                  "exercise": "Brisk and easy intervals",
+                  "detail": "4 min - brisk walk into an easy jog.",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                }
+              ]
+            },
+            {
+              "name": "Run pyramid (15 min)",
+              "items": [
+                {
+                  "exercise": "Hard and easy run intervals",
+                  "detail": "Run hard for 1, 2, 3, 2, then 1 min, with 90 sec easy jog or walk after each. Hold the same pace on the 3-minute rep as you can manage to the end of it.",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                }
+              ]
+            },
+            {
+              "name": "Easy finish (3 min)",
+              "items": [
+                {
+                  "exercise": "Easy jog",
+                  "detail": "3 min - let your breathing come down.",
+                  "url": "https://www.youtube.com/watch?v=VDNucz6seB0"
+                }
+              ]
+            },
+            {
+              "name": "Abs finisher (3 rounds, about 8 min)",
+              "items": [
+                {
+                  "exercise": "Reverse crunch",
+                  "sets": 3,
+                  "reps": 12,
+                  "detail": "3 x 12 - curl your pelvis up without swinging.",
+                  "url": "https://www.youtube.com/watch?v=XY8KzdDcMFg"
+                },
+                {
+                  "exercise": "Side plank",
+                  "sets": 3,
+                  "reps": "30 sec / side",
+                  "detail": "3 x 30 sec / side - hips high.",
+                  "url": "https://www.youtube.com/watch?v=rCxF2nG9vQ0"
+                },
+                {
+                  "exercise": "Dead bug",
+                  "sets": 3,
+                  "reps": "8 / side",
+                  "detail": "3 x 8 / side - slow, lower back stays down. Rest 30 sec after the round.",
+                  "url": "https://www.youtube.com/watch?v=g_BYB0R-4Ws"
+                }
+              ]
+            },
+            {
+              "name": "Cooldown (3 min)",
+              "items": [
+                {
+                  "exercise": "Figure-4 glute stretch",
+                  "detail": "2 x 30 sec / side - easy stretch.",
+                  "url": "https://www.youtube.com/watch?v=VgjgTGnBkx0"
+                },
+                {
+                  "exercise": "Couch stretch",
+                  "detail": "2 x 30 sec / side - gentle, no forcing.",
+                  "url": "https://www.youtube.com/watch?v=B8ABCwZaSyM"
+                }
+              ]
+            }
+          ]
         }
       ],
       "history": [
